@@ -24,6 +24,6 @@
 <p align="center">Christmas Day! May be the Official drop day of Aethryon Hub // Drop Delayed, I have become lazy.</p>
 <p align="center">If you wish to use Aethyrion Hub please check-out my other repository 'Aethyrion Hub'</p>
 
-# <h1 align="center">All script will be updated soon aswell as a proper farming script for stuff to replace the hard coded scripts.</h1>
+# <h1 align="center">All script will be updated soon aswell as a proper farming script for stuff to replace the hard coded scripts. Also don't skid my scripts.</h1>
 
 # <h1 align="center">Thank you for using my Code! - Sincerely Grave </h1>
