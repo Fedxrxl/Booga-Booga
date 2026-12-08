@@ -21,7 +21,9 @@
 
 # <h1 align="center">Aethyrion Hub</h1>
 <p align="center">Best free BOOGA BOOGA [REBORN] Script coming soon</p>
-<p align="center">Christmas Day! May be the Official drop day of Aethryon Hub</p>
+<p align="center">Christmas Day! May be the Official drop day of Aethryon Hub // Drop Delayed, I have become lazy.</p>
 <p align="center">If you wish to use Aethyrion Hub please check-out my other repository 'Aethyrion Hub'</p>
+
+# <h1 align="center">All script will be updated soon aswell as a proper farming script for stuff to replace the hard coded scripts.</h1>
 
 # <h1 align="center">Thank you for using my Code! - Sincerely Grave </h1>
