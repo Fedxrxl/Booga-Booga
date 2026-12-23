@@ -1,1 +1,8909 @@
---[[ v2.0.0 This file is protected by Aethyrion Shield ]];local _nTuFyK={};local _cWNTPx=(getgenv and getgenv());if _cWNTPx["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]then;pcall(_cWNTPx["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]);_cWNTPx["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]=nil;end;local _OpkUbD={_YDSqWR="\066\108\111\111\100\102\114\117\105\116",_cXGOQm={"\066\108\111\111\100\102\114\117\105\116","\076\101\109\111\110","\080\117\109\112\107\105\110","\066\101\114\114\121"},_zYmtmm=(2 * 50),_lzeAiJ=((50 + 408) - 408),_AuNVhm=((300 + 2847) - 2847),_HqwYMg=((25 + 9741) - 9741),_DluJDu=((-7477) + 7493),_qaVqpf=(2 * 7),_hDnMwM=(2 * 10),_bXievy=0.15,_baJkYp={{["\108\097\098\101\108"]="\078\111\114\109\097\108",["\100\101\108\097\121"]=0.35},{["\108\097\098\101\108"]="\070\097\115\116",["\100\101\108\097\121"]=0.15},{["\108\097\098\101\108"]="\084\117\114\098\111",["\100\101\108\097\121"]=0.05}},_JKiKEn=((3 + 9776) - 9776),_jTjxNL=true,_oXcase=true,_npAZtX=true,_wPJPGm=true,_KalGST="\066\108\111\111\100\102\114\117\105\116",_nmGIyt=(2 * 35),_FOlUwI=0.25,_AbhsRw=1.2,_ziLBFb=true,_uhqxXs=0.14,_NlvoEj="\080\108\097\110\116\032\066\111\120\101\115",_QdguPi=true,_evcYsK=0.10,_rWVKYU=(3 * 5),_AKGEIu=0.5,_aOpZmS=((22 + 8614) - 8614),_wrmdzP=1.5,_XqzPwL=((10 + 6444) - 6444),_FqlxaG=((3 + 5748) - 5748),_CFZPrk=true,_dPjyoY=0.25,_PWkwkG=1.5,_RsHiXT=((4 + 9910) - 9910)};local _eqYSwg=false;local _CGCDcS=nil;local _znzhvK,_VqrhdN=nil,nil;local _FpvFxm={};local _ewegMP=0.2;local _UtjKMv=game:GetService("\080\108\097\121\101\114\115");local _QIWCDk=game:GetService("\082\101\112\108\105\099\097\116\101\100\083\116\111\114\097\103\101");local _PJIffA=game:GetService("\084\119\101\101\110\083\101\114\118\105\099\101");local _oGzCWV=game:GetService("\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101");local _jvXZXB=game:GetService("\067\111\108\108\101\099\116\105\111\110\083\101\114\118\105\099\101");local _OzqXAH=game:GetService("\086\105\114\116\117\097\108\085\115\101\114");local _VeDstU = false;local _gckUGw=_UtjKMv["\076\111\099\097\108\080\108\097\121\101\114"];local _EFwhQB=_gckUGw:WaitForChild("\080\108\097\121\101\114\071\117\105");local _PVhWXE = (2411 + 9539);local _tOKxrA=_QIWCDk:WaitForChild("\077\111\100\117\108\101\115");local _EQWXeP=_QIWCDk:WaitForChild("\071\097\109\101");local _wAwIYu=require(_tOKxrA["\117\116\105\108"]["\112\097\099\107\101\116\115"]);local _uRiIUH=require(_tOKxrA["\100\097\116\097"]["\105\116\101\109\073\068\083"]);local _HfJlGw=require(_tOKxrA["\100\097\116\097"]["\105\116\101\109\068\097\116\097"]);local _fCkuiq=require(_tOKxrA["\117\116\105\108"]["\103\097\109\101\085\116\105\108"]);local _iRlpTw=require(_tOKxrA["\117\116\105\108"]["\099\108\111\099\107"]);local _kVqjmm=require(_EQWXeP["\116\111\111\108\098\097\114"]);local _IYmWFu=workspace:WaitForChild("\068\101\112\108\111\121\097\098\108\101\115");local _mYcgXc=_OpkUbD["\095\089\068\083\113\087\082"];local _usCxaM=_uRiIUH[_mYcgXc];local _tpEpOQ=math["\099\108\097\109\112"](_OpkUbD["\095\074\075\105\075\069\110"]or((-607) + 608),((1 + 421) - 421),#_OpkUbD["\095\098\097\074\107\089\112"]);local _SJHGgu=_OpkUbD["\095\098\097\074\107\089\112"][_tpEpOQ]["\100\101\108\097\121"]or _OpkUbD["\095\098\088\105\101\118\121"];local _qEzuyS=_OpkUbD["\095\106\084\106\120\078\076"];local _kivSni=_OpkUbD["\095\111\088\099\097\115\101"];local _UhnThx=_OpkUbD["\095\110\112\065\090\116\088"];local _rGMNhm=_OpkUbD["\095\119\080\074\080\071\109"];local _bYKtlO=table["\102\105\110\100"](_OpkUbD["\095\099\088\071\079\081\109"],_OpkUbD["\095\075\097\108\071\083\084"])and _OpkUbD["\095\075\097\108\071\083\084"]or _OpkUbD["\095\099\088\071\079\081\109"][((1 + 8335) - 8335)];local _HiCjLv=_OpkUbD["\095\110\109\071\073\121\116"];local _WZZDfq=false;local _hAcpzi=_OpkUbD["\095\078\108\118\111\069\106"];local _kGpgFK=_OpkUbD["\095\122\089\109\116\109\109"];local _fLdBne=_OpkUbD["\095\068\108\117\074\068\117"];local _cOyUxK=nil;local _kwdGgb=nil;local _wOosHI=(2 * 0);local _CGnAMU={};local _lkHYPg=nil;local _FAMmHe=((0 + 3501) - 3501);local _ZqyRyR=0.35;local _uSGjnP={};local _RRPfbR={};local _zcNuoq=(2 * 0);local _iTgkKq={};local _VbzUZC=false;local _HimGeR={};local _HLewjv=nil;local _hTQLNs=((0 + 8722) - 8722);local _njRIfM=(2541 + (-2541));local _BzizwB=true;local _ZJwjxw={};_nTuFyK[390569]=function(_DmfyPC)local _aUCMtx=917175;while _aUCMtx~=0 do;if _aUCMtx==514118 then;if (10 % 3) == 0 then for _DAaiVC = 1, 4 do local _vuXYYT = _DAaiVC * 7582 end end;_aUCMtx=348285;elseif _aUCMtx==765179 then;if ("x" == "y") then for _XervFM = 1, 4 do local _HuqNno = _XervFM * 6038 end end;_aUCMtx=730341;elseif _aUCMtx==730341 then;local _UBMKdD = true;_aUCMtx=631683;elseif _aUCMtx==29729 then;local _puaCHR = (9660 - 4289);_aUCMtx=576128;elseif _aUCMtx==29294 then;local _wgVwFA = false;_aUCMtx=139233;elseif _aUCMtx==348285 then;local _gToVZq = (7652 - 5256);_aUCMtx=289584;elseif _aUCMtx==262373 then;local _UHJlEC = (4600 * 9407);_aUCMtx=29294;elseif _aUCMtx==289856 then;if type(1) == "string" then for _zNzolm = 1, 5 do local _oQsHaG = _zNzolm * 7119 end end;_aUCMtx=40759;elseif _aUCMtx==301734 then;local _YNesME = (4911 + 407);_aUCMtx=641797;elseif _aUCMtx==760030 then;if (3 * 3) == 10 then local _NxaYoQ = true; if _NxaYoQ then local _KdSCPP = 6074 end end;_aUCMtx=661737;elseif _aUCMtx==917175 then;local _ojiaeR = true;_aUCMtx=29729;elseif _aUCMtx==2338 then;local _FESoGh = (5464 * 2916);_aUCMtx=732884;elseif _aUCMtx==580055 then;if ("x" == "y") then local _bYutQr = false; if _bYutQr then local _JIZFnB = 1477 end end;_aUCMtx=893285;elseif _aUCMtx==631683 then;local _ZSxuVZ = true;_aUCMtx=262373;elseif _aUCMtx==663818 then;local _OzNpiJ = (6698 * 1683) * 9;_aUCMtx=42930;elseif _aUCMtx==732884 then;_ZJwjxw[#_ZJwjxw+((1 + 5733) - 5733)]=_DmfyPC;_aUCMtx=580055;elseif _aUCMtx==809961 then;local _SukJbd = (3909 + 887);_aUCMtx=301734;elseif _aUCMtx==40759 then;if type(1) == "string" then for _JQRTuu = 1, 2 do local _CFogDt = _JQRTuu * 5105 end end;_aUCMtx=809961;elseif _aUCMtx==139233 then;local _CqVspP = true;_aUCMtx=0;elseif _aUCMtx==576128 then;local _fzEaWm = true;_aUCMtx=58930;elseif _aUCMtx==42930 then;local _GZLThi = (2489 * 9054) * 4;_aUCMtx=354634;elseif _aUCMtx==155194 then;return _DmfyPC;elseif _aUCMtx==289584 then;local _AFQtgY = false;_aUCMtx=913659;elseif _aUCMtx==328334 then;local _dAaAEz = (7225 * 3391) * 4;_aUCMtx=765179;elseif _aUCMtx==641797 then;local _fNPdjY = (4891 * 2325) * 6;_aUCMtx=514118;elseif _aUCMtx==58930 then;local _kVosfE = (1310 * 7023) * 3;_aUCMtx=506500;elseif _aUCMtx==647513 then;local _cZzIAM = false;_aUCMtx=242321;elseif _aUCMtx==893285 then;local _Hsevea = (2620 - 6945);_aUCMtx=760030;elseif _aUCMtx==661737 then;if (3 * 3) == 10 then local _mOlDYo = (9765 + 7792); local _acRtbD = _mOlDYo * 2 end;_aUCMtx=663818;elseif _aUCMtx==242321 then;local _UDhNFh = false;_aUCMtx=217308;elseif _aUCMtx==506500 then;local _vezENX = (7746 - 1146) * 9;_aUCMtx=289856;elseif _aUCMtx==354634 then;local _XZakNJ = false;_aUCMtx=155194;elseif _aUCMtx==217308 then;if type(1) == "string" then local _KcgHmR = false; if _KcgHmR then local _dVlIwz = 5314 end end;_aUCMtx=328334;elseif _aUCMtx==913659 then;local _dznGaG = (9758 - 8934);_aUCMtx=2338;end;end;end;local _GoywgY = false;if _OpkUbD["\095\081\100\103\117\080\105"]then;_nTuFyK[390569](_gckUGw["\073\100\108\101\100"]:Connect(function()local _SHfNLG,_eVlLIA;local _EcwOuB=953351;while _EcwOuB~=0 do;if _EcwOuB==143868 then;local _gUxone = true;_EcwOuB=319324;elseif _EcwOuB==60939 then;local _WSPqvw = (9506 - 2933);_EcwOuB=160296;elseif _EcwOuB==160296 then;local _MwEkpq = (258 * 4713) * 1;_EcwOuB=116691;elseif _EcwOuB==827455 then;local _xAZdjj = (2589 + 3779);_EcwOuB=527923;elseif _EcwOuB==955711 then;if ("x" == "y") then local _UHNFVQ = false; if _UHNFVQ then local _XTtgWo = 7470 end end;_EcwOuB=294351;elseif _EcwOuB==202593 then;local _VxGRKS = (5679 + 4367);_EcwOuB=744794;elseif _EcwOuB==683250 then;local _NkrqPw = (7933 + 8299);_EcwOuB=593896;elseif _EcwOuB==964014 then;local _mAyeiA = (1853 - 22);_EcwOuB=124270;elseif _EcwOuB==647235 then;local _etZBMD = (7725 + 8159);_EcwOuB=825034;elseif _EcwOuB==645614 then;if (1 == 2) then local _SqDNBN = (8938 + 4166); local _AwYwPF = _SqDNBN * 2 end;_EcwOuB=383284;elseif _EcwOuB==857032 then;if (10 % 3) == 0 then local _AmHsVd = false; if _AmHsVd then local _HnoXZq = 1329 end end;_EcwOuB=168905;elseif _EcwOuB==825034 then;local _HfESqF = (566 - 2438);_EcwOuB=645614;elseif _EcwOuB==124270 then;if (10 % 3) == 0 then local _yCJKOa = true; if _yCJKOa then local _ZNLBeK = 4689 end end;_EcwOuB=683250;elseif _EcwOuB==112634 then;local _vyPdRn = (6506 + 409) * 9;_EcwOuB=282954;elseif _EcwOuB==491090 then;_SHfNLG,_eVlLIA=pcall(function();_OzqXAH:CaptureController();_OzqXAH:ClickButton2(Vector2["\110\101\119"]());end);_EcwOuB=857032;elseif _EcwOuB==143723 then;if (10 % 3) == 0 then for _Yktaym = 1, 4 do local _LeofdP = _Yktaym * 5013 end end;_EcwOuB=779180;elseif _EcwOuB==166747 then;local _lHXdsR = (2561 - 4068);_EcwOuB=143868;elseif _EcwOuB==282954 then;local _mObjmm = (5397 + 5617) * 7;_EcwOuB=827455;elseif _EcwOuB==953351 then;if ("x" == "y") then for _BgQcOh = 1, 2 do local _ajXUqc = _BgQcOh * 9922 end end;_EcwOuB=374785;elseif _EcwOuB==55440 then;local _kEIBBg = (5383 * 1769) * 5;_EcwOuB=955711;elseif _EcwOuB==567647 then;if ("x" == "y") then local _yviyCE = true; if _yviyCE then local _ELcQpw = 9443 end end;_EcwOuB=112634;elseif _EcwOuB==383284 then;local _gvmEHG = false;_EcwOuB=964014;elseif _EcwOuB==944387 then;local _tEzcvN = (5016 + 4454);_EcwOuB=60939;elseif _EcwOuB==168905 then;local _tAssyV = (3167 + 3175) * 7;_EcwOuB=166747;elseif _EcwOuB==915498 then;local _MkTzcJ = (6467 * 5277) * 7;_EcwOuB=202593;elseif _EcwOuB==779180 then;local _yDZjDz = true;_EcwOuB=944387;elseif _EcwOuB==294351 then;local _gKpmgF = true;_EcwOuB=143723;elseif _EcwOuB==319324 then;local _SKAzFP = (2790 - 7907) * 1;_EcwOuB=647235;elseif _EcwOuB==374785 then;local _nUpryB = (7573 + 6852);_EcwOuB=55440;elseif _EcwOuB==744794 then;local _arZfOj = false;_EcwOuB=567647;elseif _EcwOuB==527923 then;if (10 % 3) == 0 then for _iasiFZ = 1, 4 do local _RyJSxl = _iasiFZ * 4718 end end;_EcwOuB=612791;elseif _EcwOuB==593896 then;if _SHfNLG then;print("\091\080\114\111\106\101\099\116\032\052\050\093\032\065\110\116\105\045\065\070\075\032\116\114\105\103\103\101\114\101\100");else;warn("\091\080\114\111\106\101\099\116\032\052\050\093\032\065\110\116\105\045\065\070\075\032\101\114\114\111\114\058",_eVlLIA);end;_EcwOuB=915498;elseif _EcwOuB==116691 then;local _RaUpHG = (1056 * 8514);_EcwOuB=491090;elseif _EcwOuB==612791 then;local _WfaSMq = (6629 * 4551);_EcwOuB=0;end;end;end));end;_nTuFyK[556572]=function(_Msvtuv,_DcKaXe)local _hNDzuT,_ZIfuZx,_GmVmyG;local _svFetZ=724950;while _svFetZ~=0 do;if _svFetZ==624399 then;local _EqfEMY = false;_svFetZ=124097;elseif _svFetZ==517968 then;local _hVCCLg = (8876 * 7169);_svFetZ=137065;elseif _svFetZ==640399 then;local _KSnZuf = (8267 * 2348) * 4;_svFetZ=786927;elseif _svFetZ==46529 then;local _UbOEgC = (4240 + 8090);_svFetZ=855115;elseif _svFetZ==786927 then;if type(1) == "string" then local _PvofVJ = (9916 + 7457); local _ZHuOzn = _PvofVJ * 2 end;_svFetZ=20110;elseif _svFetZ==591680 then;local _xoArjc = (609 + 2199) * 3;_svFetZ=696469;elseif _svFetZ==484184 then;_ZIfuZx=_Msvtuv["\089"]-_DcKaXe["\089"];_svFetZ=519490;elseif _svFetZ==846541 then;local _AZZXKA = (8457 * 7461);_svFetZ=572601;elseif _svFetZ==996953 then;local _IwqZqh = (3698 * 2351);_svFetZ=624399;elseif _svFetZ==136355 then;local _MOyZGy = (6801 - 6772);_svFetZ=542992;elseif _svFetZ==808984 then;_GmVmyG=_Msvtuv["\090"]-_DcKaXe["\090"];_svFetZ=486139;elseif _svFetZ==52124 then;return _hNDzuT*_hNDzuT+_ZIfuZx*_ZIfuZx+_GmVmyG*_GmVmyG;elseif _svFetZ==810331 then;local _kblOIP = (691 - 9098) * 5;_svFetZ=640399;elseif _svFetZ==519490 then;if type(1) == "string" then for _UGSLqo = 1, 4 do local _zXaiWL = _UGSLqo * 3285 end end;_svFetZ=846541;elseif _svFetZ==551853 then;local _SYrJAN = (606 * 8807);_svFetZ=957871;elseif _svFetZ==124097 then;_hNDzuT=_Msvtuv["\088"]-_DcKaXe["\088"];_svFetZ=517968;elseif _svFetZ==906742 then;local _fQqgvQ = true;_svFetZ=591680;elseif _svFetZ==724950 then;local _VsDcDA = (6980 - 2111);_svFetZ=136355;elseif _svFetZ==20110 then;if false then local _hRlajw = false; if _hRlajw then local _mYcrHx = 2528 end end;_svFetZ=187384;elseif _svFetZ==572601 then;if false then local _UsKiZC = (5859 + 1091); local _qELoIM = _UsKiZC * 2 end;_svFetZ=758465;elseif _svFetZ==855115 then;local _fnwKFy = false;_svFetZ=808984;elseif _svFetZ==542992 then;local _xmeLNt = true;_svFetZ=153282;elseif _svFetZ==696469 then;local _SlnpGY = (1080 - 6461);_svFetZ=484184;elseif _svFetZ==19446 then;local _IRuBNi = (2210 + 8419);_svFetZ=52124;elseif _svFetZ==153282 then;local _zIxKXn = (1549 * 7007) * 3;_svFetZ=551853;elseif _svFetZ==891372 then;local _AXaopN = (2622 * 3885) * 2;_svFetZ=0;elseif _svFetZ==758465 then;local _LacFRd = (5289 - 8595);_svFetZ=46529;elseif _svFetZ==187384 then;local _ujZudz = (1499 * 9339) * 9;_svFetZ=891372;elseif _svFetZ==486139 then;if (10 % 3) == 0 then local _vuJtpD = (3766 + 9559); local _nwAXIl = _vuJtpD * 2 end;_svFetZ=767523;elseif _svFetZ==456239 then;local _uvpYik = (7349 + 8789) * 4;_svFetZ=815225;elseif _svFetZ==230208 then;local _ZxRwEm = (8400 * 7719);_svFetZ=906742;elseif _svFetZ==815225 then;if (3 * 3) == 10 then local _dKmsGS = (5290 + 3576); local _PZppKP = _dKmsGS * 2 end;_svFetZ=19446;elseif _svFetZ==485143 then;local _kUGiMO = (9649 * 1769);_svFetZ=996953;elseif _svFetZ==957871 then;if (3 * 3) == 10 then for _brHYnd = 1, 3 do local _eVnsMg = _brHYnd * 6790 end end;_svFetZ=485143;elseif _svFetZ==767523 then;local _PnWxkb = true;_svFetZ=456239;elseif _svFetZ==137065 then;if type(1) == "string" then local _RBMmGY = true; if _RBMmGY then local _ERpSrf = 3086 end end;_svFetZ=230208;end;end;end;local _NpYlje={};_nTuFyK[872572]=function(_nbdtlX,...)local _RIgcyr;local _GUkJXK=189358;while _GUkJXK~=0 do;if _GUkJXK==395811 then;local _uAEwOD = false;_GUkJXK=873715;elseif _GUkJXK==8801 then;local _WMfwRS = false;_GUkJXK=473924;elseif _GUkJXK==30386 then;local _CILNft = (2796 - 9298);_GUkJXK=869290;elseif _GUkJXK==40415 then;if false then for _ktzkTG = 1, 3 do local _oCsIVC = _ktzkTG * 3236 end end;_GUkJXK=395811;elseif _GUkJXK==886288 then;local _xNUipX = (4826 + 6679) * 2;_GUkJXK=342046;elseif _GUkJXK==375272 then;local _EQYdmo = true;_GUkJXK=686260;elseif _GUkJXK==5424 then;local _nhYUtC = true;_GUkJXK=521753;elseif _GUkJXK==189358 then;if false then local _TKMXan = true; if _TKMXan then local _qFevXr = 1134 end end;_GUkJXK=886288;elseif _GUkJXK==869290 then;local _palHnY = (1461 - 8360) * 2;_GUkJXK=284836;elseif _GUkJXK==686260 then;if _RIgcyr-(_NpYlje[_nbdtlX]or((0 + 1051) - 1051))<((5 + 4925) - 4925)then;return;end;_GUkJXK=422323;elseif _GUkJXK==986843 then;if (10 % 3) == 0 then local _LJZAMM = true; if _LJZAMM then local _XyfhFT = 874 end end;_GUkJXK=464061;elseif _GUkJXK==627533 then;local _fBrFRW = false;_GUkJXK=40415;elseif _GUkJXK==185933 then;local _vgGfAS = (9968 + 4036);_GUkJXK=695942;elseif _GUkJXK==900696 then;local _iyFcTH = (7440 + 8475);_GUkJXK=30386;elseif _GUkJXK==974672 then;local _zJkBQN = (8867 + 6141);_GUkJXK=773463;elseif _GUkJXK==695942 then;if (1 == 2) then local _dIIqwo = false; if _dIIqwo then local _kURbpd = 7855 end end;_GUkJXK=5424;elseif _GUkJXK==866582 then;local _LjclYZ = (9389 - 6190) * 2;_GUkJXK=894852;elseif _GUkJXK==422323 then;local _SXAUdW = (1290 - 6901);_GUkJXK=8801;elseif _GUkJXK==873715 then;if (3 * 3) == 10 then local _PGBqCU = (3895 + 6181); local _oHrdYs = _PGBqCU * 2 end;_GUkJXK=719253;elseif _GUkJXK==473924 then;local _wbZyak = (382 + 9382);_GUkJXK=249624;elseif _GUkJXK==546636 then;local _xgdfPS = (8874 - 3751);_GUkJXK=894129;elseif _GUkJXK==284836 then;_NpYlje[_nbdtlX]=_RIgcyr;_GUkJXK=635466;elseif _GUkJXK==766888 then;local _uAjzwn = true;_GUkJXK=0;elseif _GUkJXK==342046 then;local _iSembv = true;_GUkJXK=974672;elseif _GUkJXK==212449 then;if (1 == 2) then local _rJqupO = (7690 + 3191); local _SZYibk = _rJqupO * 2 end;_GUkJXK=866582;elseif _GUkJXK==719253 then;local _QUSNSJ = (9378 - 1892);_GUkJXK=986843;elseif _GUkJXK==464061 then;local _BwbpHr = (2220 + 9809) * 9;_GUkJXK=212449;elseif _GUkJXK==521753 then;if type(1) == "string" then local _VnHqkd = (6485 + 2543); local _ZVVihZ = _VnHqkd * 2 end;_GUkJXK=900696;elseif _GUkJXK==249624 then;if ("x" == "y") then local _yiFHsl = (1399 + 8758); local _XiDvwW = _yiFHsl * 2 end;_GUkJXK=185933;elseif _GUkJXK==653675 then;local _UZPmnn = (4184 - 4684) * 3;_GUkJXK=546636;elseif _GUkJXK==894852 then;local _mnfIdN = (7558 * 7575) * 8;_GUkJXK=375272;elseif _GUkJXK==494670 then;local _KbmtpJ = (9628 - 2534) * 1;_GUkJXK=653675;elseif _GUkJXK==894129 then;warn(...);_GUkJXK=766888;elseif _GUkJXK==635466 then;local _QGJicq = (7447 + 9292) * 1;_GUkJXK=976055;elseif _GUkJXK==976055 then;local _tsvbtr = (3345 * 1521);_GUkJXK=494670;elseif _GUkJXK==773463 then;_RIgcyr=os["\099\108\111\099\107"]();_GUkJXK=627533;end;end;end;local _RUPyvA={};for _GVSruW,_fUqbjB in pairs(_HfJlGw)do;if type(_fUqbjB)=="\116\097\098\108\101"and _fUqbjB["\103\114\111\119\115"]then;_RUPyvA[_fUqbjB["\103\114\111\119\115"]]=true;end;end;local _DsKXAm,_TfBAcO,_cBGqIK;_nTuFyK[898455]=function()local _UgUwNr,_OLlcZr,_dEiKmy;local _ZHJzWL=559871;while _ZHJzWL~=0 do;if _ZHJzWL==725977 then;local _jrhCCB = (1438 - 6333);_ZHJzWL=532856;elseif _ZHJzWL==666935 then;local _FlcCYf = (8539 - 2959);_ZHJzWL=811675;elseif _ZHJzWL==665556 then;local _AKZMVt = true;_ZHJzWL=383068;elseif _ZHJzWL==844047 then;if not _UgUwNr then;_DsKXAm=nil;return nil;end;_ZHJzWL=25107;elseif _ZHJzWL==930357 then;if false then local _rbNodw = (7199 + 4851); local _khNqoH = _rbNodw * 2 end;_ZHJzWL=280385;elseif _ZHJzWL==972355 then;local _uYVnBR = (3876 + 9928) * 7;_ZHJzWL=29969;elseif _ZHJzWL==742140 then;local _CrQZgo = (2341 + 9155);_ZHJzWL=250069;elseif _ZHJzWL==511792 then;return _UgUwNr,_OLlcZr,_dEiKmy;elseif _ZHJzWL==689348 then;local _EACaWb = (9925 - 1964) * 6;_ZHJzWL=308414;elseif _ZHJzWL==60209 then;if false then local _bmyMCa = true; if _bmyMCa then local _hvCzdQ = 3236 end end;_ZHJzWL=638521;elseif _ZHJzWL==532856 then;local _aZDZjH = false;_ZHJzWL=747177;elseif _ZHJzWL==750806 then;local _mptEdh = (1717 - 1881) * 6;_ZHJzWL=391745;elseif _ZHJzWL==29969 then;if (1 == 2) then local _YXSRyy = true; if _YXSRyy then local _WjwUwN = 3141 end end;_ZHJzWL=665556;elseif _ZHJzWL==349112 then;_OLlcZr=_UgUwNr:FindFirstChildOfClass("\072\117\109\097\110\111\105\100");_ZHJzWL=930357;elseif _ZHJzWL==799498 then;local _VuUKhP = (8406 - 2607);_ZHJzWL=636239;elseif _ZHJzWL==416492 then;local _ZidUvK = (5432 + 6949);_ZHJzWL=511792;elseif _ZHJzWL==636239 then;local _XlQHil = false;_ZHJzWL=40710;elseif _ZHJzWL==375042 then;if _UgUwNr==_DsKXAm and _TfBAcO["\080\097\114\101\110\116"]and _cBGqIK["\080\097\114\101\110\116"]then;return _DsKXAm,_TfBAcO,_cBGqIK;end;_ZHJzWL=718348;elseif _ZHJzWL==391745 then;_TfBAcO=_OLlcZr;_ZHJzWL=689348;elseif _ZHJzWL==384104 then;local _jztrQB = false;_ZHJzWL=797372;elseif _ZHJzWL==811675 then;if (1 == 2) then local _yDuUnB = (7614 + 5503); local _CTCKyS = _yDuUnB * 2 end;_ZHJzWL=375042;elseif _ZHJzWL==502845 then;local _RXBDQk = (9369 + 1112);_ZHJzWL=799498;elseif _ZHJzWL==718348 then;local _lUujZg = (6609 + 665);_ZHJzWL=349112;elseif _ZHJzWL==793470 then;local _BoBGqs = (9154 + 3327) * 6;_ZHJzWL=502845;elseif _ZHJzWL==494975 then;_dEiKmy=_UgUwNr:FindFirstChild("\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116")or _UgUwNr["\080\114\105\109\097\114\121\080\097\114\116"];_ZHJzWL=35838;elseif _ZHJzWL==250069 then;_UgUwNr=_gckUGw["\067\104\097\114\097\099\116\101\114"];_ZHJzWL=972355;elseif _ZHJzWL==183445 then;if (1 == 2) then local _ZfFblE = (4686 + 490); local _gqTuGk = _ZfFblE * 2 end;_ZHJzWL=742140;elseif _ZHJzWL==20036 then;if false then local _nyqart = false; if _nyqart then local _urbNKn = 9861 end end;_ZHJzWL=416492;elseif _ZHJzWL==747177 then;_DsKXAm=_UgUwNr;_ZHJzWL=793470;elseif _ZHJzWL==280385 then;local _oceJNP = true;_ZHJzWL=494975;elseif _ZHJzWL==383068 then;if (3 * 3) == 10 then for _CAVGyZ = 1, 4 do local _zVqJrT = _CAVGyZ * 2919 end end;_ZHJzWL=844047;elseif _ZHJzWL==732168 then;local _PgHVsi = (7698 + 1637);_ZHJzWL=384104;elseif _ZHJzWL==792516 then;if (10 % 3) == 0 then local _GvQAGz = false; if _GvQAGz then local _hjTNDD = 6126 end end;_ZHJzWL=666935;elseif _ZHJzWL==25107 then;local _BKrTLA = (1589 * 573);_ZHJzWL=792516;elseif _ZHJzWL==40710 then;local _RmjdKa = (351 * 578) * 3;_ZHJzWL=451122;elseif _ZHJzWL==308414 then;local _ggfVPR = (6029 * 2421) * 3;_ZHJzWL=732168;elseif _ZHJzWL==559871 then;local _UAGJIa = true;_ZHJzWL=183445;elseif _ZHJzWL==638521 then;local _DCjEaS = true;_ZHJzWL=0;elseif _ZHJzWL==384592 then;if not _OLlcZr or not _dEiKmy then;_DsKXAm=nil;return nil;end;_ZHJzWL=725977;elseif _ZHJzWL==35838 then;local _AgOnIk = (8219 * 8023);_ZHJzWL=384592;elseif _ZHJzWL==797372 then;_cBGqIK=_dEiKmy;_ZHJzWL=20036;elseif _ZHJzWL==451122 then;local _DcwOLz = (5794 - 662);_ZHJzWL=750806;end;end;end;_nTuFyK[684643]=function(_RjrtBy)local _BKfQSX;local _hgRzEb=348730;while _hgRzEb~=0 do;if _hgRzEb==594267 then;local _cwYVOz = false;_hgRzEb=337926;elseif _hgRzEb==863683 then;local _BIjNyT = false;_hgRzEb=13376;elseif _hgRzEb==185878 then;local _DBGOWH = (9842 + 2877);_hgRzEb=166238;elseif _hgRzEb==348730 then;local _fBQFRp = (4406 - 5124) * 7;_hgRzEb=371685;elseif _hgRzEb==13376 then;local _oErnWD = (2119 - 6566) * 8;_hgRzEb=597248;elseif _hgRzEb==371685 then;local _NmadVy = true;_hgRzEb=321499;elseif _hgRzEb==545983 then;if false then local _KRkNZw = true; if _KRkNZw then local _tTDDGx = 9270 end end;_hgRzEb=381636;elseif _hgRzEb==630509 then;local _pFrcdE = (1775 - 1431);_hgRzEb=34850;elseif _hgRzEb==337926 then;if false then local _YDdoaH = (183 + 3053); local _adXDCN = _YDdoaH * 2 end;_hgRzEb=484558;elseif _hgRzEb==856747 then;if not _BKfQSX then;return nil;end;_hgRzEb=313377;elseif _hgRzEb==484558 then;local _BikIUU = (2660 - 4851) * 9;_hgRzEb=913841;elseif _hgRzEb==236058 then;for _zxNdAh,_atBxkb in ipairs(_BKfQSX)do;if _atBxkb and _atBxkb["\110\097\109\101"]==_RjrtBy then;local _JckmXy=_HfJlGw[_atBxkb["\110\097\109\101"]];if _JckmXy and _JckmXy["\105\116\101\109\084\121\112\101"]=="\102\111\111\100"then;return _zxNdAh;end;end;end;_hgRzEb=223285;elseif _hgRzEb==95817 then;if type(1) == "string" then local _BFucYq = (7815 + 9423); local _StyuLL = _BFucYq * 2 end;_hgRzEb=386698;elseif _hgRzEb==419767 then;local _jFKkoX = (4479 - 2880);_hgRzEb=550155;elseif _hgRzEb==491084 then;local _geuLuO = true;_hgRzEb=419767;elseif _hgRzEb==670638 then;if (10 % 3) == 0 then local _oWEmoN = true; if _oWEmoN then local _pAnGCc = 6662 end end;_hgRzEb=264916;elseif _hgRzEb==139108 then;local _ADPbNb = (3694 + 8856) * 5;_hgRzEb=179462;elseif _hgRzEb==166238 then;local _Pdfmks = true;_hgRzEb=456976;elseif _hgRzEb==695072 then;local _aiAHUF = (8393 * 3331);_hgRzEb=630509;elseif _hgRzEb==917368 then;local _QCtszJ = (154 - 5206);_hgRzEb=863683;elseif _hgRzEb==913841 then;local _pufMzt = (6361 * 4615);_hgRzEb=695072;elseif _hgRzEb==34850 then;local _tCNKGc = (1409 * 9415);_hgRzEb=856747;elseif _hgRzEb==159454 then;local _JtqSVM = (7697 - 8332) * 9;_hgRzEb=95817;elseif _hgRzEb==456976 then;local _PkqmeA = (3958 * 6224) * 2;_hgRzEb=139108;elseif _hgRzEb==597248 then;_BKfQSX=_fCkuiq["\068\097\116\097"]and _fCkuiq["\068\097\116\097"]["\105\110\118\101\110\116\111\114\121"];_hgRzEb=594267;elseif _hgRzEb==313377 then;local _pgizPV = true;_hgRzEb=159454;elseif _hgRzEb==550155 then;local _ClZZfT = (7540 * 1003) * 5;_hgRzEb=545983;elseif _hgRzEb==386698 then;local _wgdFAb = (581 * 4595);_hgRzEb=137990;elseif _hgRzEb==381636 then;return nil;elseif _hgRzEb==321499 then;if ("x" == "y") then local _ouHZKe = true; if _ouHZKe then local _jOPayV = 9811 end end;_hgRzEb=553669;elseif _hgRzEb==223285 then;local _LUhCZX = (8814 - 8206);_hgRzEb=491084;elseif _hgRzEb==265524 then;if (10 % 3) == 0 then local _tjAXkj = (7861 + 9701); local _mabajn = _tjAXkj * 2 end;_hgRzEb=185878;elseif _hgRzEb==264916 then;if (1 == 2) then local _QhetTU = (8291 + 1338); local _NWvVfe = _QhetTU * 2 end;_hgRzEb=0;elseif _hgRzEb==553669 then;if (3 * 3) == 10 then for _zHSCVs = 1, 4 do local _rUIUak = _zHSCVs * 1713 end end;_hgRzEb=917368;elseif _hgRzEb==179462 then;local _efGiBu = (9998 - 5674) * 5;_hgRzEb=670638;elseif _hgRzEb==137990 then;local _gwdjrP = (1566 + 7692) * 1;_hgRzEb=236058;end;end;end;_nTuFyK[951354]=function()local _cArenI;local _OapIKf=824488;while _OapIKf~=0 do;if _OapIKf==279701 then;local _yvjeVb = true;_OapIKf=401119;elseif _OapIKf==500990 then;local _UTEKUw = (6384 * 5477);_OapIKf=388371;elseif _OapIKf==388371 then;local _mRTKTd = true;_OapIKf=263270;elseif _OapIKf==209437 then;if (1 == 2) then for _fWJtcv = 1, 4 do local _nTVdGg = _fWJtcv * 4603 end end;_OapIKf=348772;elseif _OapIKf==82812 then;local _ZCFEko = (3476 - 7875);_OapIKf=11788;elseif _OapIKf==844942 then;local _vIStWQ = (7967 + 3921) * 6;_OapIKf=75952;elseif _OapIKf==586294 then;local _vjzhfo = (7948 - 1390);_OapIKf=209437;elseif _OapIKf==824488 then;if (10 % 3) == 0 then local _vzWQea = true; if _vzWQea then local _VOljpZ = 3273 end end;_OapIKf=675587;elseif _OapIKf==401119 then;local _Bpkine = true;_OapIKf=221412;elseif _OapIKf==960319 then;local _oictXG = true;_OapIKf=208594;elseif _OapIKf==35958 then;local _ZUfUrg = true;_OapIKf=960319;elseif _OapIKf==859983 then;local _Nfbuvv = true;_OapIKf=686752;elseif _OapIKf==221412 then;if type(1) == "string" then local _Irmpkk = (806 + 7980); local _AOQJbk = _Irmpkk * 2 end;_OapIKf=602370;elseif _OapIKf==222809 then;local _fQzeKU = false;_OapIKf=586294;elseif _OapIKf==11788 then;if (1 == 2) then local _PMqKUF = true; if _PMqKUF then local _zwOAjZ = 907 end end;_OapIKf=859983;elseif _OapIKf==785841 then;local _dwNXpj = (7416 - 234);_OapIKf=35958;elseif _OapIKf==678802 then;if (1 == 2) then for _QZdoqn = 1, 2 do local _jSVcOh = _QZdoqn * 3605 end end;_OapIKf=68036;elseif _OapIKf==75952 then;if (3 * 3) == 10 then local _wVZoTd = false; if _wVZoTd then local _pBTTWV = 7256 end end;_OapIKf=438805;elseif _OapIKf==520171 then;local _uwPHgn = (1503 + 3742);_OapIKf=82812;elseif _OapIKf==348772 then;local _DERmLA = (3002 - 5334);_OapIKf=0;elseif _OapIKf==224480 then;return _cArenI["\115\116\097\116\115"]["\102\111\111\100"];elseif _OapIKf==438805 then;local _ReHbQK = (5339 * 7734);_OapIKf=222809;elseif _OapIKf==686752 then;if ("x" == "y") then for _QwNodA = 1, 2 do local _IjjjaB = _QwNodA * 3319 end end;_OapIKf=224480;elseif _OapIKf==263270 then;local _bLYCsQ = (1856 - 870);_OapIKf=598583;elseif _OapIKf==40417 then;local _LZlxfD = (6779 + 4813);_OapIKf=153777;elseif _OapIKf==153777 then;if type(1) == "string" then local _rZcmEF = (7982 + 8446); local _cSsSqe = _rZcmEF * 2 end;_OapIKf=785841;elseif _OapIKf==68036 then;local _FnbRTy = (4971 - 9044);_OapIKf=40417;elseif _OapIKf==695817 then;local _WOapJh = (3356 + 4737) * 4;_OapIKf=520171;elseif _OapIKf==675587 then;local _cIjSkv = (7996 - 4337) * 9;_OapIKf=424426;elseif _OapIKf==424426 then;local _Bmpcvo = (752 * 5693) * 3;_OapIKf=500990;elseif _OapIKf==20336 then;local _VGHBil = true;_OapIKf=279701;elseif _OapIKf==602370 then;if not _cArenI or not _cArenI["\115\116\097\116\115"]then;return nil;end;_OapIKf=678802;elseif _OapIKf==598583 then;local _VjhysH = false;_OapIKf=345071;elseif _OapIKf==345071 then;_cArenI=_fCkuiq["\068\097\116\097"];_OapIKf=20336;elseif _OapIKf==208594 then;local _RDkIrt = false;_OapIKf=695817;end;end;end;_nTuFyK[964725]=function()local _Vhenbj,_zQfUPv,_MOwGxV;local _kOSFbF=291918;while _kOSFbF~=0 do;if _kOSFbF==524677 then;_WZZDfq=false;_kOSFbF=381140;elseif _kOSFbF==728925 then;local _egeBZI = false;_kOSFbF=602520;elseif _kOSFbF==291918 then;local _eePnYG = false;_kOSFbF=420696;elseif _kOSFbF==643540 then;if ("x" == "y") then local _HJVJVv = (5505 + 9929); local _SbgbPM = _HJVJVv * 2 end;_kOSFbF=361098;elseif _kOSFbF==500657 then;task["\119\097\105\116"](_OpkUbD["\095\065\098\104\115\082\119"]);_kOSFbF=520626;elseif _kOSFbF==869650 then;local _QIvJcW = true;_kOSFbF=85547;elseif _kOSFbF==507233 then;local _GJgUXc = (6049 + 3585);_kOSFbF=276123;elseif _kOSFbF==596248 then;local _zyXtAq = true;_kOSFbF=397490;elseif _kOSFbF==276123 then;if not _Vhenbj then;return;end;_kOSFbF=192142;elseif _kOSFbF==723065 then;local _HymOZP = (3420 + 6934) * 9;_kOSFbF=806506;elseif _kOSFbF==476735 then;local _MgwqtE = (5340 * 5130) * 1;_kOSFbF=932482;elseif _kOSFbF==361098 then;local _jPXqNA = false;_kOSFbF=279499;elseif _kOSFbF==263457 then;_Vhenbj=_nTuFyK[684643](_bYKtlO);_kOSFbF=976474;elseif _kOSFbF==696431 then;if (10 % 3) == 0 then local _QMrJCw = (114 + 4038); local _jDlQuB = _QMrJCw * 2 end;_kOSFbF=728925;elseif _kOSFbF==279499 then;local _NGXEIf = false;_kOSFbF=326050;elseif _kOSFbF==192142 then;local _BppAky = true;_kOSFbF=455842;elseif _kOSFbF==968020 then;local _OTADHM = (7237 * 2365);_kOSFbF=869650;elseif _kOSFbF==381140 then;local _OVOYlY = (3023 - 7052) * 5;_kOSFbF=0;elseif _kOSFbF==133971 then;local _vwwDea = (5835 - 3413) * 6;_kOSFbF=196692;elseif _kOSFbF==520626 then;if ("x" == "y") then for _yXWhid = 1, 3 do local _DeoEkQ = _yXWhid * 667 end end;_kOSFbF=953703;elseif _kOSFbF==196692 then;local _YtkaXn = true;_kOSFbF=723065;elseif _kOSFbF==576959 then;if (1 == 2) then local _bqbwzN = true; if _bqbwzN then local _wkwAdd = 1922 end end;_kOSFbF=507233;elseif _kOSFbF==602520 then;local _yiKBnC = (7349 - 8392);_kOSFbF=355151;elseif _kOSFbF==355151 then;if type(1) == "string" then for _VsFdov = 1, 2 do local _kqfJqI = _VsFdov * 8514 end end;_kOSFbF=133971;elseif _kOSFbF==758061 then;_WZZDfq=true;_kOSFbF=596248;elseif _kOSFbF==420696 then;if _WZZDfq or not _BzizwB or not _rGMNhm then;return;end;_kOSFbF=968020;elseif _kOSFbF==976474 then;local _kRrzrf = (7993 + 4115);_kOSFbF=102409;elseif _kOSFbF==132710 then;local _MrmpXy = true;_kOSFbF=462675;elseif _kOSFbF==412735 then;local _jOiNTH = false;_kOSFbF=500657;elseif _kOSFbF==102409 then;local _nzEENV = (9747 - 5859);_kOSFbF=576959;elseif _kOSFbF==397490 then;local _yeEtMG = (4413 - 9604) * 8;_kOSFbF=643540;elseif _kOSFbF==932482 then;if (3 * 3) == 10 then local _qAqghY = (2398 + 370); local _QKjCEs = _qAqghY * 2 end;_kOSFbF=132710;elseif _kOSFbF==806506 then;if (3 * 3) == 10 then local _mQiMSX = false; if _mQiMSX then local _QIrEYa = 2606 end end;_kOSFbF=769773;elseif _kOSFbF==85547 then;local _DTbxIF = (7773 + 9428);_kOSFbF=263457;elseif _kOSFbF==953703 then;local _WbwHpT = (4469 + 9809) * 2;_kOSFbF=645603;elseif _kOSFbF==645603 then;if (10 % 3) == 0 then local _KXLelv = (4868 + 1960); local _voFmgI = _KXLelv * 2 end;_kOSFbF=476735;elseif _kOSFbF==326050 then;_zQfUPv,_MOwGxV=pcall(function();_wAwIYu["\085\115\101\066\097\103\073\116\101\109"]["\115\101\110\100"](_Vhenbj);end);_kOSFbF=696431;elseif _kOSFbF==462675 then;local _WfdNSa = (164 * 9804) * 7;_kOSFbF=524677;elseif _kOSFbF==455842 then;local _cBYsjP = (7014 - 99);_kOSFbF=758061;elseif _kOSFbF==769773 then;if not _zQfUPv then;_nTuFyK[872572]("\097\117\116\111\101\097\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\065\117\116\111\032\069\097\116\032\069\114\114\111\114\058",_MOwGxV);end;_kOSFbF=412735;end;end;end;_nTuFyK[681571]=function()local _FATwiE,_RIURqn;local _vkNKFK=450519;while _vkNKFK~=0 do;if _vkNKFK==814448 then;local _jgUWAe = (8610 + 2693);_vkNKFK=785662;elseif _vkNKFK==727479 then;local _yznBUV = (1901 * 1182);_vkNKFK=0;elseif _vkNKFK==576165 then;local _IrGMAa = (866 * 6897);_vkNKFK=250901;elseif _vkNKFK==785662 then;local _qjveOm = (355 - 6581);_vkNKFK=678129;elseif _vkNKFK==416836 then;if (3 * 3) == 10 then for _JIHXat = 1, 3 do local _JxarsA = _JIHXat * 7944 end end;_vkNKFK=619620;elseif _vkNKFK==224568 then;local _fIXTkt = (3828 - 5850) * 1;_vkNKFK=587112;elseif _vkNKFK==742662 then;if (3 * 3) == 10 then for _ebbqcO = 1, 3 do local _mBTiql = _ebbqcO * 2787 end end;_vkNKFK=299750;elseif _vkNKFK==931041 then;if (1 == 2) then local _sUsZAm = true; if _sUsZAm then local _Mpxnox = 9597 end end;_vkNKFK=416836;elseif _vkNKFK==951819 then;local _xoSVzn = false;_vkNKFK=727479;elseif _vkNKFK==619620 then;local _IUjBEP = true;_vkNKFK=891133;elseif _vkNKFK==704279 then;local _nCIJui = (3205 - 470);_vkNKFK=413200;elseif _vkNKFK==891133 then;return _RIURqn;elseif _vkNKFK==935008 then;local _nHWyXx = true;_vkNKFK=224568;elseif _vkNKFK==812963 then;_RIURqn={};_vkNKFK=586061;elseif _vkNKFK==996407 then;_FATwiE=_fCkuiq["\068\097\116\097"];_vkNKFK=915951;elseif _vkNKFK==915951 then;local _eOoKEQ = (4025 * 5274) * 9;_vkNKFK=814448;elseif _vkNKFK==450489 then;local _wKNhNk = (6648 - 2208) * 5;_vkNKFK=812963;elseif _vkNKFK==678129 then;local _IldaCk = (3804 + 728);_vkNKFK=193994;elseif _vkNKFK==134515 then;if type(1) == "string" then local _BNKtBb = true; if _BNKtBb then local _modkXP = 2290 end end;_vkNKFK=704279;elseif _vkNKFK==913939 then;local _xnJYOr = (4772 + 6662);_vkNKFK=960910;elseif _vkNKFK==587112 then;for _sLWuZr,_mdvfsq in ipairs(_FATwiE["\105\110\118\101\110\116\111\114\121"])do;local _lYJYpa=_mdvfsq["\110\097\109\101"];local _GnBVxa=_lYJYpa and _HfJlGw[_lYJYpa];if _GnBVxa and _GnBVxa["\103\114\111\119\115"]and _GnBVxa["\105\116\101\109\084\121\112\101"]=="\102\111\111\100"then;table["\105\110\115\101\114\116"](_RIURqn,_lYJYpa);end;end;_vkNKFK=134515;elseif _vkNKFK==820306 then;local _FnrTwp = true;_vkNKFK=576165;elseif _vkNKFK==615105 then;local _vtxtLD = true;_vkNKFK=908846;elseif _vkNKFK==250901 then;local _dUqYaY = (904 * 8325) * 9;_vkNKFK=742662;elseif _vkNKFK==430171 then;local _JEZxKq = (5344 - 8692);_vkNKFK=931041;elseif _vkNKFK==241590 then;local _QpTcvR = true;_vkNKFK=495056;elseif _vkNKFK==495513 then;local _JJILBg = (7653 - 3546);_vkNKFK=430171;elseif _vkNKFK==299750 then;if not _FATwiE or not _FATwiE["\105\110\118\101\110\116\111\114\121"]then;return{};end;_vkNKFK=450489;elseif _vkNKFK==450519 then;if ("x" == "y") then for _Osnsgg = 1, 4 do local _ekafrv = _Osnsgg * 9157 end end;_vkNKFK=615105;elseif _vkNKFK==960910 then;if false then for _ntxkWG = 1, 5 do local _WEczlI = _ntxkWG * 7832 end end;_vkNKFK=935008;elseif _vkNKFK==193994 then;local _FcSkxq = false;_vkNKFK=820306;elseif _vkNKFK==586061 then;if (10 % 3) == 0 then local _dPwVBG = (9535 + 1378); local _AkRKTp = _dPwVBG * 2 end;_vkNKFK=913939;elseif _vkNKFK==414660 then;local _TFwUNI = true;_vkNKFK=68100;elseif _vkNKFK==908846 then;local _KPmupi = true;_vkNKFK=241590;elseif _vkNKFK==413200 then;local _wAMWzm = (5515 - 3000);_vkNKFK=495513;elseif _vkNKFK==495056 then;local _FCUVuQ = (4791 - 3139);_vkNKFK=996407;elseif _vkNKFK==68100 then;if (1 == 2) then for _cbSvxz = 1, 5 do local _PsTcxG = _cbSvxz * 7408 end end;_vkNKFK=951819;end;end;end;_nTuFyK[710335]=function()local _gqgbeb=977911;while _gqgbeb~=0 do;if _gqgbeb==252648 then;local _yKZDDA = (1876 - 9966);_gqgbeb=496300;elseif _gqgbeb==950966 then;local _pdzVog = (55 + 1292);_gqgbeb=673627;elseif _gqgbeb==891280 then;local _PzAObv = (482 - 4977);_gqgbeb=4506;elseif _gqgbeb==496300 then;_cOyUxK=nil;_gqgbeb=388402;elseif _gqgbeb==798019 then;if (1 == 2) then local _XFNuvK = false; if _XFNuvK then local _ASKpbd = 8045 end end;_gqgbeb=634067;elseif _gqgbeb==977911 then;if (1 == 2) then local _VgYPLu = true; if _VgYPLu then local _CJmBhl = 3575 end end;_gqgbeb=121996;elseif _gqgbeb==638825 then;local _rhSQjF = (7757 - 4221);_gqgbeb=227694;elseif _gqgbeb==89335 then;if ("x" == "y") then local _CygAeJ = (1903 + 4409); local _geugRe = _CygAeJ * 2 end;_gqgbeb=891280;elseif _gqgbeb==649385 then;local _MGWqtK = false;_gqgbeb=849571;elseif _gqgbeb==634067 then;local _uCRHbG = (8754 + 8634);_gqgbeb=222616;elseif _gqgbeb==129177 then;local _rMOPlS = false;_gqgbeb=0;elseif _gqgbeb==118006 then;local _nolMyw = false;_gqgbeb=247266;elseif _gqgbeb==328080 then;local _hCZedR = true;_gqgbeb=950966;elseif _gqgbeb==227694 then;if type(1) == "string" then for _FLBHJB = 1, 2 do local _aOBBah = _FLBHJB * 6021 end end;_gqgbeb=411988;elseif _gqgbeb==121996 then;local _DOvdUS = false;_gqgbeb=750954;elseif _gqgbeb==989726 then;local _gdqnjA = (1823 - 7799);_gqgbeb=649385;elseif _gqgbeb==849571 then;local _MWRAgk = (3211 + 8505) * 8;_gqgbeb=252648;elseif _gqgbeb==664894 then;local _cSSFYs = (7640 + 3527) * 3;_gqgbeb=902839;elseif _gqgbeb==194678 then;local _ZwtpXx = (6353 * 6300);_gqgbeb=469730;elseif _gqgbeb==673627 then;local _eByVeR = false;_gqgbeb=433256;elseif _gqgbeb==4506 then;local _MnqJpU = (531 * 5305) * 2;_gqgbeb=798019;elseif _gqgbeb==429630 then;if (1 == 2) then local _pWritE = false; if _pWritE then local _aIwryr = 2015 end end;_gqgbeb=664894;elseif _gqgbeb==388402 then;local _BZMqPI = false;_gqgbeb=731323;elseif _gqgbeb==411988 then;local _ePOzUQ = (5843 - 2617);_gqgbeb=118006;elseif _gqgbeb==222616 then;local _gCTxnn = (4096 + 8639);_gqgbeb=194678;elseif _gqgbeb==731323 then;local _URPAvT = false;_gqgbeb=638825;elseif _gqgbeb==750954 then;local _sxtMuw = true;_gqgbeb=989726;elseif _gqgbeb==887175 then;_kwdGgb=nil;_gqgbeb=328080;elseif _gqgbeb==902839 then;if ("x" == "y") then for _gODRwo = 1, 2 do local _jEGSmy = _gODRwo * 827 end end;_gqgbeb=887175;elseif _gqgbeb==433256 then;local _aXKxps = (7512 - 9832) * 4;_gqgbeb=963382;elseif _gqgbeb==247266 then;local _FuBwlq = (8045 - 7856) * 5;_gqgbeb=429630;elseif _gqgbeb==963382 then;if type(1) == "string" then for _AdRfgx = 1, 4 do local _afPtee = _AdRfgx * 6386 end end;_gqgbeb=631786;elseif _gqgbeb==469730 then;local _lfcrHa = false;_gqgbeb=129177;elseif _gqgbeb==631786 then;if (10 % 3) == 0 then for _QjLRrS = 1, 2 do local _VOMOrn = _QjLRrS * 2053 end end;_gqgbeb=89335;end;end;end;_nTuFyK[718833]=function()local _fNWQyy,_pGDgha,_KNrSgg,_yJDBhh,_wouNRf,_gyCQMj;local _OOXCKo=545539;while _OOXCKo~=0 do;if _OOXCKo==981654 then;if (1 == 2) then local _jhoyEe = true; if _jhoyEe then local _fsnBpU = 418 end end;_OOXCKo=14620;elseif _OOXCKo==126717 then;if _gyCQMj or not _kwdGgb or _kwdGgb["\115\108\111\116"]~=_pGDgha then;_cOyUxK=_yJDBhh;_kwdGgb={name=_yJDBhh,slot=_pGDgha,range=_wouNRf["\112\108\097\110\116\082\097\110\103\101"]or(2 * 4),plantSpeed=_wouNRf["\112\108\097\110\116\083\112\101\101\100"]or 0.8,speed=_wouNRf["\115\112\101\101\100"]or 0.333333};end;_OOXCKo=329288;elseif _OOXCKo==671660 then;if ("x" == "y") then local _gCuwKR = (911 + 1510); local _VfDVZg = _gCuwKR * 2 end;_OOXCKo=535354;elseif _OOXCKo==442447 then;local _nmzosb = (4165 * 5965) * 4;_OOXCKo=59290;elseif _OOXCKo==480951 then;local _vShBfB = (8343 * 1171);_OOXCKo=18057;elseif _OOXCKo==189322 then;local _hoHxuM = (6957 - 704);_OOXCKo=94479;elseif _OOXCKo==592070 then;if (1 == 2) then for _nsSJci = 1, 4 do local _YxoZGg = _nsSJci * 878 end end;_OOXCKo=336307;elseif _OOXCKo==153012 then;_fNWQyy=_fCkuiq["\068\097\116\097"];_OOXCKo=304728;elseif _OOXCKo==336307 then;local _gDqxXq = (3380 - 3016) * 3;_OOXCKo=291197;elseif _OOXCKo==386198 then;local _PaDANn = (7511 + 1141) * 9;_OOXCKo=743529;elseif _OOXCKo==549324 then;_KNrSgg=_fNWQyy["\116\111\111\108\098\097\114"][_pGDgha];_OOXCKo=886853;elseif _OOXCKo==512164 then;local _AdXZfR = (8902 - 7712) * 4;_OOXCKo=788928;elseif _OOXCKo==840950 then;return true;elseif _OOXCKo==886853 then;local _UPdWeT = (2961 + 6998);_OOXCKo=209094;elseif _OOXCKo==287771 then;if (1 == 2) then local _UYdsty = (9790 + 1401); local _JVQlTm = _UYdsty * 2 end;_OOXCKo=630473;elseif _OOXCKo==69929 then;_wouNRf=_HfJlGw[_yJDBhh];_OOXCKo=392655;elseif _OOXCKo==506876 then;local _vLKAOX = (828 + 3045);_OOXCKo=721334;elseif _OOXCKo==55599 then;if false then local _nLdcSG = false; if _nLdcSG then local _omEtVX = 7871 end end;_OOXCKo=126717;elseif _OOXCKo==94479 then;_yJDBhh=_KNrSgg["\110\097\109\101"];_OOXCKo=69929;elseif _OOXCKo==743529 then;if not _pGDgha then;_nTuFyK[710335]();return false;end;_OOXCKo=512164;elseif _OOXCKo==944634 then;if (10 % 3) == 0 then local _jVqqgP = (1530 + 7978); local _drSPgl = _jVqqgP * 2 end;_OOXCKo=557696;elseif _OOXCKo==184421 then;if not _fNWQyy or not _fNWQyy["\116\111\111\108\098\097\114"]then;_nTuFyK[710335]();return false;end;_OOXCKo=443100;elseif _OOXCKo==18057 then;local _MMHmqo = true;_OOXCKo=549324;elseif _OOXCKo==721334 then;local _eMITsi = false;_OOXCKo=779112;elseif _OOXCKo==410710 then;local _QijdHA = (1944 * 4978) * 1;_OOXCKo=592070;elseif _OOXCKo==291197 then;local _STEkCg = true;_OOXCKo=840950;elseif _OOXCKo==392655 then;if not _wouNRf or _wouNRf["\116\111\111\108\084\121\112\101"]~="\072\111\101"then;_nTuFyK[710335]();return false;end;_OOXCKo=442447;elseif _OOXCKo==443100 then;local _GeuwoB = (9287 * 5731) * 1;_OOXCKo=506876;elseif _OOXCKo==156041 then;local _USBKMg = (2209 - 5241) * 9;_OOXCKo=675476;elseif _OOXCKo==209094 then;if not _KNrSgg or not _KNrSgg["\110\097\109\101"]then;_nTuFyK[710335]();return false;end;_OOXCKo=189322;elseif _OOXCKo==545539 then;local _sBTath = (6446 * 7063);_OOXCKo=153012;elseif _OOXCKo==675476 then;local _TAlpPD = (7476 * 2123) * 1;_OOXCKo=509921;elseif _OOXCKo==509921 then;local _fEwOee = (7012 - 1551);_OOXCKo=671660;elseif _OOXCKo==593140 then;if false then local _pbhwXX = false; if _pbhwXX then local _GcSMie = 8521 end end;_OOXCKo=981654;elseif _OOXCKo==329288 then;if _gyCQMj then;print("\091\080\114\111\106\101\099\116\032\052\050\093\032\068\101\116\101\099\116\101\100\032\072\111\101\058",_yJDBhh);pcall(function();_kVqjmm["\100\114\097\119\070\111\111\100"](_yJDBhh);end);end;_OOXCKo=410710;elseif _OOXCKo==535354 then;local _fdjMVq = (7276 * 4695);_OOXCKo=593140;elseif _OOXCKo==304728 then;local _rkLRwm = (2241 + 4687);_OOXCKo=184421;elseif _OOXCKo==973451 then;local _lXiiXq = (4844 * 2872);_OOXCKo=386198;elseif _OOXCKo==630473 then;if (3 * 3) == 10 then local _XtKUxU = false; if _XtKUxU then local _HFBMyE = 4240 end end;_OOXCKo=55599;elseif _OOXCKo==788928 then;local _VndXNz = true;_OOXCKo=480951;elseif _OOXCKo==779112 then;_pGDgha=_fNWQyy["\101\113\117\105\112\112\101\100"];_OOXCKo=973451;elseif _OOXCKo==59290 then;local _NKqlMw = (9247 + 5784) * 3;_OOXCKo=156041;elseif _OOXCKo==11697 then;local _PzcibG = true;_OOXCKo=0;elseif _OOXCKo==557696 then;local _pFsNgA = (2995 - 8728);_OOXCKo=287771;elseif _OOXCKo==14620 then;_gyCQMj=_cOyUxK~=_yJDBhh;_OOXCKo=944634;end;end;end;_nTuFyK[176030]=function(_CGrZVk)local _OnphrU,_ksxYMO,_uCNvrv,_dVMITN;local _EsQDda=36136;while _EsQDda~=0 do;if _EsQDda==378336 then;local _jzwIYN = (8448 * 9347);_EsQDda=752796;elseif _EsQDda==27017 then;local _mxpTIZ = (8094 + 5214) * 4;_EsQDda=900382;elseif _EsQDda==48614 then;_usCxaM=_OnphrU;_EsQDda=896544;elseif _EsQDda==540704 then;local _OcpUsl = true;_EsQDda=529850;elseif _EsQDda==395544 then;local _kiztiI = true;_EsQDda=921100;elseif _EsQDda==311432 then;if (1 == 2) then local _SPJFni = false; if _SPJFni then local _mpgtYN = 8756 end end;_EsQDda=322009;elseif _EsQDda==206169 then;if (3 * 3) == 10 then local _sxyRVQ = false; if _sxyRVQ then local _XolTpW = 3921 end end;_EsQDda=813207;elseif _EsQDda==108332 then;if type(1) == "string" then local _PkRlUw = false; if _PkRlUw then local _gkwucm = 200 end end;_EsQDda=749332;elseif _EsQDda==291858 then;if not _ksxYMO then;_nTuFyK[872572]("\116\111\111\108\098\097\114","\091\080\114\111\106\101\099\116\032\052\050\093\032\084\111\111\108\098\097\114\032\101\114\114\111\114\058",_uCNvrv);return false;end;_EsQDda=651995;elseif _EsQDda==651995 then;local _wYjeAx = (5085 + 9452) * 7;_EsQDda=652016;elseif _EsQDda==211588 then;local _VuARCf = (9121 * 5832);_EsQDda=914578;elseif _EsQDda==579545 then;if type(1) == "string" then local _UdxmcV = false; if _UdxmcV then local _VCmDRA = 1260 end end;_EsQDda=439001;elseif _EsQDda==439001 then;_OnphrU=_uRiIUH[_CGrZVk];_EsQDda=423728;elseif _EsQDda==600570 then;local _NqZOMO = true;_EsQDda=390248;elseif _EsQDda==896544 then;_ksxYMO,_uCNvrv=pcall(function();_kVqjmm["\100\114\097\119\070\111\111\100"](_cOyUxK);end);_EsQDda=291858;elseif _EsQDda==581021 then;local _aVMyoa = false;_EsQDda=201725;elseif _EsQDda==383581 then;local _BxPOiD = (2963 + 2896) * 3;_EsQDda=378336;elseif _EsQDda==652016 then;local _YlRiYg = true;_EsQDda=130922;elseif _EsQDda==856943 then;local _QNLVlQ = (6328 + 3606) * 4;_EsQDda=778763;elseif _EsQDda==943927 then;local _ZXBIeG = (6641 - 1047);_EsQDda=311432;elseif _EsQDda==900382 then;if not table["\102\105\110\100"](_OpkUbD["\095\099\088\071\079\081\109"],_CGrZVk)then;return false;end;_EsQDda=753693;elseif _EsQDda==36136 then;if ("x" == "y") then for _KDoPwy = 1, 2 do local _GsQQPf = _KDoPwy * 9177 end end;_EsQDda=27017;elseif _EsQDda==921100 then;if ("x" == "y") then for _MQxADF = 1, 2 do local _IFcySa = _MQxADF * 3065 end end;_EsQDda=206169;elseif _EsQDda==749332 then;if (10 % 3) == 0 then local _HKQECG = true; if _HKQECG then local _jhyWVu = 741 end end;_EsQDda=856943;elseif _EsQDda==913136 then;if not _OnphrU then;_nTuFyK[872572]("\105\100".._CGrZVk,"\091\080\114\111\106\101\099\116\032\052\050\093\032\070\114\117\105\116\032\073\068\032\109\105\115\115\105\110\103\058",_CGrZVk);return false;end;_EsQDda=160623;elseif _EsQDda==524473 then;local _iFqnqu = (7029 * 3510);_EsQDda=600570;elseif _EsQDda==423728 then;local _lSlSfO = (4409 - 7349) * 1;_EsQDda=913136;elseif _EsQDda==322009 then;if not _fCkuiq["\104\097\115\073\116\101\109"](_CGrZVk)then;_nTuFyK[872572]("\105\110\118".._CGrZVk,"\091\080\114\111\106\101\099\116\032\052\050\093\032\070\114\117\105\116\032\110\111\116\032\105\110\032\105\110\118\101\110\116\111\114\121\058",_CGrZVk);return false;end;_EsQDda=869705;elseif _EsQDda==813207 then;local _OWQPbK = (1463 - 7885);_EsQDda=943927;elseif _EsQDda==130922 then;_dVMITN=_nTuFyK[681571]();_EsQDda=211588;elseif _EsQDda==753693 then;local _jMreuP = (5278 - 1695);_EsQDda=383581;elseif _EsQDda==390248 then;local _ZamBqW = true;_EsQDda=0;elseif _EsQDda==671402 then;local _evTKJu = true;_EsQDda=48614;elseif _EsQDda==778763 then;if not _nTuFyK[718833]()then;return false;end;_EsQDda=540704;elseif _EsQDda==84468 then;_mYcgXc=_CGrZVk;_EsQDda=36877;elseif _EsQDda==914578 then;local _pBHuuh = (5492 * 2138);_EsQDda=581021;elseif _EsQDda==201725 then;for _Mftymo=((1 + 9677) - 9677),#_dVMITN do;if _kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]==_CGrZVk then;break;end;_kVqjmm["\115\119\097\112\070\111\111\100"]();end;_EsQDda=913370;elseif _EsQDda==752796 then;local _agtcOt = false;_EsQDda=579545;elseif _EsQDda==36877 then;local _zjbZCC = false;_EsQDda=671402;elseif _EsQDda==183693 then;return _kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]==_CGrZVk;elseif _EsQDda==913370 then;local _oUCdyT = true;_EsQDda=183693;elseif _EsQDda==869705 then;local _lJNbFC = false;_EsQDda=108332;elseif _EsQDda==160623 then;local _LLTjWW = false;_EsQDda=395544;elseif _EsQDda==529850 then;if ("x" == "y") then local _kcuKsY = (6921 + 1194); local _rhkzAS = _kcuKsY * 2 end;_EsQDda=84468;end;end;end;_nTuFyK[259392]=function(_bpIPlN)local _CVDscL,_zQTpQd,_xTHNRS;local _hWDvQs=265984;while _hWDvQs~=0 do;if _hWDvQs==522146 then;local _wLHrSe = true;_hWDvQs=463824;elseif _hWDvQs==745829 then;local _MzLvxY = (5928 * 350) * 7;_hWDvQs=245503;elseif _hWDvQs==788955 then;if false then for _VRoTnl = 1, 4 do local _JrvWQn = _VRoTnl * 1767 end end;_hWDvQs=522146;elseif _hWDvQs==367283 then;if (10 % 3) == 0 then for _lwNWPm = 1, 4 do local _EvQOvB = _lwNWPm * 7099 end end;_hWDvQs=619675;elseif _hWDvQs==245503 then;local _upezwf = false;_hWDvQs=712884;elseif _hWDvQs==894641 then;local _UvrXVN = true;_hWDvQs=964723;elseif _hWDvQs==712884 then;local _UvtWjt = false;_hWDvQs=291032;elseif _hWDvQs==88027 then;local _JSSxWV = false;_hWDvQs=254670;elseif _hWDvQs==894422 then;local _NKaeIb = (598 - 4066);_hWDvQs=67811;elseif _hWDvQs==472650 then;local _rqkLQR = (2376 * 1880);_hWDvQs=894422;elseif _hWDvQs==67811 then;if (10 % 3) == 0 then for _yLTLBK = 1, 5 do local _paKezy = _yLTLBK * 2305 end end;_hWDvQs=746389;elseif _hWDvQs==441221 then;local _MqXkKf = (3946 * 2801) * 3;_hWDvQs=943841;elseif _hWDvQs==388252 then;local _eFHbnk = false;_hWDvQs=8215;elseif _hWDvQs==419023 then;if (3 * 3) == 10 then for _egKTYk = 1, 5 do local _qMzgGP = _egKTYk * 4886 end end;_hWDvQs=924865;elseif _hWDvQs==937684 then;local _yzGXoN = (8058 - 7020);_hWDvQs=834707;elseif _hWDvQs==254670 then;local _OSfLeC = (8820 * 3713) * 8;_hWDvQs=613773;elseif _hWDvQs==77956 then;local _WuTsaE = (1155 * 1746) * 6;_hWDvQs=219221;elseif _hWDvQs==358868 then;local _YuWHgx = true;_hWDvQs=77956;elseif _hWDvQs==924865 then;local _swAKGg = (6859 * 3291) * 5;_hWDvQs=441221;elseif _hWDvQs==834707 then;local _WwMKfX = (2410 - 2900) * 9;_hWDvQs=358868;elseif _hWDvQs==754987 then;_zQTpQd=_iRlpTw["\103\101\116\083\101\114\118\101\114\084\105\109\101"](true);_hWDvQs=836148;elseif _hWDvQs==260901 then;_xTHNRS=_CVDscL["\108\097\115\116\084\111\111\108\085\115\101"]or(9024 + (-9024));_hWDvQs=367283;elseif _hWDvQs==758239 then;local _PtuBNg = (6312 + 9692) * 6;_hWDvQs=894641;elseif _hWDvQs==619675 then;local _sqUlUu = true;_hWDvQs=419023;elseif _hWDvQs==463824 then;local _baLWRx = (3935 - 4388) * 7;_hWDvQs=88027;elseif _hWDvQs==8215 then;local _GyDome = true;_hWDvQs=0;elseif _hWDvQs==265984 then;local _HzLxJA = (6910 * 7789) * 5;_hWDvQs=852025;elseif _hWDvQs==708008 then;return _zQTpQd-_xTHNRS>=_bpIPlN;elseif _hWDvQs==219221 then;if ("x" == "y") then local _gQKBFH = true; if _gQKBFH then local _HxAOcw = 1616 end end;_hWDvQs=745829;elseif _hWDvQs==613773 then;local _FjVEyL = (6312 + 7221);_hWDvQs=388252;elseif _hWDvQs==291032 then;if type(1) == "string" then for _DuLmJw = 1, 5 do local _KYftga = _DuLmJw * 1647 end end;_hWDvQs=754987;elseif _hWDvQs==852025 then;if ("x" == "y") then local _sCUqjf = false; if _sCUqjf then local _cJZRqW = 9959 end end;_hWDvQs=472650;elseif _hWDvQs==836148 then;local _kfKpzL = (4418 * 5594) * 2;_hWDvQs=260901;elseif _hWDvQs==943841 then;if (10 % 3) == 0 then for _iybxiU = 1, 4 do local _MAZEtR = _iybxiU * 7820 end end;_hWDvQs=708008;elseif _hWDvQs==746389 then;_CVDscL=_fCkuiq["\068\097\116\097"];_hWDvQs=758239;elseif _hWDvQs==964723 then;local _mAwgaE = false;_hWDvQs=191152;elseif _hWDvQs==191152 then;if not _CVDscL then return false end;_hWDvQs=937684;end;end;end;_nTuFyK[981331]=function()local _OzgbPw;local _EPLKqZ=299368;while _EPLKqZ~=0 do;if _EPLKqZ==467028 then;local _IiNOpk = (2944 * 1743) * 7;_EPLKqZ=693792;elseif _EPLKqZ==431591 then;local _JgNvYF = (1727 + 5855) * 4;_EPLKqZ=528893;elseif _EPLKqZ==706090 then;if ("x" == "y") then local _WGaMmk = (9709 + 1620); local _YZBXRh = _WGaMmk * 2 end;_EPLKqZ=216491;elseif _EPLKqZ==739702 then;local _WdzSxb = (3499 - 5560) * 5;_EPLKqZ=114434;elseif _EPLKqZ==91120 then;if _OzgbPw then;_OzgbPw["\108\097\115\116\084\111\111\108\085\115\101"]=_iRlpTw["\103\101\116\083\101\114\118\101\114\084\105\109\101"](true);end;_EPLKqZ=472208;elseif _EPLKqZ==865325 then;if false then for _zhlAxQ = 1, 5 do local _htOmlA = _zhlAxQ * 412 end end;_EPLKqZ=91120;elseif _EPLKqZ==114434 then;local _aLFdjf = (6499 - 7123);_EPLKqZ=432141;elseif _EPLKqZ==216491 then;local _RirzgJ = (2859 * 8909) * 2;_EPLKqZ=192665;elseif _EPLKqZ==238454 then;local _SktvTM = (5076 - 3554) * 3;_EPLKqZ=92584;elseif _EPLKqZ==693792 then;local _tlKWYQ = false;_EPLKqZ=805671;elseif _EPLKqZ==491022 then;if false then local _LGmzSK = true; if _LGmzSK then local _mSuhhQ = 4874 end end;_EPLKqZ=767041;elseif _EPLKqZ==948701 then;local _psTBmH = false;_EPLKqZ=846339;elseif _EPLKqZ==953802 then;local _EciJaP = (2091 - 4224) * 6;_EPLKqZ=0;elseif _EPLKqZ==153265 then;_OzgbPw=_fCkuiq["\068\097\116\097"];_EPLKqZ=184063;elseif _EPLKqZ==472208 then;local _gyEiAK = true;_EPLKqZ=898592;elseif _EPLKqZ==811017 then;local _dIncJU = (2578 * 9211);_EPLKqZ=238454;elseif _EPLKqZ==321830 then;if (1 == 2) then local _gwarVR = (9097 + 3298); local _VgJGVV = _gwarVR * 2 end;_EPLKqZ=431591;elseif _EPLKqZ==898592 then;local _toWzRc = false;_EPLKqZ=948701;elseif _EPLKqZ==805671 then;local _uIkVAm = (1362 * 445);_EPLKqZ=777264;elseif _EPLKqZ==777264 then;if (3 * 3) == 10 then for _xZiqto = 1, 4 do local _lHYZnu = _xZiqto * 6102 end end;_EPLKqZ=153265;elseif _EPLKqZ==299368 then;local _JnzEPY = false;_EPLKqZ=739702;elseif _EPLKqZ==528893 then;local _GWSuwY = (415 - 5449);_EPLKqZ=445755;elseif _EPLKqZ==432141 then;if type(1) == "string" then local _iWqZNF = (6276 + 9781); local _oVFKYG = _iWqZNF * 2 end;_EPLKqZ=467028;elseif _EPLKqZ==184063 then;local _bVSzIi = (1266 * 2731) * 9;_EPLKqZ=167786;elseif _EPLKqZ==92584 then;local _tGBQbY = (2040 - 5966);_EPLKqZ=706090;elseif _EPLKqZ==70679 then;if (1 == 2) then local _CqesMU = false; if _CqesMU then local _wkOmJM = 7089 end end;_EPLKqZ=501415;elseif _EPLKqZ==767041 then;local _ouWWEz = (1783 - 7056) * 6;_EPLKqZ=953802;elseif _EPLKqZ==192665 then;local _NIUPnf = (1356 + 4387) * 7;_EPLKqZ=321830;elseif _EPLKqZ==686906 then;local _gXMxDO = false;_EPLKqZ=532645;elseif _EPLKqZ==501415 then;local _sFnQaM = (3641 - 7298);_EPLKqZ=491022;elseif _EPLKqZ==445755 then;local _sFDQOH = (262 * 9169);_EPLKqZ=686906;elseif _EPLKqZ==167786 then;local _vbVGIf = (5863 * 6202) * 4;_EPLKqZ=811017;elseif _EPLKqZ==532645 then;local _buwWkM = false;_EPLKqZ=865325;elseif _EPLKqZ==846339 then;if (3 * 3) == 10 then local _nlpepl = (3101 + 3843); local _KbMGmt = _nlpepl * 2 end;_EPLKqZ=70679;end;end;end;local _ddDveI = true;_nTuFyK[925552]=function(_DogEEr)local _eAdhgv=689042;while _eAdhgv~=0 do;if _eAdhgv==60976 then;local _FZJCPi = (265 - 8980);_eAdhgv=336924;elseif _eAdhgv==268946 then;local _gePzxM = (20 * 1576);_eAdhgv=745497;elseif _eAdhgv==336924 then;local _nUoxFr = (3846 - 1931);_eAdhgv=300977;elseif _eAdhgv==570384 then;local _xkiwvI = false;_eAdhgv=869252;elseif _eAdhgv==32484 then;local _MwqJZe = (1518 - 9635);_eAdhgv=822987;elseif _eAdhgv==745497 then;local _vbUNPC = false;_eAdhgv=382394;elseif _eAdhgv==677282 then;if _DogEEr["\078\097\109\101"]=="\080\108\097\110\116\032\066\111\120"and _DogEEr["\080\097\114\101\110\116"]==_IYmWFu and _DogEEr:IsA("\077\111\100\101\108")then;_uSGjnP[_DogEEr]=true;end;_eAdhgv=726742;elseif _eAdhgv==928704 then;local _lbSMda = (1767 * 835) * 5;_eAdhgv=812441;elseif _eAdhgv==931811 then;local _vSkCjq = (4849 - 2583) * 3;_eAdhgv=60976;elseif _eAdhgv==792970 then;local _HCuidC = (4865 - 7168);_eAdhgv=440366;elseif _eAdhgv==506260 then;if ("x" == "y") then local _YyldWP = (6915 + 9101); local _GDlSYw = _YyldWP * 2 end;_eAdhgv=92425;elseif _eAdhgv==492162 then;local _IDxGuk = (2862 * 1448) * 4;_eAdhgv=787425;elseif _eAdhgv==869252 then;if (1 == 2) then for _IvNISv = 1, 3 do local _huLyue = _IvNISv * 7161 end end;_eAdhgv=0;elseif _eAdhgv==924038 then;local _mDcRlv = false;_eAdhgv=711794;elseif _eAdhgv==711794 then;if (3 * 3) == 10 then local _TKbvPk = true; if _TKbvPk then local _WYntOF = 4071 end end;_eAdhgv=792970;elseif _eAdhgv==726742 then;local _Qthdhr = (4526 + 8322);_eAdhgv=506260;elseif _eAdhgv==787425 then;local _qjgBTv = (3344 - 6555) * 4;_eAdhgv=677282;elseif _eAdhgv==92425 then;local _YdRvwv = (5733 * 2968) * 6;_eAdhgv=636223;elseif _eAdhgv==996274 then;if false then local _qdZKAc = false; if _qdZKAc then local _QVoZFh = 3674 end end;_eAdhgv=570384;elseif _eAdhgv==925468 then;local _fkSXiO = (428 - 8593) * 7;_eAdhgv=996274;elseif _eAdhgv==382394 then;local _VAqRWg = (6372 - 9270);_eAdhgv=931811;elseif _eAdhgv==692782 then;local _VvmBCT = (6936 + 4094) * 4;_eAdhgv=925468;elseif _eAdhgv==822987 then;local _QNITMM = false;_eAdhgv=174695;elseif _eAdhgv==440366 then;if (3 * 3) == 10 then for _DHGQoc = 1, 5 do local _Myibbv = _DHGQoc * 7502 end end;_eAdhgv=491940;elseif _eAdhgv==174695 then;local _JATcog = (5658 + 3657) * 1;_eAdhgv=268946;elseif _eAdhgv==1237 then;local _NSldnN = (6645 * 4808) * 7;_eAdhgv=928704;elseif _eAdhgv==504304 then;local _MNMefm = (5502 - 2114) * 8;_eAdhgv=692782;elseif _eAdhgv==491940 then;if ("x" == "y") then local _UxSJbD = true; if _UxSJbD then local _kulsqf = 8744 end end;_eAdhgv=32484;elseif _eAdhgv==812441 then;local _HrSVDC = true;_eAdhgv=504304;elseif _eAdhgv==689042 then;local _vbGdmy = (3904 * 532);_eAdhgv=960369;elseif _eAdhgv==300977 then;local _juaJAh = (3494 + 6962) * 8;_eAdhgv=492162;elseif _eAdhgv==636223 then;if (10 % 3) == 0 then local _PtuFgM = (9713 + 8601); local _JxsDOB = _PtuFgM * 2 end;_eAdhgv=1237;elseif _eAdhgv==960369 then;if (1 == 2) then local _esCaAp = (5109 + 8597); local _NLZTCn = _esCaAp * 2 end;_eAdhgv=924038;end;end;end;_nTuFyK[659020]=function(_MpRoKJ)local _RrTvpV=148969;while _RrTvpV~=0 do;if _RrTvpV==862501 then;if (10 % 3) == 0 then local _MDowLr = false; if _MDowLr then local _dtShBu = 2242 end end;_RrTvpV=261826;elseif _RrTvpV==407672 then;local _TVbqDu = (8653 + 800);_RrTvpV=193808;elseif _RrTvpV==466247 then;local _wSNYvV = (8757 - 6556) * 9;_RrTvpV=718040;elseif _RrTvpV==621815 then;if (3 * 3) == 10 then local _uxzljF = true; if _uxzljF then local _DOWxGm = 8791 end end;_RrTvpV=676868;elseif _RrTvpV==802386 then;if _uSGjnP[_MpRoKJ]then;_uSGjnP[_MpRoKJ]=nil;local _vTSQKi=_MpRoKJ:GetAttribute("\069\110\116\105\116\121\073\068");if _vTSQKi then;_CGnAMU[_vTSQKi]=nil;end;end;_RrTvpV=946228;elseif _RrTvpV==946228 then;local _CFPSNA = true;_RrTvpV=444545;elseif _RrTvpV==274385 then;local _nRIVoC = (1760 * 2062) * 3;_RrTvpV=823106;elseif _RrTvpV==960417 then;local _UbEaED = true;_RrTvpV=802386;elseif _RrTvpV==779719 then;if (3 * 3) == 10 then local _oORTaz = true; if _oORTaz then local _WgttMe = 1603 end end;_RrTvpV=0;elseif _RrTvpV==718040 then;local _herbDv = (7085 + 163) * 8;_RrTvpV=621815;elseif _RrTvpV==327029 then;local _WYkGEF = (9111 - 1962);_RrTvpV=445240;elseif _RrTvpV==526878 then;local _IceKej = (2594 * 2191) * 2;_RrTvpV=592981;elseif _RrTvpV==592981 then;local _LvgsyD = (1793 - 7421);_RrTvpV=687502;elseif _RrTvpV==261826 then;local _mpXmpO = (541 * 234);_RrTvpV=348504;elseif _RrTvpV==891370 then;local _zWLnEW = (6358 + 8935) * 9;_RrTvpV=274385;elseif _RrTvpV==750632 then;local _sucOTg = (5686 - 7215) * 1;_RrTvpV=862501;elseif _RrTvpV==860986 then;if false then local _KseDAn = (8550 + 7580); local _SbOfzA = _KseDAn * 2 end;_RrTvpV=960417;elseif _RrTvpV==953150 then;local _HnUUKu = false;_RrTvpV=750632;elseif _RrTvpV==823106 then;if type(1) == "string" then local _IPBqdD = false; if _IPBqdD then local _toeOJX = 7581 end end;_RrTvpV=953150;elseif _RrTvpV==665637 then;local _gMUarL = (6303 * 4870);_RrTvpV=760517;elseif _RrTvpV==388802 then;local _LuQcVe = true;_RrTvpV=327029;elseif _RrTvpV==61042 then;if (3 * 3) == 10 then local _dBdBhk = (1732 + 9340); local _lEKuVc = _dBdBhk * 2 end;_RrTvpV=891370;elseif _RrTvpV==445240 then;local _JihbXw = (337 * 2212);_RrTvpV=407238;elseif _RrTvpV==687502 then;local _wgjxBx = true;_RrTvpV=860986;elseif _RrTvpV==760517 then;local _oGUzzs = (9804 + 2362) * 9;_RrTvpV=466247;elseif _RrTvpV==193808 then;local _WXXkMT = (9156 + 1236);_RrTvpV=61042;elseif _RrTvpV==570549 then;local _mFyxgE = (1074 + 6056) * 5;_RrTvpV=526878;elseif _RrTvpV==444545 then;local _BUwLzB = (8054 - 7032) * 5;_RrTvpV=123073;elseif _RrTvpV==348504 then;local _ankGPA = true;_RrTvpV=779719;elseif _RrTvpV==676868 then;if ("x" == "y") then local _AIqYQb = true; if _AIqYQb then local _iMkJPT = 6033 end end;_RrTvpV=570549;elseif _RrTvpV==407238 then;local _pRKfnH = false;_RrTvpV=407672;elseif _RrTvpV==123073 then;if ("x" == "y") then for _ZVBUQz = 1, 4 do local _ljwSiM = _ZVBUQz * 6705 end end;_RrTvpV=388802;elseif _RrTvpV==148969 then;local _zJxVaq = (9517 + 105);_RrTvpV=665637;end;end;end;_nTuFyK[100654]=function(_CzZWiZ)local _zPZemS;local _uFqPHX=4595;while _uFqPHX~=0 do;if _uFqPHX==22292 then;if ("x" == "y") then local _DQyDQr = true; if _DQyDQr then local _zKpGdM = 8606 end end;_uFqPHX=324399;elseif _uFqPHX==250632 then;local _Mmwjiw = (5684 * 7406);_uFqPHX=0;elseif _uFqPHX==415589 then;local _PKwwkD = (5264 - 1744);_uFqPHX=250632;elseif _uFqPHX==112745 then;local _hYcwqh = (3037 - 3756) * 4;_uFqPHX=258598;elseif _uFqPHX==41865 then;local _OnxwVD = true;_uFqPHX=704974;elseif _uFqPHX==265806 then;local _yRoKgU = (4071 + 3939) * 5;_uFqPHX=334515;elseif _uFqPHX==85637 then;local _PITaaB = true;_uFqPHX=151880;elseif _uFqPHX==324399 then;local _rSwfVN = (3607 * 2690);_uFqPHX=713708;elseif _uFqPHX==18621 then;if ("x" == "y") then local _fLqMWn = (5257 + 1798); local _NNjcXg = _fLqMWn * 2 end;_uFqPHX=158176;elseif _uFqPHX==962408 then;local _PIVDvv = (4861 + 5106);_uFqPHX=828242;elseif _uFqPHX==128550 then;local _iQZFch = (3137 + 962);_uFqPHX=421342;elseif _uFqPHX==963328 then;if (1 == 2) then local _HTiZNz = (2501 + 977); local _knUXpH = _HTiZNz * 2 end;_uFqPHX=415589;elseif _uFqPHX==151880 then;local _MoBOna = (966 + 6372);_uFqPHX=962408;elseif _uFqPHX==21769 then;local _VXgkxR = (7039 * 7117) * 6;_uFqPHX=849203;elseif _uFqPHX==937011 then;if (10 % 3) == 0 then for _UCUQMX = 1, 5 do local _fzePwn = _UCUQMX * 2530 end end;_uFqPHX=41865;elseif _uFqPHX==421342 then;if _RUPyvA[_CzZWiZ["\078\097\109\101"]]then;return true;end;_uFqPHX=665797;elseif _uFqPHX==704974 then;_zPZemS=_CzZWiZ:FindFirstAncestorWhichIsA("\077\111\100\101\108");_uFqPHX=469789;elseif _uFqPHX==665797 then;if type(1) == "string" then local _bYxweP = false; if _bYxweP then local _ywwouI = 7827 end end;_uFqPHX=931069;elseif _uFqPHX==629998 then;if (3 * 3) == 10 then for _aOUJHp = 1, 4 do local _GxlAIq = _aOUJHp * 9676 end end;_uFqPHX=589081;elseif _uFqPHX==713708 then;local _HyCGpI = (490 - 7195);_uFqPHX=265806;elseif _uFqPHX==849203 then;local _MTMHEd = (1660 * 1859) * 7;_uFqPHX=963328;elseif _uFqPHX==931069 then;local _sRMrpZ = (5576 - 841);_uFqPHX=22292;elseif _uFqPHX==258598 then;local _fawlra = false;_uFqPHX=128550;elseif _uFqPHX==469789 then;local _wEsJit = (1769 * 6629);_uFqPHX=248853;elseif _uFqPHX==248853 then;local _Bbleel = (676 - 2990) * 7;_uFqPHX=85637;elseif _uFqPHX==739786 then;if false then local _RvkyMa = true; if _RvkyMa then local _dAEurl = 1904 end end;_uFqPHX=937011;elseif _uFqPHX==364286 then;local _SZoDlx = (6297 - 4410);_uFqPHX=629998;elseif _uFqPHX==406846 then;local _gbprGo = (3436 + 2478);_uFqPHX=325671;elseif _uFqPHX==589081 then;if false then local _YbVaJK = false; if _YbVaJK then local _gyNNdF = 9239 end end;_uFqPHX=958289;elseif _uFqPHX==828242 then;return _zPZemS~=nil and _RUPyvA[_zPZemS["\078\097\109\101"]]==true;elseif _uFqPHX==334515 then;local _SeDTGT = (9645 + 3664);_uFqPHX=406846;elseif _uFqPHX==325671 then;local _RCaCtf = (2636 * 655);_uFqPHX=739786;elseif _uFqPHX==158176 then;local _tMWfhP = true;_uFqPHX=21769;elseif _uFqPHX==4595 then;local _RbrCoK = (5576 + 385) * 7;_uFqPHX=364286;elseif _uFqPHX==958289 then;local _WTsIzs = (7969 - 3371) * 9;_uFqPHX=112745;end;end;end;_nTuFyK[869332]=function(_VzaXlJ)local _mpKypO=72132;while _mpKypO~=0 do;if _mpKypO==279622 then;local _mnNzqr = (5702 + 4120) * 1;_mpKypO=652264;elseif _mpKypO==922457 then;if _RRPfbR[_VzaXlJ]then return end;_mpKypO=196270;elseif _mpKypO==767426 then;local _cmZTSm = true;_mpKypO=284327;elseif _mpKypO==408459 then;local _MdPQDP = (1211 + 6631);_mpKypO=725904;elseif _mpKypO==241748 then;local _VZQKnM = (3607 * 3659);_mpKypO=423198;elseif _mpKypO==60666 then;local _wtAHCb = (7744 - 6863) * 5;_mpKypO=645368;elseif _mpKypO==912673 then;local _vOLjUw = (7440 + 500);_mpKypO=135311;elseif _mpKypO==259966 then;local _AwhVwK = (7313 + 647);_mpKypO=814751;elseif _mpKypO==725904 then;if _VzaXlJ:IsA("\080\086\073\110\115\116\097\110\099\101")and _VzaXlJ:IsDescendantOf(workspace)and _nTuFyK[100654](_VzaXlJ)then;_RRPfbR[_VzaXlJ]=true;_zcNuoq=_zcNuoq+((-5200) + 5201);end;_mpKypO=929036;elseif _mpKypO==567508 then;if type(1) == "string" then local _UOrLTf = false; if _UOrLTf then local _CskeWe = 6394 end end;_mpKypO=659138;elseif _mpKypO==837977 then;local _FVfiNO = (2393 * 999) * 4;_mpKypO=390273;elseif _mpKypO==423198 then;local _vpasDo = (2346 - 2240) * 6;_mpKypO=447226;elseif _mpKypO==390273 then;local _THVFBh = (2232 - 7922);_mpKypO=326151;elseif _mpKypO==850965 then;if (1 == 2) then local _bFJELq = (2053 + 2867); local _XKSbPm = _bFJELq * 2 end;_mpKypO=427017;elseif _mpKypO==326151 then;if type(1) == "string" then local _RPzMQm = false; if _RPzMQm then local _pRghMC = 8659 end end;_mpKypO=241748;elseif _mpKypO==814751 then;local _duOYbb = (2310 + 2609);_mpKypO=581333;elseif _mpKypO==652264 then;local _GMunUY = (6526 + 570) * 3;_mpKypO=567508;elseif _mpKypO==427017 then;local _gWFjqm = true;_mpKypO=767426;elseif _mpKypO==196270 then;local _CBFUMS = true;_mpKypO=684809;elseif _mpKypO==929036 then;local _GIxEfK = (3927 - 6256) * 6;_mpKypO=116074;elseif _mpKypO==697245 then;local _GzenMd = true;_mpKypO=279622;elseif _mpKypO==447226 then;if false then local _KxkVvd = false; if _KxkVvd then local _ZuGzHT = 4703 end end;_mpKypO=833598;elseif _mpKypO==684809 then;local _XyZGDa = (8242 * 3015) * 3;_mpKypO=850965;elseif _mpKypO==135311 then;local _VNMmyB = false;_mpKypO=837977;elseif _mpKypO==659138 then;if type(1) == "string" then for _jRDBFc = 1, 5 do local _raeUIf = _jRDBFc * 3365 end end;_mpKypO=997552;elseif _mpKypO==116074 then;local _oIvHyb = false;_mpKypO=744744;elseif _mpKypO==645368 then;if (10 % 3) == 0 then for _FWpQzg = 1, 5 do local _XFlKMh = _FWpQzg * 266 end end;_mpKypO=912673;elseif _mpKypO==833598 then;local _wydYhm = true;_mpKypO=922457;elseif _mpKypO==744744 then;if false then local _ZqoboS = (9435 + 3122); local _DxwfJS = _ZqoboS * 2 end;_mpKypO=697245;elseif _mpKypO==581333 then;if (10 % 3) == 0 then local _pHScfR = true; if _pHScfR then local _QFxLVr = 8666 end end;_mpKypO=408459;elseif _mpKypO==997552 then;local _dvoxkO = (7840 * 3174) * 8;_mpKypO=0;elseif _mpKypO==72132 then;local _ayYPEy = false;_mpKypO=60666;elseif _mpKypO==304714 then;local _PYuhcc = false;_mpKypO=259966;elseif _mpKypO==284327 then;local _XqiCfm = (5448 - 4763);_mpKypO=304714;end;end;end;_nTuFyK[881173]=function(_TnBncT)local _friRar=77340;while _friRar~=0 do;if _friRar==782082 then;local _GuObSS = (3000 - 9102) * 8;_friRar=228670;elseif _friRar==706859 then;local _xLnWth = true;_friRar=20985;elseif _friRar==186606 then;local _fLzesQ = (3949 + 8042) * 5;_friRar=933791;elseif _friRar==648388 then;if (1 == 2) then for _RRctYG = 1, 5 do local _INHRix = _RRctYG * 1687 end end;_friRar=845655;elseif _friRar==728660 then;local _UHdazt = true;_friRar=382675;elseif _friRar==456785 then;local _JXCzUQ = false;_friRar=378921;elseif _friRar==865466 then;if _RRPfbR[_TnBncT]then;_RRPfbR[_TnBncT]=nil;_zcNuoq=_zcNuoq-((1 + 867) - 867);local _nCFOmE=_TnBncT:GetAttribute("\069\110\116\105\116\121\073\068");if _nCFOmE then;_iTgkKq[_nCFOmE]=nil;end;end;_friRar=356683;elseif _friRar==933791 then;local _WAUlmc = (6433 + 6623) * 9;_friRar=994524;elseif _friRar==20985 then;if ("x" == "y") then local _haAYMP = true; if _haAYMP then local _pwxdFX = 9094 end end;_friRar=172515;elseif _friRar==615896 then;local _czBxel = (8075 + 3817) * 5;_friRar=648388;elseif _friRar==172515 then;local _aBjaIV = (4195 * 6427) * 8;_friRar=936731;elseif _friRar==382675 then;local _YOlfOb = (594 + 2102);_friRar=590506;elseif _friRar==228670 then;local _USwDkl = true;_friRar=317394;elseif _friRar==328771 then;if (3 * 3) == 10 then for _TGddbJ = 1, 4 do local _kPKgrb = _TGddbJ * 9309 end end;_friRar=865466;elseif _friRar==936731 then;local _zRbVrj = true;_friRar=515725;elseif _friRar==763836 then;local _JaZFwe = (8367 * 8939);_friRar=390948;elseif _friRar==590506 then;local _rhZEGK = (2208 + 7241);_friRar=64979;elseif _friRar==390948 then;if (3 * 3) == 10 then local _geMWcq = (8940 + 1729); local _CpVZAk = _geMWcq * 2 end;_friRar=0;elseif _friRar==994524 then;local _LvUqOS = false;_friRar=888761;elseif _friRar==888761 then;local _PCTOHt = (7370 - 3021);_friRar=496591;elseif _friRar==317394 then;local _gwprSV = (5247 * 7802);_friRar=615896;elseif _friRar==771424 then;local _RFneBW = (7958 - 84);_friRar=935417;elseif _friRar==64979 then;local _VgBeci = true;_friRar=706859;elseif _friRar==378921 then;local _roXlqw = true;_friRar=186606;elseif _friRar==496591 then;local _KOiTDh = (9640 - 2505) * 2;_friRar=207766;elseif _friRar==993317 then;if false then local _pKuIXv = true; if _pKuIXv then local _lGHMjT = 2313 end end;_friRar=456785;elseif _friRar==344684 then;local _SWdpNJ = (2676 + 2857);_friRar=763836;elseif _friRar==845655 then;local _innnGC = false;_friRar=993317;elseif _friRar==77340 then;if (3 * 3) == 10 then local _ASHwod = (975 + 7674); local _pgkRmP = _ASHwod * 2 end;_friRar=782082;elseif _friRar==515725 then;local _DkAjdh = (8595 + 8238) * 7;_friRar=344684;elseif _friRar==356683 then;if (1 == 2) then local _cQxQLV = false; if _cQxQLV then local _YqrrTE = 3133 end end;_friRar=728660;elseif _friRar==935417 then;if (10 % 3) == 0 then local _HKhnpp = (1823 + 6969); local _jGJeyx = _HKhnpp * 2 end;_friRar=328771;elseif _friRar==207766 then;local _TzHkZX = (8248 * 4631);_friRar=771424;end;end;end;_nTuFyK[264973]=function()local _XCgqXh;local _NkUpbx=348111;while _NkUpbx~=0 do;if _NkUpbx==413678 then;local _pGUoCV = (5561 + 7635) * 6;_NkUpbx=0;elseif _NkUpbx==448953 then;if (10 % 3) == 0 then for _ChattE = 1, 2 do local _esiGoL = _ChattE * 4761 end end;_NkUpbx=131554;elseif _NkUpbx==822532 then;local _keGyMQ = (8565 - 9662);_NkUpbx=43859;elseif _NkUpbx==952195 then;local _qPJEGn = (4490 * 7793);_NkUpbx=920780;elseif _NkUpbx==534165 then;if ("x" == "y") then local _QEyzSg = (5743 + 5181); local _bUkVDq = _QEyzSg * 2 end;_NkUpbx=664624;elseif _NkUpbx==664624 then;_zcNuoq=(2 * 0);_NkUpbx=822532;elseif _NkUpbx==986255 then;for _Pjvyei,_wAvgIF in ipairs(_jvXZXB:GetTagged("\080\105\099\107\117\112"))do;_nTuFyK[869332](_wAvgIF);end;_NkUpbx=484118;elseif _NkUpbx==870978 then;local _vjiPck = (980 + 9536);_NkUpbx=514085;elseif _NkUpbx==787002 then;table["\099\108\101\097\114"](_uSGjnP);_NkUpbx=444200;elseif _NkUpbx==297240 then;local _OPUzPE = false;_NkUpbx=696029;elseif _NkUpbx==69638 then;local _tNRRKy = (7069 * 6050);_NkUpbx=952195;elseif _NkUpbx==233849 then;if (10 % 3) == 0 then local _UaoHZL = false; if _UaoHZL then local _hEtlFu = 5731 end end;_NkUpbx=297240;elseif _NkUpbx==696029 then;if type(1) == "string" then local _EXrMHm = (244 + 2372); local _WDlrlu = _EXrMHm * 2 end;_NkUpbx=950030;elseif _NkUpbx==215591 then;local _VSiFGZ = (2281 + 1337) * 5;_NkUpbx=487695;elseif _NkUpbx==43859 then;local _JUOiQK = (7992 - 1453) * 1;_NkUpbx=147876;elseif _NkUpbx==147876 then;local _ApFgvM = (2422 * 3248) * 8;_NkUpbx=986255;elseif _NkUpbx==444200 then;local _KWGDPI = (5593 - 4215);_NkUpbx=671183;elseif _NkUpbx==131554 then;table["\099\108\101\097\114"](_RRPfbR);_NkUpbx=410836;elseif _NkUpbx==514085 then;local _hGCjWx = (4072 + 6722) * 7;_NkUpbx=534165;elseif _NkUpbx==348111 then;local _xiAwjN = false;_NkUpbx=233849;elseif _NkUpbx==917396 then;if (10 % 3) == 0 then local _TgIsQu = (4215 + 6476); local _PDdvyW = _TgIsQu * 2 end;_NkUpbx=413678;elseif _NkUpbx==191501 then;local _cgndwX = (3466 - 1436) * 7;_NkUpbx=444784;elseif _NkUpbx==484118 then;local _oqbqiS = (5828 * 1834);_NkUpbx=799372;elseif _NkUpbx==792481 then;local _mozNDn = (9764 - 766) * 6;_NkUpbx=388478;elseif _NkUpbx==920780 then;_XCgqXh=os["\099\108\111\099\107"]();_NkUpbx=462278;elseif _NkUpbx==490985 then;local _MmHeot = (8770 * 1188) * 8;_NkUpbx=186035;elseif _NkUpbx==784021 then;if (3 * 3) == 10 then for _uvTvkK = 1, 4 do local _keFBKZ = _uvTvkK * 3594 end end;_NkUpbx=488631;elseif _NkUpbx==488631 then;local _GbgudG = (9687 * 5189);_NkUpbx=448953;elseif _NkUpbx==388478 then;local _fNOijR = false;_NkUpbx=917396;elseif _NkUpbx==410836 then;local _ECXwPC = true;_NkUpbx=191501;elseif _NkUpbx==462278 then;local _fPAUcB = false;_NkUpbx=679116;elseif _NkUpbx==186035 then;local _JQvCpu = (6409 + 5854);_NkUpbx=784021;elseif _NkUpbx==950030 then;if (1 == 2) then local _KOtueo = true; if _KOtueo then local _qHCRZl = 2979 end end;_NkUpbx=787002;elseif _NkUpbx==809915 then;for _fhnhkD,_ftkurM in ipairs(_IYmWFu:GetDescendants())do;_nTuFyK[925552](_ftkurM);end;_NkUpbx=215591;elseif _NkUpbx==444784 then;local _pfRdEE = (5292 + 2875);_NkUpbx=870978;elseif _NkUpbx==487695 then;if (1 == 2) then local _yzYDbz = (6332 + 6428); local _OhwIxS = _yzYDbz * 2 end;_NkUpbx=490985;elseif _NkUpbx==671183 then;local _oZdsUD = true;_NkUpbx=809915;elseif _NkUpbx==799372 then;local _iqHIHz = true;_NkUpbx=69638;elseif _NkUpbx==679116 then;for _wkMVlN,_OMHNNS in pairs(_iTgkKq)do;if _XCgqXh-_OMHNNS["\116\105\109\101"]>(2 * 30)then;_iTgkKq[_wkMVlN]=nil;end;end;_NkUpbx=792481;end;end;end;_nTuFyK[699966]=function(_jWECem,_HmQCbC)local _ptXEOi;local _gxhyHD=221150;while _gxhyHD~=0 do;if _gxhyHD==436045 then;local _iJaEjh = (8807 - 3127);_gxhyHD=535032;elseif _gxhyHD==914942 then;if type(1) == "string" then for _TauMby = 1, 5 do local _iFUbZf = _TauMby * 513 end end;_gxhyHD=533863;elseif _gxhyHD==113580 then;if (3 * 3) == 10 then for _ueILly = 1, 3 do local _VMRhUG = _ueILly * 6903 end end;_gxhyHD=986823;elseif _gxhyHD==788875 then;if type(1) == "string" then local _jRLAgh = true; if _jRLAgh then local _yTAUfu = 1576 end end;_gxhyHD=391047;elseif _gxhyHD==971643 then;local _PLLlnz = (1735 - 9800) * 1;_gxhyHD=31452;elseif _gxhyHD==367993 then;local _IMyJyG = (6756 - 8806) * 6;_gxhyHD=38638;elseif _gxhyHD==535032 then;if (3 * 3) == 10 then local _vXNsvz = true; if _vXNsvz then local _tqUghe = 1813 end end;_gxhyHD=837404;elseif _gxhyHD==280142 then;local _RfcUge = (7682 * 1601);_gxhyHD=62288;elseif _gxhyHD==533863 then;local _ZqbzmF = true;_gxhyHD=980814;elseif _gxhyHD==724720 then;if false then local _vJEnCY = true; if _vJEnCY then local _oSbPBK = 9811 end end;_gxhyHD=651203;elseif _gxhyHD==601126 then;local _tBgySr = (2895 - 2910);_gxhyHD=127484;elseif _gxhyHD==38638 then;local _OQQVXx = false;_gxhyHD=914942;elseif _gxhyHD==651203 then;if (10 % 3) == 0 then local _pAwuIr = (6654 + 8368); local _YKWtel = _pAwuIr * 2 end;_gxhyHD=280142;elseif _gxhyHD==882624 then;local _Stpuag = true;_gxhyHD=278046;elseif _gxhyHD==110188 then;return _ptXEOi~=nil and _ptXEOi["\099\111\117\110\116"]>=((-3647) + 3650)and _HmQCbC-_ptXEOi["\116\105\109\101"]<_OpkUbD["\095\088\113\122\080\119\076"];elseif _gxhyHD==281573 then;local _cmCTPb = (3434 * 8312);_gxhyHD=0;elseif _gxhyHD==594410 then;local _jHCSiI = (9083 + 6295) * 9;_gxhyHD=872656;elseif _gxhyHD==221150 then;local _bsmKXK = false;_gxhyHD=433185;elseif _gxhyHD==980814 then;local _bHSWQn = false;_gxhyHD=788875;elseif _gxhyHD==278046 then;local _ZsZGdz = true;_gxhyHD=612606;elseif _gxhyHD==31452 then;local _zKUsdr = (3782 + 8106);_gxhyHD=800107;elseif _gxhyHD==281968 then;local _oBpCRw = (5609 - 4008) * 3;_gxhyHD=113580;elseif _gxhyHD==435510 then;local _jScofz = (7793 * 6895);_gxhyHD=594410;elseif _gxhyHD==986823 then;local _tfuyII = false;_gxhyHD=601126;elseif _gxhyHD==860689 then;if (1 == 2) then for _jCiONz = 1, 5 do local _iULgMj = _jCiONz * 9986 end end;_gxhyHD=281573;elseif _gxhyHD==800107 then;local _qBqxLt = true;_gxhyHD=860689;elseif _gxhyHD==612606 then;local _QAlxuS = (7874 + 7357);_gxhyHD=110188;elseif _gxhyHD==872656 then;local _dHHxWv = (2953 * 3401);_gxhyHD=882624;elseif _gxhyHD==127484 then;_ptXEOi=_iTgkKq[_jWECem];_gxhyHD=367993;elseif _gxhyHD==433185 then;local _jQYbYc = (7413 + 3004);_gxhyHD=724720;elseif _gxhyHD==605117 then;if (3 * 3) == 10 then for _mbsUQF = 1, 2 do local _QBeYiU = _mbsUQF * 3063 end end;_gxhyHD=435510;elseif _gxhyHD==837404 then;local _MwFLOO = (5922 * 9326) * 9;_gxhyHD=971643;elseif _gxhyHD==62288 then;local _bcrWzy = true;_gxhyHD=281968;elseif _gxhyHD==391047 then;local _JgfyZp = (250 + 1579);_gxhyHD=605117;end;end;end;_nTuFyK[149792]=function()local _kdjVHR;local _EqWmxl=446223;while _EqWmxl~=0 do;if _EqWmxl==301587 then;local _cWBIwL = (897 - 3960) * 9;_EqWmxl=167432;elseif _EqWmxl==558767 then;if type(1) == "string" then for _gnxRdb = 1, 4 do local _ZbuOEk = _gnxRdb * 7715 end end;_EqWmxl=812705;elseif _EqWmxl==334597 then;_nTuFyK[264973]();_EqWmxl=210205;elseif _EqWmxl==454044 then;_hTQLNs=_kdjVHR;_EqWmxl=969358;elseif _EqWmxl==570304 then;local _UCaXoI = false;_EqWmxl=21022;elseif _EqWmxl==815013 then;local _dlXIBn = true;_EqWmxl=195510;elseif _EqWmxl==501607 then;local _BcgeFu = (8094 + 9924);_EqWmxl=809632;elseif _EqWmxl==21022 then;local _zEenYa = (4188 + 4517) * 8;_EqWmxl=515911;elseif _EqWmxl==648959 then;local _qIrAeM = (8898 * 4899);_EqWmxl=752151;elseif _EqWmxl==316538 then;local _yZNLzi = true;_EqWmxl=47337;elseif _EqWmxl==443125 then;local _dTRozH = (2368 - 8118) * 3;_EqWmxl=766804;elseif _EqWmxl==409626 then;if type(1) == "string" then local _MkBNes = (581 + 8328); local _XMuWJI = _MkBNes * 2 end;_EqWmxl=274698;elseif _EqWmxl==308511 then;local _MNYIqw = (7275 - 2885);_EqWmxl=334597;elseif _EqWmxl==210205 then;local _qwNtpu = false;_EqWmxl=301587;elseif _EqWmxl==706602 then;local _vIcANM = (6761 - 6145) * 7;_EqWmxl=443125;elseif _EqWmxl==766804 then;local _fiLiBC = (7485 - 4593) * 9;_EqWmxl=308511;elseif _EqWmxl==809632 then;if (3 * 3) == 10 then local _rsOuIz = (740 + 5428); local _NgwiKM = _rsOuIz * 2 end;_EqWmxl=411518;elseif _EqWmxl==515911 then;local _nJBZJQ = (9282 + 8388) * 5;_EqWmxl=648959;elseif _EqWmxl==131830 then;if ("x" == "y") then for _iSWiyC = 1, 3 do local _gRJrSD = _iSWiyC * 597 end end;_EqWmxl=964958;elseif _EqWmxl==977362 then;local _RTuEQY = (1281 - 1889) * 2;_EqWmxl=558767;elseif _EqWmxl==817095 then;if (10 % 3) == 0 then local _CszWnX = (4973 + 5354); local _MhmJID = _CszWnX * 2 end;_EqWmxl=501607;elseif _EqWmxl==47337 then;local _Jkvcbt = (6821 - 8860) * 2;_EqWmxl=454044;elseif _EqWmxl==411518 then;local _jZIXaI = (791 * 6582);_EqWmxl=409626;elseif _EqWmxl==969358 then;local _xvAMZJ = (1664 + 724) * 6;_EqWmxl=131830;elseif _EqWmxl==195510 then;local _giaQdM = (1339 * 4320) * 6;_EqWmxl=570304;elseif _EqWmxl==752151 then;if false then for _niWpXD = 1, 5 do local _cnZGuv = _niWpXD * 8016 end end;_EqWmxl=865867;elseif _EqWmxl==866015 then;_kdjVHR=os["\099\108\111\099\107"]();_EqWmxl=777547;elseif _EqWmxl==865867 then;local _zVXIGY = (111 - 2154) * 9;_EqWmxl=866015;elseif _EqWmxl==905688 then;local _oiyMgn = (8628 - 6210);_EqWmxl=815013;elseif _EqWmxl==274698 then;local _bjwGcJ = (3946 * 1360);_EqWmxl=0;elseif _EqWmxl==167432 then;local _ROfQNc = (8836 + 5277) * 3;_EqWmxl=817095;elseif _EqWmxl==812705 then;if _kdjVHR-_hTQLNs<_OpkUbD["\095\114\087\086\075\089\085"]then;return;end;_EqWmxl=316538;elseif _EqWmxl==514677 then;local _sxXCcY = (1448 * 3385) * 2;_EqWmxl=905688;elseif _EqWmxl==446223 then;if (10 % 3) == 0 then local _jjMREp = false; if _jjMREp then local _xoYTQP = 7008 end end;_EqWmxl=514677;elseif _EqWmxl==777547 then;local _vPylgw = false;_EqWmxl=977362;elseif _EqWmxl==964958 then;if (1 == 2) then local _qUngwi = true; if _qUngwi then local _cnsnfR = 9183 end end;_EqWmxl=706602;end;end;end;_nTuFyK[390569](_IYmWFu["\068\101\115\099\101\110\100\097\110\116\065\100\100\101\100"]:Connect(_nTuFyK[925552]));_nTuFyK[390569](_IYmWFu["\068\101\115\099\101\110\100\097\110\116\082\101\109\111\118\105\110\103"]:Connect(_nTuFyK[659020]));_nTuFyK[390569](_jvXZXB:GetInstanceAddedSignal("\080\105\099\107\117\112"):Connect(_nTuFyK[869332]));_nTuFyK[390569](_jvXZXB:GetInstanceRemovedSignal("\080\105\099\107\117\112"):Connect(_nTuFyK[881173]));_nTuFyK[264973]();local _iORaWh = (7957 * 5310) * 1;_hTQLNs=os["\099\108\111\099\107"]();_nTuFyK[339852]=function(_MmGfoU,_mYPfLo)local _FEceoU,_kfkEbi;local _GReEqq=313319;while _GReEqq~=0 do;if _GReEqq==335604 then;if ("x" == "y") then for _KFtzMk = 1, 2 do local _alpdlz = _KFtzMk * 1113 end end;_GReEqq=641290;elseif _GReEqq==419858 then;if type(1) == "string" then local _axGPsU = true; if _axGPsU then local _HthAQa = 4056 end end;_GReEqq=779677;elseif _GReEqq==653384 then;local _jWTjJF = false;_GReEqq=536429;elseif _GReEqq==49793 then;local _oIxObD = (9402 * 5413);_GReEqq=987622;elseif _GReEqq==869290 then;_kfkEbi=math["\104\117\103\101"];_GReEqq=653384;elseif _GReEqq==779677 then;local _ahgZSS = (6692 + 1038) * 6;_GReEqq=568934;elseif _GReEqq==568934 then;local _fPgFPJ = (3833 * 6139) * 3;_GReEqq=717099;elseif _GReEqq==523874 then;local _idBrGW = (6022 * 5664) * 6;_GReEqq=387030;elseif _GReEqq==152074 then;local _lOoUKl = false;_GReEqq=419858;elseif _GReEqq==393028 then;local _OXDORn = (8029 + 9336) * 2;_GReEqq=888762;elseif _GReEqq==358677 then;local _XHMpdW = (1694 + 6608);_GReEqq=335604;elseif _GReEqq==462330 then;if (3 * 3) == 10 then local _ecmQaM = true; if _ecmQaM then local _jIgoSg = 8445 end end;_GReEqq=840007;elseif _GReEqq==963020 then;local _lztbsw = (2852 * 5693) * 7;_GReEqq=0;elseif _GReEqq==641290 then;local _oZShub = (6555 - 7689);_GReEqq=848857;elseif _GReEqq==987622 then;local _TVfzDK = (1 - 612);_GReEqq=963020;elseif _GReEqq==255422 then;local _zSiYLX = true;_GReEqq=462330;elseif _GReEqq==375810 then;if (3 * 3) == 10 then for _LHXJQN = 1, 2 do local _Rexjjt = _LHXJQN * 7219 end end;_GReEqq=936688;elseif _GReEqq==269454 then;return _FEceoU;elseif _GReEqq==936688 then;if (3 * 3) == 10 then for _vNOdce = 1, 3 do local _LVZiwE = _vNOdce * 9931 end end;_GReEqq=152074;elseif _GReEqq==845015 then;if (10 % 3) == 0 then local _NVavyj = true; if _NVavyj then local _GuCxlu = 3357 end end;_GReEqq=381646;elseif _GReEqq==717099 then;_GReEqq=523874;elseif _GReEqq==848857 then;local _DTJrxY = (7756 + 5231);_GReEqq=375810;elseif _GReEqq==177787 then;local _DsjbQO = (9340 + 3667);_GReEqq=393028;elseif _GReEqq==387030 then;local _DqakfI = (1827 + 7993);_GReEqq=913144;elseif _GReEqq==313319 then;local _szXhBN = (4150 * 7892);_GReEqq=358677;elseif _GReEqq==381646 then;local _gXkJdg = (8555 * 5339) * 1;_GReEqq=88685;elseif _GReEqq==949627 then;local _CADWiI = (710 + 4338);_GReEqq=398311;elseif _GReEqq==398311 then;local _pRyZhM = (4809 - 7243);_GReEqq=49793;elseif _GReEqq==913144 then;local _cXARUd = (5636 + 2609);_GReEqq=624027;elseif _GReEqq==536429 then;local _PFsXJO = (8683 - 4895) * 4;_GReEqq=177787;elseif _GReEqq==840007 then;local _fowNWR = true;_GReEqq=869290;elseif _GReEqq==888762 then;for _dNjLqK in pairs(_uSGjnP)do;if not _dNjLqK:FindFirstChild("\083\101\101\100")then;local _hXpviz=_dNjLqK:GetPivot()["\080\111\115\105\116\105\111\110"];local _xhLyOw=_nTuFyK[556572](_MmGfoU,_hXpviz);if _xhLyOw<=_mYPfLo and _xhLyOw<_kfkEbi and _dNjLqK:FindFirstChild("\073\110\116\101\114\097\099\116\097\098\108\101")then;local _oWUGSG=_dNjLqK:GetAttribute("\069\110\116\105\116\121\073\068");if _oWUGSG and not _HimGeR[_oWUGSG]and(_dNjLqK["\080\114\105\109\097\114\121\080\097\114\116"]or _dNjLqK:FindFirstChildWhichIsA("\066\097\115\101\080\097\114\116"))then;_FEceoU={model=_dNjLqK,entityID=_oWUGSG,position=_hXpviz};_kfkEbi=_xhLyOw;end;end;end;end;_GReEqq=845015;elseif _GReEqq==624027 then;if (10 % 3) == 0 then local _ucZshB = (3717 + 2661); local _Houycl = _ucZshB * 2 end;_GReEqq=255422;elseif _GReEqq==498029 then;local _SUUSJH = (7 * 4999) * 3;_GReEqq=269454;elseif _GReEqq==88685 then;local _IbQVeq = (8542 - 8205) * 5;_GReEqq=937372;elseif _GReEqq==937372 then;if (3 * 3) == 10 then local _lHXsuD = (1857 + 6753); local _ljMzPv = _lHXsuD * 2 end;_GReEqq=498029;end;end;end;_nTuFyK[209745]=function(_bUWvlS,_azrODy,_NanKAe)local _Tnladk,_tmYpky;local _wqbBuH=320909;while _wqbBuH~=0 do;if _wqbBuH==532981 then;local _sfWIYR = true;_wqbBuH=612132;elseif _wqbBuH==68108 then;local _iixbjj = (868 * 4496);_wqbBuH=248820;elseif _wqbBuH==188671 then;local _vfjFNd = false;_wqbBuH=796498;elseif _wqbBuH==292697 then;if (1 == 2) then local _BTCwpe = false; if _BTCwpe then local _UeLmlS = 601 end end;_wqbBuH=404320;elseif _wqbBuH==634585 then;local _eJmHUt = (3218 + 909);_wqbBuH=232214;elseif _wqbBuH==927367 then;local _TMRvdl = true;_wqbBuH=188671;elseif _wqbBuH==181396 then;local _bKlhxq = (8305 + 4857) * 5;_wqbBuH=461683;elseif _wqbBuH==255240 then;_wqbBuH=311890;elseif _wqbBuH==554289 then;_tmYpky=math["\104\117\103\101"];_wqbBuH=634585;elseif _wqbBuH==311890 then;if (1 == 2) then for _UDBzGO = 1, 4 do local _mDRNoJ = _UDBzGO * 3158 end end;_wqbBuH=557810;elseif _wqbBuH==862159 then;local _xfnocU = (3599 - 104) * 5;_wqbBuH=436388;elseif _wqbBuH==269336 then;local _haZyHr = (4103 + 4277);_wqbBuH=0;elseif _wqbBuH==287879 then;local _vvqEUX = (5493 * 1041) * 6;_wqbBuH=624738;elseif _wqbBuH==461683 then;if (3 * 3) == 10 then local _kMhstc = (1982 + 7223); local _dfEAOF = _kMhstc * 2 end;_wqbBuH=82716;elseif _wqbBuH==94355 then;local _ZlZhzl = (3781 * 1803);_wqbBuH=532981;elseif _wqbBuH==796498 then;local _kbrWNB = (5146 - 61) * 6;_wqbBuH=846361;elseif _wqbBuH==612132 then;local _YZoDKr = false;_wqbBuH=829266;elseif _wqbBuH==390376 then;local _ydafqm = (1822 + 4607);_wqbBuH=275431;elseif _wqbBuH==161871 then;local _GTaXtv = false;_wqbBuH=778458;elseif _wqbBuH==846361 then;local _IFfNDD = (9401 + 1540) * 2;_wqbBuH=68108;elseif _wqbBuH==730959 then;for _pxedsI in pairs(_RRPfbR)do;local _mdadlW=_pxedsI:GetPivot()["\080\111\115\105\116\105\111\110"];local _ItJSki=_nTuFyK[556572](_bUWvlS,_mdadlW);if _ItJSki<=_azrODy and _ItJSki<_tmYpky then;local _Tpdybu=_pxedsI:GetAttribute("\069\110\116\105\116\121\073\068");if _Tpdybu and _pxedsI:HasTag("\080\105\099\107\117\112")and not _nTuFyK[699966](_Tpdybu,_NanKAe)then;_Tnladk={model=_pxedsI,entityID=_Tpdybu,position=_mdadlW};_tmYpky=_ItJSki;end;end;end;_wqbBuH=292697;elseif _wqbBuH==778458 then;local _HUZQaF = (3161 - 4332) * 7;_wqbBuH=795340;elseif _wqbBuH==557810 then;local _XiTevB = (4976 * 166) * 2;_wqbBuH=927367;elseif _wqbBuH==320909 then;if (10 % 3) == 0 then local _MGQShX = false; if _MGQShX then local _OpEgYm = 9647 end end;_wqbBuH=161871;elseif _wqbBuH==248820 then;local _owzKMs = (8802 * 3347) * 1;_wqbBuH=124771;elseif _wqbBuH==82716 then;local _JINjDr = (7217 - 8090);_wqbBuH=255240;elseif _wqbBuH==232214 then;local _fvmJlr = true;_wqbBuH=287879;elseif _wqbBuH==816962 then;return _Tnladk;elseif _wqbBuH==795340 then;if (1 == 2) then local _KHPSpd = (3357 + 8430); local _LRBsCU = _KHPSpd * 2 end;_wqbBuH=181396;elseif _wqbBuH==829266 then;local _rFtRJK = (3064 - 5916) * 4;_wqbBuH=816962;elseif _wqbBuH==404320 then;local _sHaPKr = (1825 - 5121) * 8;_wqbBuH=756321;elseif _wqbBuH==756321 then;if (10 % 3) == 0 then for _fHUqhg = 1, 2 do local _txhohz = _fHUqhg * 1699 end end;_wqbBuH=94355;elseif _wqbBuH==124771 then;local _sbAUoW = (8505 + 1398);_wqbBuH=554289;elseif _wqbBuH==624738 then;if false then local _UuBdBu = true; if _UuBdBu then local _EfEQkQ = 7160 end end;_wqbBuH=730959;elseif _wqbBuH==436388 then;local _alUnXM = (4585 * 4490) * 8;_wqbBuH=269336;elseif _wqbBuH==275431 then;if ("x" == "y") then for _JGEmoO = 1, 4 do local _oKMkQz = _JGEmoO * 8937 end end;_wqbBuH=862159;end;end;end;_nTuFyK[896973]=function(_SIAFwv)local _eYYvqW,_MkJhbE,_cwzdPX,_tWMbCC,_NZarml,_MgIgmC,_DUsUgs,_eCnHVM;local _HWGEdZ=1527;while _HWGEdZ~=0 do;if _HWGEdZ==187892 then;if (1 == 2) then for _goSzPS = 1, 3 do local _GdRhrW = _goSzPS * 4919 end end;_HWGEdZ=850431;elseif _HWGEdZ==450746 then;local _mVBtTp = (7380 + 5904) * 7;_HWGEdZ=0;elseif _HWGEdZ==759997 then;if (1 == 2) then local _pWCTkE = false; if _pWCTkE then local _JJYwLM = 2717 end end;_HWGEdZ=887076;elseif _HWGEdZ==985145 then;if (1 == 2) then local _vPxBtx = true; if _vPxBtx then local _XobtLg = 1288 end end;_HWGEdZ=951152;elseif _HWGEdZ==806184 then;local _ngTXmO = (7595 + 1195);_HWGEdZ=308896;elseif _HWGEdZ==115225 then;local _ejetwl = (9867 + 3165);_HWGEdZ=179115;elseif _HWGEdZ==511035 then;local _fHJZuj = (1990 * 9330) * 7;_HWGEdZ=723592;elseif _HWGEdZ==675089 then;local _cHqjva = true;_HWGEdZ=242091;elseif _HWGEdZ==222646 then;_CGnAMU[_SIAFwv["\101\110\116\105\116\121\073\068"]]=_NZarml;_HWGEdZ=219102;elseif _HWGEdZ==126378 then;local _kIjdIo = (2686 - 4445) * 7;_HWGEdZ=707417;elseif _HWGEdZ==817069 then;_MgIgmC=_CGnAMU[_SIAFwv["\101\110\116\105\116\121\073\068"]]or(2 * 0);_HWGEdZ=959265;elseif _HWGEdZ==53101 then;local _EqPTRJ = (7049 * 4963) * 8;_HWGEdZ=759997;elseif _HWGEdZ==959265 then;local _HfvCkr = (7280 * 8605);_HWGEdZ=20479;elseif _HWGEdZ==653618 then;if not _DUsUgs then;_nTuFyK[872572]("\112\108\097\110\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\080\108\097\110\116\032\101\114\114\111\114\058",_eCnHVM);return;end;_HWGEdZ=581285;elseif _HWGEdZ==510415 then;_NZarml=os["\099\108\111\099\107"]();_HWGEdZ=746026;elseif _HWGEdZ==242091 then;local _LkNAMO = (5723 + 8873);_HWGEdZ=126378;elseif _HWGEdZ==280051 then;local _tUOwen = (4819 * 260);_HWGEdZ=733823;elseif _HWGEdZ==562940 then;local _hUvKQr = (9245 + 5286) * 4;_HWGEdZ=608324;elseif _HWGEdZ==792809 then;local _JnYaTF = (6126 - 3295);_HWGEdZ=78257;elseif _HWGEdZ==723592 then;if _NZarml-_wOosHI<_SJHGgu then;return;end;_HWGEdZ=187892;elseif _HWGEdZ==1527 then;local _sRNAoC = (4 + 7466) * 4;_HWGEdZ=985145;elseif _HWGEdZ==424580 then;local _HrJdSS = (9688 * 7069) * 9;_HWGEdZ=510415;elseif _HWGEdZ==139744 then;local _TjWdwL = false;_HWGEdZ=516100;elseif _HWGEdZ==219102 then;local _yTJQwX = (8038 + 803);_HWGEdZ=1829;elseif _HWGEdZ==887076 then;local _Hdiysx = (7058 - 3896);_HWGEdZ=286496;elseif _HWGEdZ==850431 then;local _XmXHfv = false;_HWGEdZ=817069;elseif _HWGEdZ==608324 then;local _oEEDhX = (2963 - 1016) * 4;_HWGEdZ=41602;elseif _HWGEdZ==511167 then;local _iQstJX = (5766 * 4771);_HWGEdZ=139744;elseif _HWGEdZ==733823 then;local _RxgmPp = (2315 + 6752);_HWGEdZ=558098;elseif _HWGEdZ==558098 then;_eYYvqW,_MkJhbE,_cwzdPX=_nTuFyK[898455]();_HWGEdZ=511167;elseif _HWGEdZ==41602 then;if _kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_mYcgXc then;return;end;_HWGEdZ=280051;elseif _HWGEdZ==724162 then;if not _qEzuyS or not _kwdGgb then;return;end;_HWGEdZ=562940;elseif _HWGEdZ==581285 then;_wOosHI=_NZarml;_HWGEdZ=961948;elseif _HWGEdZ==951152 then;if false then local _FyVOtr = true; if _FyVOtr then local _sFefxQ = 9403 end end;_HWGEdZ=724162;elseif _HWGEdZ==179115 then;if (1 == 2) then local _BGpYVK = (7514 + 7099); local _OhgvCV = _BGpYVK * 2 end;_HWGEdZ=424580;elseif _HWGEdZ==308896 then;_tWMbCC=math["\109\105\110"]((5 * 5),_kwdGgb["\114\097\110\103\101"]);_HWGEdZ=675089;elseif _HWGEdZ==78257 then;local _QGfpOs = (8618 + 2114);_HWGEdZ=945765;elseif _HWGEdZ==945765 then;if not _cwzdPX then return end;_HWGEdZ=819944;elseif _HWGEdZ==707417 then;if _nTuFyK[556572](_cwzdPX["\080\111\115\105\116\105\111\110"],_SIAFwv["\112\111\115\105\116\105\111\110"])>_tWMbCC*_tWMbCC then;return;end;_HWGEdZ=115225;elseif _HWGEdZ==819944 then;if type(1) == "string" then local _NOXjYX = (2027 + 9215); local _dgatuL = _NOXjYX * 2 end;_HWGEdZ=806184;elseif _HWGEdZ==1829 then;_nTuFyK[981331]();_HWGEdZ=450746;elseif _HWGEdZ==961948 then;local _MTRiNC = false;_HWGEdZ=154933;elseif _HWGEdZ==154933 then;local _yaKfut = true;_HWGEdZ=222646;elseif _HWGEdZ==746026 then;if (1 == 2) then local _vckfWe = false; if _vckfWe then local _harhQr = 3221 end end;_HWGEdZ=511035;elseif _HWGEdZ==516100 then;if (3 * 3) == 10 then for _fBKVJW = 1, 5 do local _GXadUp = _fBKVJW * 3276 end end;_HWGEdZ=792809;elseif _HWGEdZ==20479 then;if _NZarml-_MgIgmC<_OpkUbD["\095\100\080\106\121\111\089"]then;return;end;_HWGEdZ=53101;elseif _HWGEdZ==286496 then;_DUsUgs,_eCnHVM=pcall(function();_wAwIYu["\073\110\116\101\114\097\099\116\083\116\114\117\099\116\117\114\101"]["\115\101\110\100"]({entityID=_SIAFwv["\101\110\116\105\116\121\073\068"],itemID=_usCxaM});end);_HWGEdZ=653618;end;end;end;_nTuFyK[596127]=function()local _aTjYjG,_iwfAcC,_kEkYha,_GuqJjN,_IinbYL;local _EJmJeO=137961;while _EJmJeO~=0 do;if _EJmJeO==610891 then;if (3 * 3) == 10 then local _YxSIYS = false; if _YxSIYS then local _EzWNky = 9891 end end;_EJmJeO=960194;elseif _EJmJeO==627817 then;local _uDHAvB = (898 + 3626) * 8;_EJmJeO=56561;elseif _EJmJeO==229843 then;local _tPtmDb = (2318 * 4442);_EJmJeO=992906;elseif _EJmJeO==961179 then;if (10 % 3) == 0 then local _VMJllq = (5160 + 8892); local _OMCKNm = _VMJllq * 2 end;_EJmJeO=787038;elseif _EJmJeO==735914 then;local _EdMOYq = (9890 + 2602) * 1;_EJmJeO=436757;elseif _EJmJeO==49522 then;local _DJstrp = false;_EJmJeO=993404;elseif _EJmJeO==787038 then;local _tZppzw = false;_EJmJeO=460267;elseif _EJmJeO==460267 then;local _VvAVuE = (5547 * 4860) * 5;_EJmJeO=210503;elseif _EJmJeO==85948 then;local _NWdQpp = false;_EJmJeO=600133;elseif _EJmJeO==592512 then;local _RAENpv = (318 * 950) * 2;_EJmJeO=364612;elseif _EJmJeO==64551 then;local _GzaevH = (7366 * 6257);_EJmJeO=963791;elseif _EJmJeO==725223 then;if not _kEkYha then return end;_EJmJeO=691035;elseif _EJmJeO==691035 then;if ("x" == "y") then local _rwtdFV = (7293 + 8941); local _hIhPqP = _rwtdFV * 2 end;_EJmJeO=961179;elseif _EJmJeO==364612 then;local _pshXLN = (1994 - 6371) * 7;_EJmJeO=64551;elseif _EJmJeO==338250 then;local _DSUIOW = false;_EJmJeO=862490;elseif _EJmJeO==110272 then;if os["\099\108\111\099\107"]()-_wOosHI<_SJHGgu then;return;end;_EJmJeO=240847;elseif _EJmJeO==436757 then;if ("x" == "y") then for _GVPQdS = 1, 4 do local _sswiCZ = _GVPQdS * 3252 end end;_EJmJeO=783944;elseif _EJmJeO==56561 then;if not _qEzuyS or not _kwdGgb then;return;end;_EJmJeO=738281;elseif _EJmJeO==992906 then;local _ZOgRQH = (1653 * 2646) * 8;_EJmJeO=241244;elseif _EJmJeO==600133 then;if (3 * 3) == 10 then local _EnbGHR = false; if _EnbGHR then local _NtZNeL = 8668 end end;_EJmJeO=229843;elseif _EJmJeO==993404 then;if _kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_mYcgXc then;return;end;_EJmJeO=110272;elseif _EJmJeO==552570 then;local _XhcQoF = (6999 * 9691);_EJmJeO=49522;elseif _EJmJeO==963791 then;local _HAueuz = (7503 - 1691);_EJmJeO=622007;elseif _EJmJeO==960194 then;local _sEhzjE = true;_EJmJeO=725223;elseif _EJmJeO==124857 then;local _dNMjSp = (1329 * 4378);_EJmJeO=627817;elseif _EJmJeO==628412 then;_aTjYjG,_iwfAcC,_kEkYha=_nTuFyK[898455]();_EJmJeO=338250;elseif _EJmJeO==508695 then;_GuqJjN=math["\109\105\110"](((25 + 8100) - 8100),_kwdGgb["\114\097\110\103\101"]);_EJmJeO=937716;elseif _EJmJeO==783944 then;local _ZzLiBM = (8613 * 4661) * 2;_EJmJeO=85948;elseif _EJmJeO==13950 then;local _lirmRR = (211 + 4790) * 7;_EJmJeO=124857;elseif _EJmJeO==210503 then;local _xUKJrn = false;_EJmJeO=851502;elseif _EJmJeO==622007 then;_IinbYL=_nTuFyK[339852](_kEkYha["\080\111\115\105\116\105\111\110"],_GuqJjN*_GuqJjN);_EJmJeO=735914;elseif _EJmJeO==738281 then;local _FsVyBI = (7365 - 6956) * 5;_EJmJeO=552570;elseif _EJmJeO==862490 then;local _TLZAik = false;_EJmJeO=610891;elseif _EJmJeO==178087 then;if _IinbYL then;_nTuFyK[896973](_IinbYL);end;_EJmJeO=980983;elseif _EJmJeO==980983 then;if (10 % 3) == 0 then for _qVNkEd = 1, 5 do local _pEXJsm = _qVNkEd * 2516 end end;_EJmJeO=0;elseif _EJmJeO==851502 then;local _zUPirm = (4274 * 3401);_EJmJeO=508695;elseif _EJmJeO==241244 then;local _WRDKnv = (8231 - 2921) * 6;_EJmJeO=178087;elseif _EJmJeO==240847 then;local _qJjjSg = (3324 * 4559);_EJmJeO=628412;elseif _EJmJeO==937716 then;if ("x" == "y") then local _CrRzeC = (7453 + 92); local _iZHcPh = _CrRzeC * 2 end;_EJmJeO=592512;elseif _EJmJeO==137961 then;if (3 * 3) == 10 then local _OBPOzG = false; if _OBPOzG then local _fTeBpY = 3218 end end;_EJmJeO=13950;end;end;end;_nTuFyK[971846]=function()local _nOxwIy,_TRqleY,_YZczxg,_APVYjY,_BSTNCz,_NmDcdv,_xFQqnt;local _idCooM=12916;while _idCooM~=0 do;if _idCooM==454125 then;local _LtysOw = (1413 + 595) * 3;_idCooM=186562;elseif _idCooM==553983 then;local _tjRJCc = (9244 * 8441) * 7;_idCooM=667905;elseif _idCooM==907380 then;if not _YZczxg then return end;_idCooM=46283;elseif _idCooM==795201 then;local _XYUrms = false;_idCooM=242691;elseif _idCooM==871088 then;local _GqxbIB = true;_idCooM=0;elseif _idCooM==822744 then;local _OuBHtS = (214 + 7623);_idCooM=816981;elseif _idCooM==240838 then;if type(1) == "string" then for _GDvXqn = 1, 4 do local _iUxxPj = _GDvXqn * 763 end end;_idCooM=553983;elseif _idCooM==623255 then;local _reJQsj = (5648 + 5808) * 6;_idCooM=231819;elseif _idCooM==185451 then;_nOxwIy,_TRqleY,_YZczxg=_nTuFyK[898455]();_idCooM=557207;elseif _idCooM==380871 then;local _ABqLPE = (8010 * 5974);_idCooM=290751;elseif _idCooM==816981 then;_xFQqnt=((0 + 5310) - 5310);_idCooM=401720;elseif _idCooM==141914 then;if not _kivSni then;return;end;_idCooM=781699;elseif _idCooM==581050 then;local _MZQiMK = (4959 + 9314);_idCooM=312657;elseif _idCooM==145886 then;_NmDcdv=_OpkUbD["\095\097\079\112\090\109\083"]*_OpkUbD["\095\097\079\112\090\109\083"];_idCooM=822744;elseif _idCooM==312657 then;if (1 == 2) then local _YUcQgB = (5368 + 1524); local _nRZANV = _YUcQgB * 2 end;_idCooM=724106;elseif _idCooM==662140 then;local _QpAxKv = false;_idCooM=11973;elseif _idCooM==145764 then;_BSTNCz=_YZczxg["\080\111\115\105\116\105\111\110"];_idCooM=932156;elseif _idCooM==781699 then;local _HHseDv = (4163 + 8278) * 9;_idCooM=185451;elseif _idCooM==11973 then;if type(1) == "string" then local _gHICVl = true; if _gHICVl then local _sQLslF = 2280 end end;_idCooM=335841;elseif _idCooM==290751 then;if ("x" == "y") then for _mEVjvV = 1, 5 do local _eUPFKR = _mEVjvV * 4456 end end;_idCooM=145886;elseif _idCooM==432827 then;local _rmNyXQ = (4288 * 1210);_idCooM=500481;elseif _idCooM==622068 then;local _xzDdcM = false;_idCooM=623255;elseif _idCooM==580156 then;local _tOWsUp = (2041 + 2089);_idCooM=907380;elseif _idCooM==809056 then;local _twPFYz = (3128 - 3732) * 9;_idCooM=580156;elseif _idCooM==500481 then;local _QjcHSA = false;_idCooM=871088;elseif _idCooM==67738 then;for _EReonC in pairs(_RRPfbR)do;if _xFQqnt>=_OpkUbD["\095\070\113\108\120\097\071"]then;break;end;local _VScRip=_EReonC:GetPivot()["\080\111\115\105\116\105\111\110"];if _nTuFyK[556572](_BSTNCz,_VScRip)<=_NmDcdv then;local _YeuiOF=_EReonC:GetAttribute("\069\110\116\105\116\121\073\068");if _YeuiOF and _EReonC:HasTag("\080\105\099\107\117\112")then;local _yZGYkM=_iTgkKq[_YeuiOF];local _tLKQfL=((-9860) + 9860);if _yZGYkM and _APVYjY-_yZGYkM["\116\105\109\101"]<(2 * 15)then;_tLKQfL=_yZGYkM["\099\111\117\110\116"];end;local _SvCBxA=_tLKQfL>=(3 * 1)and _OpkUbD["\095\088\113\122\080\119\076"]or _OpkUbD["\095\119\114\109\100\122\080"];if not _yZGYkM or _APVYjY-_yZGYkM["\116\105\109\101"]>=_SvCBxA then;local _lfgFSa,_VRoUNQ=pcall(function();_wAwIYu["\080\105\099\107\117\112"]["\115\101\110\100"](_YeuiOF);end);if not _lfgFSa then;_nTuFyK[872572]("\104\097\114\118\101\115\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\072\097\114\118\101\115\116\032\101\114\114\111\114\058",_VRoUNQ);return;end;_iTgkKq[_YeuiOF]={time=_APVYjY,count=_tLKQfL+((1 + 3370) - 3370)};_xFQqnt=_xFQqnt+((1 + 4196) - 4196);end;end;end;end;_idCooM=432827;elseif _idCooM==46283 then;local _OUTEsI = true;_idCooM=795201;elseif _idCooM==242691 then;_APVYjY=os["\099\108\111\099\107"]();_idCooM=982667;elseif _idCooM==12916 then;local _EwGszu = false;_idCooM=963662;elseif _idCooM==963662 then;if false then local _jBDNZi = true; if _jBDNZi then local _bWOyJX = 1753 end end;_idCooM=662140;elseif _idCooM==557207 then;local _IRvvYG = (2526 - 8158) * 6;_idCooM=694957;elseif _idCooM==401720 then;local _CMmLpo = (4110 + 3907) * 4;_idCooM=581050;elseif _idCooM==231819 then;if (10 % 3) == 0 then local _cQCeHc = (4049 + 7052); local _bFRCdr = _cQCeHc * 2 end;_idCooM=145764;elseif _idCooM==932156 then;local _CDVSdX = (339 * 7380) * 2;_idCooM=380871;elseif _idCooM==667905 then;if ("x" == "y") then for _OkxVWu = 1, 3 do local _RketGS = _OkxVWu * 1117 end end;_idCooM=67738;elseif _idCooM==694957 then;if (3 * 3) == 10 then for _uTxWzp = 1, 4 do local _suatLk = _uTxWzp * 4731 end end;_idCooM=809056;elseif _idCooM==724106 then;local _cHqwEG = (1826 + 5988) * 1;_idCooM=240838;elseif _idCooM==186562 then;local _QnNewh = (5692 - 3307);_idCooM=141914;elseif _idCooM==335841 then;local _aBljgk = (9002 * 7870) * 8;_idCooM=454125;elseif _idCooM==982667 then;local _sresIu = true;_idCooM=622068;end;end;end;_nTuFyK[619456]=function()local _yuKWQe=265974;while _yuKWQe~=0 do;if _yuKWQe==138653 then;local _LOZxKu = false;_yuKWQe=73302;elseif _yuKWQe==459949 then;if (10 % 3) == 0 then local _hlXowK = (2610 + 2927); local _sxZufk = _hlXowK * 2 end;_yuKWQe=292168;elseif _yuKWQe==680057 then;local _HILsBa = (9087 - 8177) * 8;_yuKWQe=496800;elseif _yuKWQe==832393 then;local _sOLXnT = (4996 - 2739);_yuKWQe=644498;elseif _yuKWQe==24682 then;local _JoXkqA = (1945 * 6896);_yuKWQe=459949;elseif _yuKWQe==246216 then;local _xvHJoh = (2726 - 6975) * 2;_yuKWQe=870872;elseif _yuKWQe==349008 then;local _FGNebB = true;_yuKWQe=480925;elseif _yuKWQe==771212 then;if type(1) == "string" then local _lUKiLq = true; if _lUKiLq then local _EMMvNl = 9960 end end;_yuKWQe=246216;elseif _yuKWQe==644498 then;_VbzUZC=false;_yuKWQe=47701;elseif _yuKWQe==604760 then;local _taXpvg = false;_yuKWQe=771212;elseif _yuKWQe==981710 then;local _kqifiu = (6891 - 2888);_yuKWQe=650237;elseif _yuKWQe==670650 then;local _IsDrSQ = (3384 + 8644);_yuKWQe=399968;elseif _yuKWQe==55573 then;local _jaMYcs = (8994 + 1905) * 6;_yuKWQe=670650;elseif _yuKWQe==574402 then;local _ipJiNj = false;_yuKWQe=138653;elseif _yuKWQe==870872 then;if (10 % 3) == 0 then for _LgCatA = 1, 2 do local _QNcuFS = _LgCatA * 5939 end end;_yuKWQe=80956;elseif _yuKWQe==578739 then;local _xdzyhq = (6495 * 6925);_yuKWQe=832393;elseif _yuKWQe==68533 then;if ("x" == "y") then local _uUHOFr = (7996 + 9608); local _rirbOc = _uUHOFr * 2 end;_yuKWQe=680057;elseif _yuKWQe==80956 then;if type(1) == "string" then for _KzWvoS = 1, 3 do local _AWDBrx = _KzWvoS * 9153 end end;_yuKWQe=621774;elseif _yuKWQe==73302 then;local _usLBcs = (5673 * 1026);_yuKWQe=0;elseif _yuKWQe==61439 then;local _umYFQw = (6712 - 1435) * 9;_yuKWQe=63519;elseif _yuKWQe==47701 then;local _cahItk = (993 - 7226) * 8;_yuKWQe=55573;elseif _yuKWQe==147999 then;local _tEFIzF = (647 * 7983);_yuKWQe=349008;elseif _yuKWQe==70971 then;if _lkHYPg then;_lkHYPg:Cancel();_lkHYPg=nil;end;_yuKWQe=168785;elseif _yuKWQe==650237 then;if false then for _hDnwOj = 1, 2 do local _FCEAZf = _hDnwOj * 1935 end end;_yuKWQe=147999;elseif _yuKWQe==676446 then;local _uhnABt = false;_yuKWQe=70971;elseif _yuKWQe==496800 then;local _yrnWLe = (9185 + 156) * 1;_yuKWQe=24682;elseif _yuKWQe==399968 then;if false then local _jcysHg = true; if _jcysHg then local _xnYFqS = 8796 end end;_yuKWQe=713435;elseif _yuKWQe==713435 then;local _eWKiVE = (1629 * 951);_yuKWQe=676446;elseif _yuKWQe==168785 then;if false then local _PNREmn = true; if _PNREmn then local _AtXWIp = 414 end end;_yuKWQe=68533;elseif _yuKWQe==480925 then;local _JGAVzb = (3108 - 9900) * 6;_yuKWQe=604760;elseif _yuKWQe==292168 then;local _FqyDzR = (3712 - 5903);_yuKWQe=574402;elseif _yuKWQe==63519 then;local _ijBPuS = true;_yuKWQe=981710;elseif _yuKWQe==265974 then;local _bqdlfh = (4918 + 8551) * 6;_yuKWQe=61439;elseif _yuKWQe==621774 then;local _BlPQKF = (6790 * 6496);_yuKWQe=578739;end;end;end;_nTuFyK[694182]=function(_BSMDNp)local _VsSAja;local _ozXdRU=271236;while _ozXdRU~=0 do;if _ozXdRU==502864 then;if ("x" == "y") then local _XFhYOi = (6440 + 5984); local _AvScVY = _XFhYOi * 2 end;_ozXdRU=142817;elseif _ozXdRU==76560 then;local _PHkHoU = true;_ozXdRU=159086;elseif _ozXdRU==35150 then;local _RarLAD = (7841 * 7109);_ozXdRU=312118;elseif _ozXdRU==264448 then;local _QqaQuw = (8663 * 8368);_ozXdRU=0;elseif _ozXdRU==486549 then;local _aVJUik = false;_ozXdRU=757454;elseif _ozXdRU==603882 then;local _pwtoNt = (236 + 6360) * 4;_ozXdRU=453187;elseif _ozXdRU==312118 then;local _KPVRRG = true;_ozXdRU=502864;elseif _ozXdRU==690451 then;local _zrvFOB = (5262 * 5602) * 9;_ozXdRU=486549;elseif _ozXdRU==50468 then;local _LqxARm = true;_ozXdRU=35150;elseif _ozXdRU==346100 then;local _CJvMIB = false;_ozXdRU=613141;elseif _ozXdRU==603824 then;local _KlPpBU = (4311 - 3862) * 2;_ozXdRU=690451;elseif _ozXdRU==487285 then;if (10 % 3) == 0 then local _pILSdL = (9186 + 3143); local _IXuEnp = _pILSdL * 2 end;_ozXdRU=50468;elseif _ozXdRU==688856 then;if type(1) == "string" then local _AJZNIS = true; if _AJZNIS then local _YtqsMs = 5993 end end;_ozXdRU=603824;elseif _ozXdRU==803263 then;local _WGogrL = false;_ozXdRU=908421;elseif _ozXdRU==431430 then;local _masdXw = (8619 * 7499);_ozXdRU=636037;elseif _ozXdRU==184597 then;local _WCfKsQ = (760 - 1747) * 2;_ozXdRU=76560;elseif _ozXdRU==207280 then;local _VcFWrO = (7128 - 6732);_ozXdRU=431430;elseif _ozXdRU==606084 then;local _OTRItZ = (5986 * 5156);_ozXdRU=346100;elseif _ozXdRU==757454 then;if _HLewjv and _HLewjv["\105\100"]==_BSMDNp["\101\110\116\105\116\121\073\068"]then;_HLewjv["\112\111\115\105\116\105\111\110"]=_BSMDNp["\112\111\115\105\116\105\111\110"];return;end;_ozXdRU=987362;elseif _ozXdRU==987362 then;if false then local _VbPLUm = (3064 + 7013); local _YZvhNe = _VbPLUm * 2 end;_ozXdRU=820318;elseif _ozXdRU==627504 then;if (1 == 2) then local _wMOmLR = (4450 + 19); local _hmnnuG = _wMOmLR * 2 end;_ozXdRU=803263;elseif _ozXdRU==142817 then;local _vITAOF = (7674 - 8939);_ozXdRU=79750;elseif _ozXdRU==159086 then;if ("x" == "y") then local _caIbVX = (4304 + 3275); local _pEkhcg = _caIbVX * 2 end;_ozXdRU=380438;elseif _ozXdRU==961391 then;if ("x" == "y") then local _QASyQX = false; if _QASyQX then local _HjKbtG = 6658 end end;_ozXdRU=603882;elseif _ozXdRU==376228 then;_VsSAja=os["\099\108\111\099\107"]();_ozXdRU=688856;elseif _ozXdRU==453187 then;local _HkGaID = true;_ozXdRU=207280;elseif _ozXdRU==636037 then;local _HgNZww = (7725 + 1674);_ozXdRU=264448;elseif _ozXdRU==79750 then;local _aMPOzx = true;_ozXdRU=664143;elseif _ozXdRU==613141 then;local _ckmgQN = (1399 - 2269) * 9;_ozXdRU=627504;elseif _ozXdRU==304653 then;_HLewjv={id=_BSMDNp["\101\110\116\105\116\121\073\068"],position=_BSMDNp["\112\111\115\105\116\105\111\110"],bestDist=math["\104\117\103\101"],lastProgress=_VsSAja,lastTick=_VsSAja};_ozXdRU=961391;elseif _ozXdRU==908421 then;local _zsUhKr = false;_ozXdRU=184597;elseif _ozXdRU==820318 then;local _XEctbc = true;_ozXdRU=606084;elseif _ozXdRU==380438 then;local _WOJSlf = (9045 + 8452);_ozXdRU=304653;elseif _ozXdRU==271236 then;if ("x" == "y") then local _pUAzEH = true; if _pUAzEH then local _dnkEJw = 8536 end end;_ozXdRU=487285;elseif _ozXdRU==664143 then;local _siREMz = true;_ozXdRU=376228;end;end;end;_nTuFyK[273119]=function(_ACalHM)local _buYWwL,_fZcuCi,_vwfZBk,_NaQVWV,_AmfqBP,_yVUUGF;local _COiMBK=448907;while _COiMBK~=0 do;if _COiMBK==515060 then;_yVUUGF=(_NaQVWV["\080\111\115\105\116\105\111\110"]-_buYWwL["\112\111\115\105\116\105\111\110"])["\077\097\103\110\105\116\117\100\101"];_COiMBK=771801;elseif _COiMBK==273596 then;if type(1) == "string" then local _prrdNR = true; if _prrdNR then local _nIqjBm = 9352 end end;_COiMBK=998927;elseif _COiMBK==445545 then;local _YwMktC = false;_COiMBK=303098;elseif _COiMBK==99273 then;if (1 == 2) then local _WHmUzh = (1595 + 1821); local _qPdROl = _WHmUzh * 2 end;_COiMBK=469047;elseif _COiMBK==303841 then;if (3 * 3) == 10 then local _PIVfRt = (9729 + 741); local _NrYWRT = _PIVfRt * 2 end;_COiMBK=724917;elseif _COiMBK==625613 then;local _hHxHPN = (2204 - 9829) * 3;_COiMBK=857609;elseif _COiMBK==686109 then;local _kOYWZO = (3374 + 1129);_COiMBK=112758;elseif _COiMBK==817123 then;print("\091\080\114\111\106\101\099\116\032\052\050\093\032\067\111\117\108\100\110\039\116\032\114\101\097\099\104\032\097\032\080\108\097\110\116\032\066\111\120\044\032\098\108\097\099\107\108\105\115\116\101\100\032\105\116\032\097\110\100\032\109\111\118\105\110\103\032\111\110");_COiMBK=967890;elseif _COiMBK==447284 then;if not _qEzuyS or not _ACalHM then;_HLewjv=nil;return;end;_COiMBK=678696;elseif _COiMBK==59059 then;local _DJUvhu = true;_COiMBK=299087;elseif _COiMBK==426635 then;if _AmfqBP-_buYWwL["\108\097\115\116\084\105\099\107"]>1.5 then;_buYWwL["\098\101\115\116\068\105\115\116"]=math["\104\117\103\101"];_buYWwL["\108\097\115\116\080\114\111\103\114\101\115\115"]=_AmfqBP;end;_COiMBK=973062;elseif _COiMBK==186060 then;if type(1) == "string" then local _lqyaNf = true; if _lqyaNf then local _hkpxcR = 7863 end end;_COiMBK=101979;elseif _COiMBK==461278 then;local _nAgmdk = (8312 - 8731);_COiMBK=273596;elseif _COiMBK==299087 then;local _OdyxKG = (258 * 6878) * 2;_COiMBK=255321;elseif _COiMBK==771801 then;local _xrypoG = (8025 - 5176) * 4;_COiMBK=992659;elseif _COiMBK==303098 then;_FAMmHe=((-1865) + 1865);_COiMBK=410927;elseif _COiMBK==998927 then;_AmfqBP=os["\099\108\111\099\107"]();_COiMBK=426635;elseif _COiMBK==733446 then;local _VPkyvl = (9729 + 9759) * 1;_COiMBK=954435;elseif _COiMBK==85718 then;local _eezEOk = false;_COiMBK=399780;elseif _COiMBK==442545 then;if (10 % 3) == 0 then local _iFyoFk = (6349 + 9294); local _rZBuWM = _iFyoFk * 2 end;_COiMBK=817123;elseif _COiMBK==347230 then;local _xGQYZa = (5202 - 42);_COiMBK=186060;elseif _COiMBK==715051 then;_nTuFyK[619456]();_COiMBK=445545;elseif _COiMBK==973062 then;local _eczEMJ = true;_COiMBK=166240;elseif _COiMBK==844070 then;local _pDUOWX = (214 * 9333) * 9;_COiMBK=447284;elseif _COiMBK==399780 then;_fZcuCi,_vwfZBk,_NaQVWV=_nTuFyK[898455]();_COiMBK=303841;elseif _COiMBK==691353 then;if not _NaQVWV then return end;_COiMBK=461278;elseif _COiMBK==410927 then;local _vTzjEg = (351 * 3331);_COiMBK=147246;elseif _COiMBK==101979 then;_HimGeR[_buYWwL["\105\100"]]=true;_COiMBK=59059;elseif _COiMBK==14820 then;local _VvadQs = (9487 - 7008);_COiMBK=85718;elseif _COiMBK==469047 then;local _TDvQFY = (6704 * 9337);_COiMBK=715051;elseif _COiMBK==112758 then;if _AmfqBP-_buYWwL["\108\097\115\116\080\114\111\103\114\101\115\115"]<_OpkUbD["\095\082\115\072\105\088\084"]then;return;end;_COiMBK=347230;elseif _COiMBK==675821 then;local _WpJGmB = (7969 * 9992) * 7;_COiMBK=0;elseif _COiMBK==81861 then;local _ekntzk = (9848 * 8885) * 1;_COiMBK=691353;elseif _COiMBK==967890 then;if type(1) == "string" then local _mYJloB = (3074 + 5814); local _rhZvrQ = _mYJloB * 2 end;_COiMBK=675821;elseif _COiMBK==336602 then;local _pFeeJK = (1656 * 1558);_COiMBK=625613;elseif _COiMBK==255321 then;_HLewjv=nil;_COiMBK=336602;elseif _COiMBK==166240 then;_buYWwL["\108\097\115\116\084\105\099\107"]=_AmfqBP;_COiMBK=515060;elseif _COiMBK==615121 then;if (10 % 3) == 0 then for _IGRBeu = 1, 5 do local _teYJXK = _IGRBeu * 2344 end end;_COiMBK=97394;elseif _COiMBK==954435 then;_buYWwL=_HLewjv;_COiMBK=955600;elseif _COiMBK==955600 then;local _HNPVNh = false;_COiMBK=615121;elseif _COiMBK==448907 then;local _pqnpZX = (8839 + 6821);_COiMBK=733446;elseif _COiMBK==97394 then;if not _buYWwL then return end;_COiMBK=844070;elseif _COiMBK==678696 then;local _LdKArO = (6439 - 2238);_COiMBK=14820;elseif _COiMBK==563738 then;local _EHELab = (3220 - 9052) * 7;_COiMBK=99273;elseif _COiMBK==857609 then;local _RPPRQA = (6864 * 5945);_COiMBK=563738;elseif _COiMBK==147246 then;local _yXkegg = false;_COiMBK=442545;elseif _COiMBK==992659 then;if _yVUUGF<_buYWwL["\098\101\115\116\068\105\115\116"]-0.75 then;_buYWwL["\098\101\115\116\068\105\115\116"]=_yVUUGF;_buYWwL["\108\097\115\116\080\114\111\103\114\101\115\115"]=_AmfqBP;return;end;_COiMBK=686109;elseif _COiMBK==724917 then;if false then local _pGbiao = (4727 + 7515); local _nVAZvG = _pGbiao * 2 end;_COiMBK=81861;end;end;end;local _xYaHju = (7513 * 4123) * 4;_nTuFyK[903673]=function(_JPCTsc,_gXYTpO)local _YlBdIF,_jAcoAC,_JgsCVt,_umxdlu,_wMfDkh,_IByJIT,_bAzGeI,_qqfBKA,_mttrwB,_mHfnoK,_ofVjnJ,_vVylCq,_tHHAJM;local _zzdhMk=314211;while _zzdhMk~=0 do;if _zzdhMk==417255 then;_zzdhMk=3506;elseif _zzdhMk==553690 then;local _yLSJnH = (5868 - 1483) * 6;_zzdhMk=671969;elseif _zzdhMk==520071 then;_mHfnoK=CFrame["\110\101\119"](_bAzGeI)*_mttrwB;_zzdhMk=258177;elseif _zzdhMk==30581 then;local _eHxDsT = false;_zzdhMk=208716;elseif _zzdhMk==986468 then;_qqfBKA=(_bAzGeI-_JgsCVt["\080\111\115\105\116\105\111\110"])["\077\097\103\110\105\116\117\100\101"];_zzdhMk=634993;elseif _zzdhMk==63406 then;local _uxMqkW = (7086 + 9578);_zzdhMk=520071;elseif _zzdhMk==808502 then;if _gXYTpO=="\080\108\097\110\116\032\066\111\120"then;_IByJIT=math["\109\097\120"]((7052 + (-7049)),_kwdGgb["\114\097\110\103\101"]*0.55);else;_IByJIT=(2150 + (-2147));end;_zzdhMk=610854;elseif _zzdhMk==235007 then;if (1 == 2) then local _FBfGPM = (966 + 4311); local _yijWej = _FBfGPM * 2 end;_zzdhMk=30581;elseif _zzdhMk==580399 then;_lkHYPg=_vVylCq;_zzdhMk=555183;elseif _zzdhMk==507991 then;local _AqRnFx = (9775 + 1469) * 4;_zzdhMk=553690;elseif _zzdhMk==201035 then;local _sYJqni = (6557 - 1040) * 3;_zzdhMk=209774;elseif _zzdhMk==209774 then;if _wMfDkh["\077\097\103\110\105\116\117\100\101"]<0.1 then;_wMfDkh=Vector3["\110\101\119"](((1 + 1843) - 1843),(2 * 0),(2 * 0));end;_zzdhMk=459824;elseif _zzdhMk==106958 then;local _iTCZzI = (2687 + 1996);_zzdhMk=72469;elseif _zzdhMk==991731 then;local _vHBRXp = (3368 - 5817);_zzdhMk=433416;elseif _zzdhMk==744740 then;if (1 == 2) then local _hdDNSz = (9686 + 7565); local _PFMGdx = _hdDNSz * 2 end;_zzdhMk=580399;elseif _zzdhMk==425575 then;if (1 == 2) then local _bsQZpY = false; if _bsQZpY then local _AHIvOS = 4439 end end;_zzdhMk=678990;elseif _zzdhMk==433416 then;_ofVjnJ=math["\109\097\120"](_qqfBKA/_fLdBne,0.05);_zzdhMk=425575;elseif _zzdhMk==72469 then;_zzdhMk=121294;elseif _zzdhMk==247440 then;if (10 % 3) == 0 then local _NsmHBz = (2998 + 2626); local _SLCiDG = _NsmHBz * 2 end;_zzdhMk=173365;elseif _zzdhMk==486573 then;if (3 * 3) == 10 then local _gpuPHz = (9791 + 3839); local _nqaAxb = _gpuPHz * 2 end;_zzdhMk=808502;elseif _zzdhMk==750557 then;local _YQpagn = (4176 + 4236);_zzdhMk=56156;elseif _zzdhMk==736714 then;local _dyRhjB = (3971 - 7852);_zzdhMk=690488;elseif _zzdhMk==340386 then;_mttrwB=_JgsCVt["\067\070\114\097\109\101"]["\082\111\116\097\116\105\111\110"];_zzdhMk=808196;elseif _zzdhMk==307504 then;local _AGOmMX = true;_zzdhMk=744740;elseif _zzdhMk==121294 then;local _Tspwbe = (3070 + 9938);_zzdhMk=992393;elseif _zzdhMk==375984 then;_nTuFyK[619456]();_zzdhMk=340386;elseif _zzdhMk==459824 then;_wMfDkh=_wMfDkh["\085\110\105\116"];_zzdhMk=450554;elseif _zzdhMk==610854 then;local _TfhQeb = (5032 - 9158);_zzdhMk=399014;elseif _zzdhMk==678990 then;_vVylCq=_PJIffA:Create(_JgsCVt,TweenInfo["\110\101\119"](_ofVjnJ,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\076\105\110\101\097\114"]),{CFrame=_mHfnoK});_zzdhMk=368837;elseif _zzdhMk==555183 then;local _QLTJPl = (3229 * 6331);_zzdhMk=106958;elseif _zzdhMk==3506 then;local _VlWZaZ = true;_zzdhMk=486573;elseif _zzdhMk==671969 then;_wMfDkh=Vector3["\110\101\119"](_umxdlu["\088"],((-9257) + 9257),_umxdlu["\090"]);_zzdhMk=201035;elseif _zzdhMk==314211 then;if not _UhnThx then return end;_zzdhMk=558690;elseif _zzdhMk==56156 then;_umxdlu=_JgsCVt["\080\111\115\105\116\105\111\110"]-_JPCTsc["\112\111\115\105\116\105\111\110"];_zzdhMk=507991;elseif _zzdhMk==137888 then;if (3 * 3) == 10 then local _RNxWRU = true; if _RNxWRU then local _hMPsxj = 9103 end end;_zzdhMk=417255;elseif _zzdhMk==435209 then;if _qqfBKA<(2 * 1)then return end;_zzdhMk=736714;elseif _zzdhMk==258177 then;local _ryCpiy = false;_zzdhMk=991731;elseif _zzdhMk==381802 then;_YlBdIF,_jAcoAC,_JgsCVt=_nTuFyK[898455]();_zzdhMk=891034;elseif _zzdhMk==145585 then;local _xXGXxh = (4699 - 7434);_zzdhMk=0;elseif _zzdhMk==208716 then;local _OvYrYR = (364 + 2501) * 2;_zzdhMk=435209;elseif _zzdhMk==891034 then;if not _JgsCVt or not _kwdGgb then return end;_zzdhMk=750557;elseif _zzdhMk==399014 then;_bAzGeI=Vector3["\110\101\119"](_JPCTsc["\112\111\115\105\116\105\111\110"]["\088"]+_wMfDkh["\088"]*_IByJIT,_JPCTsc["\112\111\115\105\116\105\111\110"]["\089"]+_jAcoAC["\072\105\112\072\101\105\103\104\116"]+_JgsCVt["\083\105\122\101"]["\089"]/(2 * 1)+_OpkUbD["\095\080\087\107\119\107\071"],_JPCTsc["\112\111\115\105\116\105\111\110"]["\090"]+_wMfDkh["\090"]*_IByJIT);_zzdhMk=247440;elseif _zzdhMk==634993 then;if _gXYTpO=="\080\108\097\110\116\032\066\111\120"then;_nTuFyK[694182](_JPCTsc);end;_zzdhMk=235007;elseif _zzdhMk==243076 then;_vVylCq:Play();_zzdhMk=145585;elseif _zzdhMk==173365 then;local _QXZheu = (7377 * 2957);_zzdhMk=986468;elseif _zzdhMk==85826 then;_tHHAJM=_vVylCq["\067\111\109\112\108\101\116\101\100"]:Connect(function();_tHHAJM:Disconnect();if _lkHYPg==_vVylCq then;_lkHYPg=nil;end;end);_zzdhMk=115075;elseif _zzdhMk==690488 then;local _AecqLh = false;_zzdhMk=375984;elseif _zzdhMk==558690 then;local _TDuYuA = (6737 - 5465);_zzdhMk=381802;elseif _zzdhMk==368837 then;if (1 == 2) then local _BpLUEf = false; if _BpLUEf then local _UalDyC = 5237 end end;_zzdhMk=216691;elseif _zzdhMk==115075 then;if (1 == 2) then for _dfJvoM = 1, 5 do local _BiYvos = _dfJvoM * 6404 end end;_zzdhMk=243076;elseif _zzdhMk==808196 then;local _xFCxAM = true;_zzdhMk=63406;elseif _zzdhMk==450554 then;local _YGqgYS = (2553 + 2207) * 7;_zzdhMk=137888;elseif _zzdhMk==216691 then;local _cjUtHj = (2765 * 675);_zzdhMk=307504;elseif _zzdhMk==992393 then;local _hLythb = (4417 - 245) * 3;_zzdhMk=85826;end;end;end;_nTuFyK[495365]=function(_VmFmTK)local _KpKHHf;local _tjmJhO=590863;while _tjmJhO~=0 do;if _tjmJhO==922385 then;if (10 % 3) == 0 then for _ClvcGk = 1, 2 do local _lpnTfa = _ClvcGk * 5089 end end;_tjmJhO=800019;elseif _tjmJhO==324303 then;local _wfwEsm = (1121 + 8409) * 4;_tjmJhO=647348;elseif _tjmJhO==697049 then;local _JLYLDl = (7926 * 1677) * 1;_tjmJhO=559659;elseif _tjmJhO==169084 then;if ("x" == "y") then local _amWdcS = true; if _amWdcS then local _xpayeh = 3806 end end;_tjmJhO=793237;elseif _tjmJhO==401186 then;local _caWOfd = (2180 + 9649);_tjmJhO=761892;elseif _tjmJhO==559659 then;local _lPnHQQ = (4824 + 7622) * 3;_tjmJhO=21161;elseif _tjmJhO==258894 then;if (10 % 3) == 0 then local _PZDrNl = (1777 + 1071); local _nDKNus = _PZDrNl * 2 end;_tjmJhO=352735;elseif _tjmJhO==562286 then;if _KpKHHf and os["\099\108\111\099\107"]()-_KpKHHf<_ewegMP then;return false;end;_tjmJhO=215900;elseif _tjmJhO==215900 then;local _LjEepD = true;_tjmJhO=820193;elseif _tjmJhO==21161 then;if type(1) == "string" then local _BGOFQr = (5820 + 2849); local _NSFQZn = _BGOFQr * 2 end;_tjmJhO=606584;elseif _tjmJhO==248862 then;local _fEypbf = true;_tjmJhO=58710;elseif _tjmJhO==152430 then;if ("x" == "y") then local _lSsyZG = (6293 + 3148); local _DgkjLs = _lSsyZG * 2 end;_tjmJhO=374157;elseif _tjmJhO==590863 then;local _wkqmOC = (9727 - 5685) * 5;_tjmJhO=515745;elseif _tjmJhO==972258 then;if false then for _moflXc = 1, 4 do local _oRZEJE = _moflXc * 7408 end end;_tjmJhO=645893;elseif _tjmJhO==250660 then;if not _VmFmTK or not _VmFmTK["\080\097\114\101\110\116"]then;return false;end;_tjmJhO=125656;elseif _tjmJhO==574267 then;local _KiGPzl = (3505 + 3171);_tjmJhO=152430;elseif _tjmJhO==645893 then;local _cBSzEr = (3797 - 7576) * 4;_tjmJhO=509238;elseif _tjmJhO==647348 then;if _VmFmTK:GetAttribute("\079\099\099\117\112\105\101\100")or _VmFmTK:GetAttribute("\080\108\097\110\116\101\100")then;return false;end;_tjmJhO=258894;elseif _tjmJhO==784877 then;if _VmFmTK:FindFirstChild("\080\108\097\110\116")or _VmFmTK:FindFirstChild("\083\101\101\100")then;return false;end;_tjmJhO=324303;elseif _tjmJhO==515745 then;local _oQyQzq = (3483 * 5839) * 5;_tjmJhO=169084;elseif _tjmJhO==352735 then;local _MaUOQC = (7722 + 5854);_tjmJhO=401186;elseif _tjmJhO==606584 then;return true;elseif _tjmJhO==820193 then;local _nulxEq = (692 - 8721) * 8;_tjmJhO=784877;elseif _tjmJhO==108747 then;local _grQnxu = (737 - 8192);_tjmJhO=250660;elseif _tjmJhO==509238 then;local _lOvCRb = false;_tjmJhO=636196;elseif _tjmJhO==800019 then;_KpKHHf=_FpvFxm[_VmFmTK];_tjmJhO=771110;elseif _tjmJhO==761892 then;local _rNbXII = true;_tjmJhO=697049;elseif _tjmJhO==374157 then;local _PpTHzb = (7098 - 7674) * 2;_tjmJhO=562286;elseif _tjmJhO==983732 then;if (3 * 3) == 10 then local _qnOUad = true; if _qnOUad then local _UZuDrh = 350 end end;_tjmJhO=871943;elseif _tjmJhO==636196 then;local _teOhNT = (86 + 5897) * 9;_tjmJhO=634834;elseif _tjmJhO==793237 then;local _MbylcA = true;_tjmJhO=108747;elseif _tjmJhO==125656 then;local _CfQJmM = (7713 + 9469) * 5;_tjmJhO=248862;elseif _tjmJhO==666035 then;local _UlXdVf = (3457 + 7418) * 2;_tjmJhO=983732;elseif _tjmJhO==685837 then;local _JdZfIJ = (2117 * 6017);_tjmJhO=922385;elseif _tjmJhO==771110 then;if (3 * 3) == 10 then local _LaBIiv = (1517 + 9692); local _bRQIFF = _LaBIiv * 2 end;_tjmJhO=574267;elseif _tjmJhO==871943 then;local _TRDmGm = (8772 * 1192) * 9;_tjmJhO=0;elseif _tjmJhO==58710 then;local _PxErfV = (9367 * 2271) * 4;_tjmJhO=685837;elseif _tjmJhO==634834 then;local _PEmgxC = (4428 * 3824) * 6;_tjmJhO=666035;end;end;end;_nTuFyK[773045]=function(_kzZxHz)local _xcrGgB,_MofPCQ,_YpSKsW,_IUgkWe,_wvhowI,_DpdAHa,_swdDbT,_AHvyTZ,_YSYihm,_EVndHf,_SFChBk,_kshMUE,_XJlisK,_mskziI,_PAjqvh,_BdyhxE,_QwbWWh;local _TlEXcn=378453;while _TlEXcn~=0 do;if _TlEXcn==378453 then;if not _UhnThx then;_nTuFyK[619456]();_HLewjv=nil;_znzhvK,_VqrhdN=nil,nil;return;end;_TlEXcn=932867;elseif _TlEXcn==100402 then;local _cbrYCO = (46 + 572);_TlEXcn=979667;elseif _TlEXcn==153240 then;local _XdWvWk = false;_TlEXcn=161172;elseif _TlEXcn==216302 then;local _kISAOt = (5773 + 3897);_TlEXcn=316565;elseif _TlEXcn==134432 then;_EVndHf=function();if _kivSni then;return _nTuFyK[209745](_swdDbT,_AHvyTZ,_xcrGgB);end;end;_TlEXcn=216302;elseif _TlEXcn==723484 then;if not _DpdAHa then return end;_TlEXcn=343650;elseif _TlEXcn==343650 then;local _PgGaji = (7447 + 1905) * 4;_TlEXcn=52761;elseif _TlEXcn==773438 then;if _PAjqvh then;if _PAjqvh~=_znzhvK or not _MofPCQ then;_nTuFyK[903673](_PAjqvh,_BdyhxE);_znzhvK,_VqrhdN=_PAjqvh,_BdyhxE;if _lkHYPg then;_lkHYPg["\067\111\109\112\108\101\116\101\100"]:Once(function();_FAMmHe=(2 * 0);end);end;end;_VbzUZC=_QwbWWh;if _BdyhxE~="\080\108\097\110\116\032\066\111\120"then;_HLewjv=nil;end;else;_nTuFyK[619456]();_HLewjv=nil;_znzhvK,_VqrhdN=nil,nil;end;_TlEXcn=0;elseif _TlEXcn==112052 then;local _tExYcA = (6248 + 4892);_TlEXcn=139986;elseif _TlEXcn==633293 then;local _GnBYEK = (1476 - 4421) * 3;_TlEXcn=192372;elseif _TlEXcn==212790 then;local _pDouhp = false;_TlEXcn=462284;elseif _TlEXcn==90807 then;_AHvyTZ=_kGpgFK*_kGpgFK;_TlEXcn=15639;elseif _TlEXcn==941010 then;local _kEEPVC = (6811 + 6527);_TlEXcn=98034;elseif _TlEXcn==10492 then;local _VnQHrA = false;_TlEXcn=594211;elseif _TlEXcn==243370 then;_swdDbT=_DpdAHa["\080\111\115\105\116\105\111\110"];_TlEXcn=150208;elseif _TlEXcn==192372 then;local _dIxwKe = (9869 * 6774);_TlEXcn=663719;elseif _TlEXcn==325957 then;local _vWkYrY = (5922 + 9216);_TlEXcn=797040;elseif _TlEXcn==857111 then;local _nqXAlx = (8423 + 114);_TlEXcn=989101;elseif _TlEXcn==944008 then;if (3 * 3) == 10 then local _MLQGMm = false; if _MLQGMm then local _rBFIGr = 7400 end end;_TlEXcn=833654;elseif _TlEXcn==797040 then;_YpSKsW=_VqrhdN=="\080\108\097\110\116\032\066\111\120"and _znzhvK~=nil and not _nTuFyK[495365](_znzhvK);_TlEXcn=10492;elseif _TlEXcn==868101 then;if type(1) == "string" then for _cJwWaA = 1, 5 do local _xjlwmX = _cJwWaA * 9983 end end;_TlEXcn=382737;elseif _TlEXcn==833654 then;_xcrGgB=os["\099\108\111\099\107"]();_TlEXcn=144388;elseif _TlEXcn==932867 then;local _TXGXoc = false;_TlEXcn=165142;elseif _TlEXcn==714712 then;if _MofPCQ and not _VbzUZC then;return;end;_TlEXcn=52107;elseif _TlEXcn==52107 then;local _yClHwg = (9326 * 4384);_TlEXcn=212790;elseif _TlEXcn==414246 then;_PAjqvh=_SFChBk();_TlEXcn=112052;elseif _TlEXcn==139986 then;_BdyhxE=_kshMUE;_TlEXcn=566759;elseif _TlEXcn==778832 then;local _Fzioei = true;_TlEXcn=868101;elseif _TlEXcn==979667 then;_YSYihm=function();if _qEzuyS and _kzZxHz then;return _nTuFyK[339852](_swdDbT,_AHvyTZ);end;end;_TlEXcn=106358;elseif _TlEXcn==696139 then;if not _YpSKsW and _xcrGgB-_FAMmHe<_ZqyRyR then;return;end;_TlEXcn=778832;elseif _TlEXcn==566759 then;_QwbWWh=false;_TlEXcn=886349;elseif _TlEXcn==98034 then;local _rqSqaq = false;_TlEXcn=100402;elseif _TlEXcn==462284 then;local _sCLxEG = true;_TlEXcn=653774;elseif _TlEXcn==222809 then;if false then for _cZUrUw = 1, 3 do local _yfIFNV = _cZUrUw * 3937 end end;_TlEXcn=714712;elseif _TlEXcn==17138 then;_IUgkWe,_wvhowI,_DpdAHa=_nTuFyK[898455]();_TlEXcn=723484;elseif _TlEXcn==594211 then;local _Sbvzkq = (8828 - 6977);_TlEXcn=495790;elseif _TlEXcn==886349 then;if false then for _VRmNFQ = 1, 2 do local _lyoLmF = _VRmNFQ * 8407 end end;_TlEXcn=153240;elseif _TlEXcn==150208 then;if type(1) == "string" then local _mPeOpO = (2882 + 5609); local _xALKFy = _mPeOpO * 2 end;_TlEXcn=752669;elseif _TlEXcn==15639 then;if ("x" == "y") then local _jdpZjr = (74 + 3248); local _AxTbJF = _jdpZjr * 2 end;_TlEXcn=941010;elseif _TlEXcn==144388 then;for _zLQFaA,_yRwWZo in pairs(_FpvFxm)do;if _xcrGgB-_yRwWZo>=_ewegMP then;_FpvFxm[_zLQFaA]=nil;end;end;_TlEXcn=633293;elseif _TlEXcn==989101 then;if _MofPCQ and not _PAjqvh then;return;end;_TlEXcn=773438;elseif _TlEXcn==62543 then;if _hAcpzi=="\080\108\097\110\116\032\066\111\120\101\115"then;_SFChBk,_kshMUE=_YSYihm,"\080\108\097\110\116\032\066\111\120";_XJlisK,_mskziI=_EVndHf,"\080\108\097\110\116";else;_SFChBk,_kshMUE=_EVndHf,"\080\108\097\110\116";_XJlisK,_mskziI=_YSYihm,"\080\108\097\110\116\032\066\111\120";end;_TlEXcn=414246;elseif _TlEXcn==161172 then;if not _PAjqvh and not _MofPCQ and _OpkUbD["\095\067\070\090\080\114\107"]then;_PAjqvh=_XJlisK();_BdyhxE=_mskziI;_QwbWWh=_PAjqvh~=nil;end;_TlEXcn=961855;elseif _TlEXcn==52761 then;local _DIPdPr = (7866 + 5602);_TlEXcn=243370;elseif _TlEXcn==382737 then;_FAMmHe=_xcrGgB;_TlEXcn=17138;elseif _TlEXcn==663719 then;_MofPCQ=_lkHYPg~=nil and _lkHYPg["\080\108\097\121\098\097\099\107\083\116\097\116\101"]==Enum["\080\108\097\121\098\097\099\107\083\116\097\116\101"]["\080\108\097\121\105\110\103"];_TlEXcn=325957;elseif _TlEXcn==165142 then;local _rJhuRp = (6965 - 6649) * 7;_TlEXcn=103643;elseif _TlEXcn==752669 then;local _hcAPeg = (2914 + 9957) * 5;_TlEXcn=796105;elseif _TlEXcn==316565 then;_TlEXcn=62543;elseif _TlEXcn==961855 then;if (10 % 3) == 0 then local _mtZbXN = (8108 + 4676); local _xKzLHe = _mtZbXN * 2 end;_TlEXcn=565337;elseif _TlEXcn==653774 then;local _zBFfaJ = false;_TlEXcn=696139;elseif _TlEXcn==495790 then;if _YpSKsW then;_FpvFxm[_znzhvK]=_xcrGgB;_znzhvK,_VqrhdN=nil,nil;if _lkHYPg then;_lkHYPg:Cancel();end;_MofPCQ=false;end;_TlEXcn=222809;elseif _TlEXcn==103643 then;_nTuFyK[273119](_kzZxHz);_TlEXcn=944008;elseif _TlEXcn==106358 then;local _eoZnkF = (7592 - 8467) * 2;_TlEXcn=134432;elseif _TlEXcn==796105 then;if false then for _Itiiol = 1, 3 do local _fFwerP = _Itiiol * 1500 end end;_TlEXcn=90807;elseif _TlEXcn==565337 then;local _IQrGRW = (9918 + 9599) * 5;_TlEXcn=857111;end;end;end;local _sUcEox=_EFwhQB:FindFirstChild("\080\114\111\106\101\099\116\052\050");if _sUcEox then;_sUcEox:Destroy();end;local _JRlWFc=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-1649) + 1969),((644 + 6253) - 6253));local _HdKHly=UDim2["\102\114\111\109\079\102\102\115\101\116"](((320 + 9908) - 9908),(4638 + (-4564)));local _fnKAgN=Instance["\110\101\119"]("\083\099\114\101\101\110\071\117\105");_fnKAgN["\078\097\109\101"]="\080\114\111\106\101\099\116\052\050";_fnKAgN["\082\101\115\101\116\079\110\083\112\097\119\110"]=false;_fnKAgN["\090\073\110\100\101\120\066\101\104\097\118\105\111\114"]=Enum["\090\073\110\100\101\120\066\101\104\097\118\105\111\114"]["\083\105\098\108\105\110\103"];_fnKAgN["\080\097\114\101\110\116"]=_EFwhQB;if (10 % 3) == 0 then local _fKIfrn = (6697 + 5438); local _iWcnIA = _fKIfrn * 2 end;local _saucft=Instance["\110\101\119"]("\070\114\097\109\101");_saucft["\078\097\109\101"]="\079\117\116\101\114\070\114\097\109\101";_saucft["\083\105\122\101"]=_JRlWFc;_saucft["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((0 + 9563) - 9563),((24 + 4044) - 4044),0.12,(2 * 0));_saucft["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((215 + 8306) - 8306),(2 * 17),(54 + (-6)));_saucft["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-8981) + 8981);_saucft["\080\097\114\101\110\116"]=_fnKAgN;local _bGXzIz=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_bGXzIz["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 5598) - 5598),(2 * 8));_bGXzIz["\080\097\114\101\110\116"]=_saucft;local _wzZvkN=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116");_wzZvkN["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({ColorSequenceKeypoint["\110\101\119"](0.00,Color3["\102\114\111\109\082\071\066"](((-9632) + 9852),((34 + 7535) - 7535),(2195 + (-2147)))),ColorSequenceKeypoint["\110\101\119"](0.14,Color3["\102\114\111\109\082\071\066"](((-2072) + 2327),(2763 + (-2513)),(2 * 119))),ColorSequenceKeypoint["\110\101\119"](0.28,Color3["\102\114\111\109\082\071\066"](((26 + 306) - 306),((134 + 175) - 175),(9251 + (-9177)))),ColorSequenceKeypoint["\110\101\119"](0.42,Color3["\102\114\111\109\082\071\066"](((255 + 6985) - 6985),((214 + 7504) - 7504),(2 * 48))),ColorSequenceKeypoint["\110\101\119"](0.57,Color3["\102\114\111\109\082\071\066"]((2 * 110),((34 + 3883) - 3883),(2816 + (-2768)))),ColorSequenceKeypoint["\110\101\119"](0.71,Color3["\102\114\111\109\082\071\066"](((-3481) + 3736),(4319 + (-4069)),(2 * 119))),ColorSequenceKeypoint["\110\101\119"](0.85,Color3["\102\114\111\109\082\071\066"](((26 + 3434) - 3434),((134 + 288) - 288),(2 * 37))),ColorSequenceKeypoint["\110\101\119"](1.00,Color3["\102\114\111\109\082\071\066"]((4814 + (-4559)),((-3374) + 3588),(1464 + (-1368))))});_wzZvkN["\082\111\116\097\116\105\111\110"]=((-2316) + 2351);_wzZvkN["\080\097\114\101\110\116"]=_saucft;local _oPnDzP=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_oPnDzP["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((5720 + (-5465)),(2 * 110),((115 + 2455) - 2455));_oPnDzP["\084\104\105\099\107\110\101\115\115"]=2.4;_oPnDzP["\080\097\114\101\110\116"]=_saucft;local _gZBYhC=Instance["\110\101\119"]("\070\114\097\109\101");_gZBYhC["\078\097\109\101"]="\077\097\105\110\070\114\097\109\101";_gZBYhC["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2046) - 2046),-((8 + 4397) - 4397),((1 + 6205) - 6205),-(7801 + (-7793)));local _BkuRuQ = (8286 - 9211) * 4;_gZBYhC["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5193 + (-5189)),(2 * 2));_gZBYhC["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((124 + (-112)),(9857 + (-9829)),((23 + 311) - 311));_gZBYhC["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);_gZBYhC["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true;_gZBYhC["\080\097\114\101\110\116"]=_saucft;local _bRCkru=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116");_bRCkru["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"](((15 + 8336) - 8336),((40 + 6204) - 6204),((33 + 6204) - 6204))),ColorSequenceKeypoint["\110\101\119"](0.55,Color3["\102\114\111\109\082\071\066"](((11 + 863) - 863),((-2645) + 2669),((29 + 711) - 711))),ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"]((5238 + (-5200)),(3605 + (-3591)),((-3857) + 3879)))});_bRCkru["\082\111\116\097\116\105\111\110"]=((140 + 6718) - 6718);_bRCkru["\080\097\114\101\110\116"]=_gZBYhC;local _owkXnW=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_owkXnW["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((5197 + (-5197)),((13 + 2270) - 2270));_owkXnW["\080\097\114\101\110\116"]=_gZBYhC;local _uqLheZ=Instance["\110\101\119"]("\070\114\097\109\101");_uqLheZ["\078\097\109\101"]="\083\110\111\119\076\097\121\101\114";local _HHXMms = true;_uqLheZ["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 3880) - 3880),(3494 + (-3494)),((1 + 6881) - 6881),((0 + 480) - 480));_uqLheZ["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 286) - 286);_uqLheZ["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-7776) + 7776);_uqLheZ["\090\073\110\100\101\120"]=((9 + 271) - 271);_uqLheZ["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true;_uqLheZ["\080\097\114\101\110\116"]=_gZBYhC;local _jpRrqG=(2 * 0);local _phlRFI=(2452 + (-2410));_nTuFyK[811940]=function()local _FgTzWI,_ypCsge,_wIMbRK,_LqJUtu,_jaAeGK,_uCeCLK,_whGDmE,_lArbCP,_OXFMBi,_qZmAzJ;local _pTHaWG=754155;while _pTHaWG~=0 do;if _pTHaWG==936885 then;_pTHaWG=842661;elseif _pTHaWG==337045 then;local _LzJKqn = (2461 * 8791) * 4;_pTHaWG=101800;elseif _pTHaWG==786334 then;local _VyRRIH = (4684 - 9656);_pTHaWG=845553;elseif _pTHaWG==984283 then;_uCeCLK=_jaAeGK+math["\114\097\110\100\111\109"](-((36 + 2177) - 2177),(3994 + (-3958)));_pTHaWG=322197;elseif _pTHaWG==93475 then;_qZmAzJ["\067\111\109\112\108\101\116\101\100"]:Connect(function();_lArbCP:Destroy();_jpRrqG=math["\109\097\120"](((-2286) + 2286),_jpRrqG-((1 + 2629) - 2629));end);_pTHaWG=57050;elseif _pTHaWG==900512 then;_lArbCP["\078\097\109\101"]="\083\110\111\119";_pTHaWG=263447;elseif _pTHaWG==783100 then;local _pbhiIY = (4147 + 6484) * 1;_pTHaWG=404632;elseif _pTHaWG==61708 then;local _ClrbQX = (8904 * 6138) * 4;_pTHaWG=984283;elseif _pTHaWG==148292 then;if false then local _wlslcK = (5196 + 4151); local _cevjmG = _wlslcK * 2 end;_pTHaWG=592156;elseif _pTHaWG==604473 then;local _YtZtvu = (6232 * 8046) * 5;_pTHaWG=590364;elseif _pTHaWG==226081 then;_LqJUtu=_wIMbRK and math["\114\097\110\100\111\109"](((12 + 2896) - 2896),(2 * 9))or math["\114\097\110\100\111\109"]((2656 + (-2650)),((11 + 8711) - 8711));_pTHaWG=957466;elseif _pTHaWG==740843 then;if _jpRrqG>=_phlRFI then return end;_pTHaWG=437348;elseif _pTHaWG==721296 then;if _wIMbRK then;_OXFMBi["\084\101\120\116\084\114\097\110\115\112\097\114\101\110\099\121"]=0.85;_OXFMBi["\082\111\116\097\116\105\111\110"]=math["\114\097\110\100\111\109"](-((-7262) + 7352),((90 + 4068) - 4068));else;_OXFMBi["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.85;end;_pTHaWG=960839;elseif _pTHaWG==187878 then;_jaAeGK=math["\114\097\110\100\111\109"]((2 * 3),math["\109\097\120"]((7997 + (-7983)),_FgTzWI-(2 * 8)));_pTHaWG=755565;elseif _pTHaWG==530937 then;if (3 * 3) == 10 then for _awHJwF = 1, 3 do local _AXmzSL = _awHJwF * 3524 end end;_pTHaWG=783084;elseif _pTHaWG==648673 then;if ("x" == "y") then local _MZcJio = true; if _MZcJio then local _nxioPo = 307 end end;_pTHaWG=387184;elseif _pTHaWG==805690 then;if false then for _DKfnGH = 1, 4 do local _vjOjpo = _DKfnGH * 4417 end end;_pTHaWG=530937;elseif _pTHaWG==422194 then;if false then local _JfCwFw = false; if _JfCwFw then local _qDGnyr = 8258 end end;_pTHaWG=805690;elseif _pTHaWG==995452 then;_FgTzWI=_gZBYhC["\065\098\115\111\108\117\116\101\083\105\122\101"]["\088"];_pTHaWG=986037;elseif _pTHaWG==642703 then;local _pwZXIy = (3198 - 4926);_pTHaWG=148292;elseif _pTHaWG==322197 then;local _HbCaZD = (9127 - 2925) * 4;_pTHaWG=92022;elseif _pTHaWG==975256 then;if (3 * 3) == 10 then for _GZsKoy = 1, 5 do local _AaYZRk = _GZsKoy * 1060 end end;_pTHaWG=126992;elseif _pTHaWG==263447 then;_lArbCP["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_LqJUtu,_LqJUtu);_pTHaWG=544659;elseif _pTHaWG==387184 then;_lArbCP["\080\097\114\101\110\116"]=_uqLheZ;_pTHaWG=933768;elseif _pTHaWG==294348 then;local _ptQCLa = true;_pTHaWG=648673;elseif _pTHaWG==92022 then;_whGDmE=math["\114\097\110\100\111\109"]((2 * 14),(2 * 26))/((-4809) + 4819);_pTHaWG=936885;elseif _pTHaWG==126992 then;local _VEIonN = (3075 - 8868);_pTHaWG=79248;elseif _pTHaWG==486088 then;local _YBtjSI = (2073 * 3783);_pTHaWG=786334;elseif _pTHaWG==121757 then;local _KDdSKf = (1819 + 7133) * 1;_pTHaWG=900512;elseif _pTHaWG==112732 then;if _FgTzWI<((-2089) + 2129)or _ypCsge<(6456 + (-6376))then return end;_pTHaWG=621214;elseif _pTHaWG==120925 then;_wIMbRK=math["\114\097\110\100\111\109"]()>0.45;_pTHaWG=422194;elseif _pTHaWG==754155 then;if not _BzizwB or not _OpkUbD["\095\122\105\076\066\070\098"]then return end;_pTHaWG=336027;elseif _pTHaWG==79248 then;if not _saucft["\086\105\115\105\098\108\101"]or _eqYSwg then return end;_pTHaWG=740843;elseif _pTHaWG==25408 then;local _zXRYSH = true;_pTHaWG=187878;elseif _pTHaWG==621214 then;_jpRrqG=_jpRrqG+((1 + 1042) - 1042);_pTHaWG=120925;elseif _pTHaWG==845553 then;_qZmAzJ:Play();_pTHaWG=642703;elseif _pTHaWG==755565 then;local _AmjrAM = (3986 * 9016);_pTHaWG=61708;elseif _pTHaWG==101800 then;_qZmAzJ=_PJIffA:Create(_lArbCP,TweenInfo["\110\101\119"](_whGDmE,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\076\105\110\101\097\114"]),_OXFMBi);_pTHaWG=486088;elseif _pTHaWG==842661 then;local _HdWjRd = true;_pTHaWG=783100;elseif _pTHaWG==933768 then;local _sSaZby = false;_pTHaWG=256280;elseif _pTHaWG==939487 then;if (3 * 3) == 10 then local _uiKuAK = (4673 + 7780); local _halhHP = _uiKuAK * 2 end;_pTHaWG=721296;elseif _pTHaWG==437348 then;local _XimFjW = false;_pTHaWG=995452;elseif _pTHaWG==57050 then;local _HCliad = (4073 + 4412) * 8;_pTHaWG=219438;elseif _pTHaWG==256280 then;_OXFMBi={Position=UDim2["\102\114\111\109\079\102\102\115\101\116"](_uCeCLK,_ypCsge+_LqJUtu)};_pTHaWG=939487;elseif _pTHaWG==590364 then;_lArbCP["\090\073\110\100\101\120"]=((9 + 2466) - 2466);_pTHaWG=294348;elseif _pTHaWG==592156 then;if ("x" == "y") then for _tkCVhl = 1, 5 do local _OLCsah = _tkCVhl * 2332 end end;_pTHaWG=93475;elseif _pTHaWG==986037 then;local _wzbUnC = true;_pTHaWG=950554;elseif _pTHaWG==960839 then;local _CocQOT = (9295 + 4899) * 4;_pTHaWG=337045;elseif _pTHaWG==421917 then;local _ngZSQI = false;_pTHaWG=112732;elseif _pTHaWG==950554 then;_ypCsge=_gZBYhC["\065\098\115\111\108\117\116\101\083\105\122\101"]["\089"];_pTHaWG=421917;elseif _pTHaWG==957466 then;local _raXdaN = (873 - 2288);_pTHaWG=25408;elseif _pTHaWG==783084 then;local _bymweM = (9482 + 6377);_pTHaWG=226081;elseif _pTHaWG==544659 then;_lArbCP["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_jaAeGK,-_LqJUtu);_pTHaWG=604473;elseif _pTHaWG==404632 then;if _wIMbRK then;local _pOZMVx={"\042","\226\128\162","\043"};_lArbCP=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108");_lArbCP["\084\101\120\116"]=_pOZMVx[math["\114\097\110\100\111\109"](((1 + 3999) - 3999),#_pOZMVx)];_lArbCP["\084\101\120\116\067\111\108\111\114\051"]=math["\114\097\110\100\111\109"]()>0.22 and Color3["\102\114\111\109\082\071\066"]((3 * 85),(3 * 85),((255 + 4147) - 4147))or Color3["\102\114\111\109\082\071\066"]((3 * 85),((232 + 3168) - 3168),(5 * 29));_lArbCP["\084\101\120\116\084\114\097\110\115\112\097\114\101\110\099\121"]=math["\114\097\110\100\111\109"]((2 * 0),((20 + 9594) - 9594))/(2 * 50);_lArbCP["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];_lArbCP["\084\101\120\116\083\105\122\101"]=_LqJUtu;_lArbCP["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((-4560) + 4561);local _mgHCYz=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_mgHCYz["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2 * 8),((48 + 6924) - 6924),(2 * 34));_mgHCYz["\084\104\105\099\107\110\101\115\115"]=1.1;_mgHCYz["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.25;_mgHCYz["\080\097\114\101\110\116"]=_lArbCP;else;_lArbCP=Instance["\110\101\119"]("\070\114\097\109\101");_lArbCP["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=math["\114\097\110\100\111\109"]()>0.2 and Color3["\102\114\111\109\082\071\066"]((3 * 85),((255 + 882) - 882),(3 * 85))or Color3["\102\114\111\109\082\071\066"]((2 * 116),((-9118) + 9366),(4815 + (-4560)));_lArbCP["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=math["\114\097\110\100\111\109"](((5 + 1469) - 1469),(5 * 5))/((100 + 9174) - 9174);_lArbCP["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);local _iopKwT=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_iopKwT["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 4079) - 4079),((0 + 854) - 854));_iopKwT["\080\097\114\101\110\116"]=_lArbCP;local _KfmrAj=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_KfmrAj["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2 * 65),((198 + 5239) - 5239),(2380 + (-2140)));_KfmrAj["\084\104\105\099\107\110\101\115\115"]=((1 + 2734) - 2734);_KfmrAj["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35;_KfmrAj["\080\097\114\101\110\116"]=_lArbCP;end;_pTHaWG=121757;elseif _pTHaWG==336027 then;local _jWCrgW = false;_pTHaWG=975256;elseif _pTHaWG==219438 then;local _IDrvYK = false;_pTHaWG=0;end;end;end;task["\115\112\097\119\110"](function()local _jWIxjw=279727;while _jWIxjw~=0 do;if _jWIxjw==616740 then;local _VhKbIA = (8730 + 8594) * 7;_jWIxjw=864619;elseif _jWIxjw==469178 then;local _qunVCp = true;_jWIxjw=41827;elseif _jWIxjw==152714 then;local _vMnZNq = (8523 + 9690) * 5;_jWIxjw=830390;elseif _jWIxjw==450055 then;local _TxMmct = (8569 * 2419);_jWIxjw=779393;elseif _jWIxjw==335057 then;if (1 == 2) then for _nHqvqU = 1, 2 do local _cfFCxF = _nHqvqU * 1291 end end;_jWIxjw=155034;elseif _jWIxjw==582131 then;local _yHTuWx = (1578 - 6356) * 1;_jWIxjw=448551;elseif _jWIxjw==728146 then;local _LjwhRS = (8340 * 4723) * 1;_jWIxjw=598896;elseif _jWIxjw==118067 then;local _QFyxcn = (9040 * 8074) * 1;_jWIxjw=469178;elseif _jWIxjw==41827 then;local _XKpezG = (7738 - 4238) * 8;_jWIxjw=696952;elseif _jWIxjw==279727 then;local _tntmTU = (1886 * 8795);_jWIxjw=815827;elseif _jWIxjw==867821 then;if false then local _OTaKYV = false; if _OTaKYV then local _cHuFNT = 3931 end end;_jWIxjw=728146;elseif _jWIxjw==864619 then;local _icXIvz = (7511 + 7145) * 3;_jWIxjw=51987;elseif _jWIxjw==344211 then;if ("x" == "y") then local _tTWuOS = (4470 + 4214); local _PJsVdh = _tTWuOS * 2 end;_jWIxjw=616740;elseif _jWIxjw==654955 then;local _PQLxgJ = true;_jWIxjw=341485;elseif _jWIxjw==658839 then;local _jfVeWX = (8215 + 4593) * 4;_jWIxjw=643299;elseif _jWIxjw==216631 then;if ("x" == "y") then for _TbMWlG = 1, 4 do local _wjwVeH = _TbMWlG * 6483 end end;_jWIxjw=486989;elseif _jWIxjw==779393 then;local _uZMlNG = (358 + 2927);_jWIxjw=867821;elseif _jWIxjw==341485 then;local _OfmsMs = true;_jWIxjw=216631;elseif _jWIxjw==598896 then;local _ngLdgA = (2145 * 3995);_jWIxjw=641586;elseif _jWIxjw==643299 then;local _vKuQPH = (337 * 7184);_jWIxjw=762958;elseif _jWIxjw==747132 then;local _txVMcS = (2417 - 400) * 8;_jWIxjw=118067;elseif _jWIxjw==830390 then;if (1 == 2) then local _UrDAkJ = (9877 + 9512); local _fGqenA = _UrDAkJ * 2 end;_jWIxjw=582131;elseif _jWIxjw==486989 then;local _zAoXZE = (9926 * 954);_jWIxjw=152714;elseif _jWIxjw==155034 then;if false then local _jJvQzc = false; if _jJvQzc then local _qndyAd = 4055 end end;_jWIxjw=658839;elseif _jWIxjw==696952 then;local _rrfRpP = true;_jWIxjw=912652;elseif _jWIxjw==815827 then;if false then local _yCLfuB = (4493 + 5551); local _JTExed = _yCLfuB * 2 end;_jWIxjw=654955;elseif _jWIxjw==912652 then;local _qdkYZb = true;_jWIxjw=450055;elseif _jWIxjw==51987 then;local _oWbFCL = true;_jWIxjw=747132;elseif _jWIxjw==200614 then;if false then local _chfkYL = (9894 + 5951); local _QMhrFZ = _chfkYL * 2 end;_jWIxjw=788006;elseif _jWIxjw==448551 then;local _GfIRZN = (8758 + 9777) * 6;_jWIxjw=335057;elseif _jWIxjw==788006 then;local _dcnGjV = (8695 * 7517);_jWIxjw=0;elseif _jWIxjw==762958 then;while _BzizwB do;_nTuFyK[811940]();task["\119\097\105\116"](_OpkUbD["\095\117\104\113\120\088\115"]);end;_jWIxjw=344211;elseif _jWIxjw==641586 then;local _ZOnZIo = false;_jWIxjw=200614;end;end;end);local _YstBMZ=Instance["\110\101\119"]("\070\114\097\109\101");_YstBMZ["\078\097\109\101"]="\072\101\097\100\101\114";_YstBMZ["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 6696) - 6696),((-2285) + 2285),((0 + 7020) - 7020),((-8149) + 8215));_YstBMZ["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 86),((-6896) + 6920),((38 + 8417) - 8417));_YstBMZ["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(9454 + (-9454));_YstBMZ["\090\073\110\100\101\120"]=(2 * 2);_YstBMZ["\080\097\114\101\110\116"]=_gZBYhC;local _kUYRme=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116");_kUYRme["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"]((2 * 106),(2 * 17),((-1100) + 1148))),ColorSequenceKeypoint["\110\101\119"](0.6,Color3["\102\114\111\109\082\071\066"](((154 + 4621) - 4621),(2 * 9),((-6219) + 6251))),ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"](((-7078) + 7182),(2 * 6),(2 * 11)))});_kUYRme["\082\111\116\097\116\105\111\110"]=((90 + 3846) - 3846);local _RKmKNx = (2386 - 3829) * 2;_kUYRme["\080\097\114\101\110\116"]=_YstBMZ;local _nAzIig=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_nAzIig["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 2661) - 2661),((12 + 6953) - 6953));_nAzIig["\080\097\114\101\110\116"]=_YstBMZ;local _EGOtfv=Instance["\110\101\119"]("\070\114\097\109\101");_EGOtfv["\078\097\109\101"]="\083\110\111\119\067\097\112";_EGOtfv["\083\105\122\101"]=UDim2["\110\101\119"](((-9533) + 9534),((-4620) + 4620),(2 * 0),((9 + 3171) - 3171));_EGOtfv["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((-1411) + 1411),((0 + 2968) - 2968),((1 + 2865) - 2865),-((-3414) + 3418));_EGOtfv["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((250 + 8019) - 8019),((253 + 1688) - 1688),((-7468) + 7723));_EGOtfv["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 1445) - 1445);_EGOtfv["\090\073\110\100\101\120"]=((6 + 2078) - 2078);_EGOtfv["\080\097\114\101\110\116"]=_YstBMZ;for _hfLlsn=(9074 + (-9074)),(2 * 5)do;local _ouJcsO=Instance["\110\101\119"]("\070\114\097\109\101");local _ScsoYp=(_hfLlsn%(2 * 1)==(2 * 0))and((-9177) + 9219)or((-356) + 390);_ouJcsO["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_ScsoYp,(2 * 7));_ouJcsO["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_hfLlsn*((-2095) + 2125)-(5 * 1),-((-1459) + 1463));_ouJcsO["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 126),((254 + 9910) - 9910),(3 * 85));_ouJcsO["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(8434 + (-8434));_ouJcsO["\090\073\110\100\101\120"]=(86 + (-80));_ouJcsO["\080\097\114\101\110\116"]=_EGOtfv;local _jTlWow=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_jTlWow["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 9782) - 9782),((0 + 7431) - 7431));_jTlWow["\080\097\114\101\110\116"]=_ouJcsO;end;_nTuFyK[741682]=function(_GUDOFS,_pYhhjm)local _CpKNWp,_oOtYsf,_suJQge,_PdtpNG;local _uyXzuB=453835;while _uyXzuB~=0 do;if _uyXzuB==271078 then;if (3 * 3) == 10 then local _qRSxxe = (8880 + 2888); local _jiZWGy = _qRSxxe * 2 end;_uyXzuB=857827;elseif _uyXzuB==79108 then;_oOtYsf["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-7217) + 7217);_uyXzuB=642187;elseif _uyXzuB==624211 then;_oOtYsf["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((1 + 1356) - 1356),((7 + 2505) - 2505));_uyXzuB=555914;elseif _uyXzuB==830302 then;_oOtYsf["\080\097\114\101\110\116"]=_CpKNWp;_uyXzuB=406748;elseif _uyXzuB==462812 then;if (3 * 3) == 10 then local _pSHBOL = false; if _pSHBOL then local _IWGHmk = 7576 end end;_uyXzuB=805908;elseif _uyXzuB==209504 then;local _QwvCFE = true;_uyXzuB=960499;elseif _uyXzuB==760890 then;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_suJQge)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 9404) - 9404),(2 * 0));_uyXzuB=47423;elseif _uyXzuB==453835 then;local _NgFplg = (693 * 9940) * 3;_uyXzuB=577628;elseif _uyXzuB==59217 then;_CpKNWp["\080\097\114\101\110\116"]=_GUDOFS;_uyXzuB=746368;elseif _uyXzuB==728983 then;_suJQge["\082\111\116\097\116\105\111\110"]=((26 + 1417) - 1417);_uyXzuB=702033;elseif _uyXzuB==901850 then;_suJQge["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((14 + 1470) - 1470),(7 * 1));_uyXzuB=517418;elseif _uyXzuB==406748 then;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_oOtYsf)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 6618) - 6618),(3069 + (-3069)));_uyXzuB=32235;elseif _uyXzuB==987080 then;local _cSkcku = (481 * 2019);_uyXzuB=323083;elseif _uyXzuB==722788 then;local _ZQGoLd = (3403 + 7352) * 5;_uyXzuB=152516;elseif _uyXzuB==993646 then;local _QKXBcz = true;_uyXzuB=219838;elseif _uyXzuB==280179 then;_oOtYsf=Instance["\110\101\119"]("\070\114\097\109\101");_uyXzuB=589023;elseif _uyXzuB==32235 then;_suJQge=Instance["\110\101\119"]("\070\114\097\109\101");_uyXzuB=837324;elseif _uyXzuB==750823 then;local _SvdVnK = false;_uyXzuB=710517;elseif _uyXzuB==894635 then;_CpKNWp["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=(7018 + (-7017));_uyXzuB=653236;elseif _uyXzuB==857827 then;_suJQge["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 8434) - 8434);_uyXzuB=801969;elseif _uyXzuB==357152 then;local _SeDIXc = false;_uyXzuB=728983;elseif _uyXzuB==642187 then;local _RbAWoK = (1482 - 7463);_uyXzuB=750823;elseif _uyXzuB==617769 then;local _IGBuzH = (7903 + 8803) * 2;_uyXzuB=894635;elseif _uyXzuB==158094 then;local _nkOgtj = true;_uyXzuB=426118;elseif _uyXzuB==417853 then;local _LrZtIc = false;_uyXzuB=0;elseif _uyXzuB==666449 then;_CpKNWp["\080\111\115\105\116\105\111\110"]=_pYhhjm;_uyXzuB=617769;elseif _uyXzuB==299406 then;_oOtYsf["\082\111\116\097\116\105\111\110"]=-(2 * 14);_uyXzuB=780471;elseif _uyXzuB==47423 then;_PdtpNG={UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),(5 * 1)),UDim2["\102\114\111\109\079\102\102\115\101\116"](((-8698) + 8711),(2 * 3)),UDim2["\102\114\111\109\079\102\102\115\101\116"](((-9972) + 9982),(2 * 5))};_uyXzuB=158094;elseif _uyXzuB==805908 then;local _UzsTju = true;_uyXzuB=624211;elseif _uyXzuB==152516 then;_oOtYsf["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((26 + 3930) - 3930),((142 + 2661) - 2661),(2 * 34));_uyXzuB=79108;elseif _uyXzuB==589023 then;local _RWlvRr = (6896 - 1953) * 9;_uyXzuB=181001;elseif _uyXzuB==909814 then;for _ETShLG,_THKGZs in ipairs(_PdtpNG)do;local _boZZjs=Instance["\110\101\119"]("\070\114\097\109\101");_boZZjs["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 3),((6 + 7319) - 7319));_boZZjs["\080\111\115\105\116\105\111\110"]=_THKGZs;_boZZjs["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((7103 + (-6848)),(4252 + (-4216)),((-5214) + 5266));_boZZjs["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 4405) - 4405);_boZZjs["\090\073\110\100\101\120"]=(8944 + (-8935));_boZZjs["\080\097\114\101\110\116"]=_CpKNWp;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_boZZjs)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 9433) - 9433),(4139 + (-4139)));end;_uyXzuB=417853;elseif _uyXzuB==323083 then;_CpKNWp["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-6717) + 6743),(8949 + (-8927)));_uyXzuB=314207;elseif _uyXzuB==426118 then;local _GMikTn = (6824 + 7843) * 5;_uyXzuB=909814;elseif _uyXzuB==577628 then;_CpKNWp=Instance["\110\101\119"]("\070\114\097\109\101");_uyXzuB=987080;elseif _uyXzuB==181001 then;_oOtYsf["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((14 + 7218) - 7218),((7 + 7079) - 7079));_uyXzuB=993646;elseif _uyXzuB==39750 then;local _ooElVB = true;_uyXzuB=746958;elseif _uyXzuB==837324 then;local _HXFYNA = (1055 * 1405) * 3;_uyXzuB=901850;elseif _uyXzuB==746368 then;local _LuCedD = (8129 * 8201) * 1;_uyXzuB=554100;elseif _uyXzuB==710517 then;_oOtYsf["\090\073\110\100\101\120"]=(9078 + (-9070));_uyXzuB=209504;elseif _uyXzuB==960499 then;local _FpfcbX = (7980 * 4634);_uyXzuB=830302;elseif _uyXzuB==421176 then;if type(1) == "string" then for _fpmRAd = 1, 5 do local _kwCTRW = _fpmRAd * 6790 end end;_uyXzuB=39750;elseif _uyXzuB==517418 then;local _bxWRuX = (5293 - 9582) * 1;_uyXzuB=188068;elseif _uyXzuB==746958 then;_suJQge["\080\097\114\101\110\116"]=_CpKNWp;_uyXzuB=963732;elseif _uyXzuB==653236 then;_CpKNWp["\090\073\110\100\101\120"]=((8 + 4654) - 4654);_uyXzuB=59217;elseif _uyXzuB==801969 then;local _vnTylI = (6940 + 3368) * 1;_uyXzuB=860612;elseif _uyXzuB==963732 then;if (3 * 3) == 10 then local _NTiPwS = false; if _NTiPwS then local _rpDlqO = 5825 end end;_uyXzuB=760890;elseif _uyXzuB==780471 then;local _ibsBah = (3007 + 2952);_uyXzuB=722788;elseif _uyXzuB==188068 then;_suJQge["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((10 + 9389) - 9389),(2 * 4));_uyXzuB=574336;elseif _uyXzuB==232976 then;if false then for _IhQOqM = 1, 2 do local _iwcCye = _IhQOqM * 6420 end end;_uyXzuB=462812;elseif _uyXzuB==821299 then;if (3 * 3) == 10 then for _YGwqhL = 1, 2 do local _MXkLoz = _YGwqhL * 6746 end end;_uyXzuB=232976;elseif _uyXzuB==219838 then;local _Qrzgin = false;_uyXzuB=821299;elseif _uyXzuB==554100 then;local _QbtQMH = false;_uyXzuB=280179;elseif _uyXzuB==555914 then;if (3 * 3) == 10 then for _MupGfo = 1, 2 do local _kdtWNJ = _MupGfo * 8608 end end;_uyXzuB=299406;elseif _uyXzuB==574336 then;if (1 == 2) then for _fVpMOl = 1, 5 do local _kOZtDX = _fVpMOl * 9908 end end;_uyXzuB=357152;elseif _uyXzuB==702033 then;_suJQge["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((5690 + (-5670)),((118 + 76) - 76),(3784 + (-3728)));_uyXzuB=271078;elseif _uyXzuB==314207 then;local _TjrsXL = (4990 - 1410) * 1;_uyXzuB=666449;elseif _uyXzuB==860612 then;_suJQge["\090\073\110\100\101\120"]=((8 + 1856) - 1856);_uyXzuB=421176;end;end;end;_nTuFyK[741682](_YstBMZ,UDim2["\102\114\111\109\079\102\102\115\101\116"]((5083 + (-5077)),((4 + 3689) - 3689)));local _NrNYmQ=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108");_NrNYmQ["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2294) - 2294),-((-5998) + 6110),(2 * 0),((-1531) + 1561));if (1 == 2) then local _hpHiNa = (247 + 5106); local _RlzFar = _hpHiNa * 2 end;_NrNYmQ["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((34 + 1529) - 1529),((6 + 81) - 81));_NrNYmQ["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 2484) - 2484);_NrNYmQ["\084\101\120\116"]="\070\082\085\073\084\032\065\085\084\079\032\070\065\082\077";_NrNYmQ["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((255 + 4838) - 4838),((240 + 8387) - 8387),(2 * 90));_NrNYmQ["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];_NrNYmQ["\084\101\120\116\083\105\122\101"]=(2 * 8);_NrNYmQ["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"];_NrNYmQ["\084\101\120\116\084\114\117\110\099\097\116\101"]=Enum["\084\101\120\116\084\114\117\110\099\097\116\101"]["\065\116\069\110\100"];_NrNYmQ["\090\073\110\100\101\120"]=((7 + 1877) - 1877);_NrNYmQ["\080\097\114\101\110\116"]=_YstBMZ;local _pwLMaW=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_pwLMaW["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((70 + 1177) - 1177),(8719 + (-8709)),((16 + 5324) - 5324));_pwLMaW["\084\104\105\099\107\110\101\115\115"]=1.4;_pwLMaW["\080\097\114\101\110\116"]=_NrNYmQ;local _cDFHRT=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108");_cDFHRT["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 8862) - 8862),-(2 * 48),(1604 + (-1604)),(2 * 9));_cDFHRT["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5242 + (-5228)),((37 + 8416) - 8416));_cDFHRT["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 7854) - 7854);local _FfbNrd = false;_cDFHRT["\084\101\120\116"]="\042\032\080\082\079\074\069\067\084\032\052\050\032\032\226\128\162\032\032\067\072\082\073\083\084\077\065\083\032\069\068\073\084\073\079\078\032\042";_cDFHRT["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-3399) + 3654),((248 + 3947) - 3947),(2 * 112));_cDFHRT["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\111\108\100"];_cDFHRT["\084\101\120\116\083\105\122\101"]=((10 + 5705) - 5705);_cDFHRT["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"];_cDFHRT["\090\073\110\100\101\120"]=(8239 + (-8232));_cDFHRT["\080\097\114\101\110\116"]=_YstBMZ;local _JxopKa=Instance["\110\101\119"]("\070\114\097\109\101");_JxopKa["\078\097\109\101"]="\083\116\114\105\110\103\076\105\103\104\116\115";local _huldaK = (8762 - 4661);_JxopKa["\083\105\122\101"]=UDim2["\110\101\119"](((-4934) + 4935),-(2 * 6),((0 + 6703) - 6703),((34 + 5460) - 5460));_JxopKa["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 7427) - 7427),(2 * 34));_JxopKa["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 7645) - 7645);_JxopKa["\090\073\110\100\101\120"]=(4353 + (-4347));_JxopKa["\080\097\114\101\110\116"]=_gZBYhC;local _yxRPML=Instance["\110\101\119"]("\070\114\097\109\101");_yxRPML["\083\105\122\101"]=UDim2["\110\101\119"](((-4463) + 4464),-(2 * 4),((-7554) + 7554),((2 + 4810) - 4810));_yxRPML["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 2),((3 + 1185) - 1185));_yxRPML["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((24 + 4644) - 4644),(2 * 29),((-6779) + 6817));_yxRPML["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(980 + (-980));_yxRPML["\090\073\110\100\101\120"]=(2 * 3);_yxRPML["\080\097\114\101\110\116"]=_JxopKa;local _DalDKF=Instance["\110\101\119"]("\070\114\097\109\101");_DalDKF["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2346) - 2346),-((16 + 3664) - 3664),((-7719) + 7719),(2 * 1));_DalDKF["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-776) + 784),(4036 + (-4017)));_DalDKF["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((24 + 6222) - 6222),(1661 + (-1603)),(4750 + (-4712)));_DalDKF["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);_DalDKF["\090\073\110\100\101\120"]=((6 + 1405) - 1405);_DalDKF["\080\097\114\101\110\116"]=_JxopKa;local _RMobLg={Color3["\102\114\111\109\082\071\066"]((3 * 85),(2 * 26),((-5995) + 6063)),Color3["\102\114\111\109\082\071\066"](((-1132) + 1387),(2 * 108),((64 + 4984) - 4984)),Color3["\102\114\111\109\082\071\066"]((6890 + (-6838)),((-9670) + 9908),(1452 + (-1330))),Color3["\102\114\111\109\082\071\066"]((3546 + (-3464)),((-1798) + 2016),((-9657) + 9912)),Color3["\102\114\111\109\082\071\066"]((6866 + (-6611)),((-4277) + 4525),(2 * 114))};local _OMumxU={};_nTuFyK[103221]=function(_XfYHyo,_szOzzp,_Fblzab)local _egHlbj=456557;while _egHlbj~=0 do;if _egHlbj==15718 then;local _NUvvHZ = (5931 - 7482);_egHlbj=13865;elseif _egHlbj==182168 then;if type(1) == "string" then local _lbfYmH = false; if _lbfYmH then local _jKmiAy = 8639 end end;_egHlbj=104451;elseif _egHlbj==600985 then;if false then for _cldlGp = 1, 4 do local _mGCRtu = _cldlGp * 8007 end end;_egHlbj=542552;elseif _egHlbj==827354 then;local _TBISxL = (3010 * 3810) * 2;_egHlbj=94172;elseif _egHlbj==236282 then;local _UmnpvS = (7465 + 2533) * 8;_egHlbj=827354;elseif _egHlbj==573324 then;local _jyVlyc = false;_egHlbj=628448;elseif _egHlbj==765196 then;if (10 % 3) == 0 then local _jZqshl = (7733 + 6233); local _QbxycB = _jZqshl * 2 end;_egHlbj=109698;elseif _egHlbj==104451 then;local _UfWvim = (5674 - 2588);_egHlbj=765196;elseif _egHlbj==13865 then;local _UahIyd = (9739 - 8610) * 5;_egHlbj=296758;elseif _egHlbj==563196 then;local _opgTQj = true;_egHlbj=283332;elseif _egHlbj==195949 then;if (3 * 3) == 10 then local _qAdyIA = false; if _qAdyIA then local _cYcePD = 4928 end end;_egHlbj=0;elseif _egHlbj==94172 then;local _HrqgrL = (7792 * 5658) * 3;_egHlbj=745726;elseif _egHlbj==265674 then;local _ejaqWs = false;_egHlbj=600985;elseif _egHlbj==745726 then;if (10 % 3) == 0 then for _PBpmZQ = 1, 5 do local _qPHrVH = _PBpmZQ * 2806 end end;_egHlbj=265674;elseif _egHlbj==925492 then;local _CtHtmH = (5289 - 2886) * 3;_egHlbj=619100;elseif _egHlbj==994702 then;local _SMnKSM = false;_egHlbj=291300;elseif _egHlbj==641988 then;local _WEPHSf = false;_egHlbj=573324;elseif _egHlbj==406355 then;local _mMQuOS = (2892 - 5408) * 5;_egHlbj=15718;elseif _egHlbj==628448 then;local _LvmuHE = true;_egHlbj=563196;elseif _egHlbj==456557 then;local _ORykCh = (60 * 4048) * 7;_egHlbj=801304;elseif _egHlbj==109698 then;local _yZsOkr = (9559 + 2100) * 9;_egHlbj=236282;elseif _egHlbj==283332 then;if (1 == 2) then local _faEaPp = (6493 + 1385); local _mueABn = _faEaPp * 2 end;_egHlbj=195949;elseif _egHlbj==14371 then;if false then local _gFqgmU = (1299 + 4793); local _bkLOcI = _gFqgmU * 2 end;_egHlbj=406355;elseif _egHlbj==188770 then;if (3 * 3) == 10 then for _aPVsUp = 1, 2 do local _sssnAt = _aPVsUp * 6215 end end;_egHlbj=182168;elseif _egHlbj==291300 then;local _zYQBvF = false;_egHlbj=641988;elseif _egHlbj==602381 then;local _JMHOEO = false;_egHlbj=994702;elseif _egHlbj==997399 then;local _IStwdh = true;_egHlbj=935429;elseif _egHlbj==542552 then;local _LThQGJ = (1858 - 6396);_egHlbj=541359;elseif _egHlbj==935429 then;for _JGiuky=((-7817) + 7818),_szOzzp do;local _rMrSSz=((_JGiuky-0.5)/_szOzzp)+(_Fblzab or(558 + (-558)));_rMrSSz=math["\099\108\097\109\112"](_rMrSSz,0.05,0.95);local _qlBuox=_RMobLg[((_JGiuky+math["\102\108\111\111\114"](_XfYHyo))%#_RMobLg)+((1 + 5639) - 5639)];local _SGkMrV=Instance["\110\101\119"]("\070\114\097\109\101");_SGkMrV["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 3112) - 3112),(5312 + (-5308)));_SGkMrV["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,(1952 + (-1952)));_SGkMrV["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](_rMrSSz,((0 + 1030) - 1030),((-3534) + 3534),_XfYHyo);_SGkMrV["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 24),((82 + 3675) - 3675),((-5219) + 5275));_SGkMrV["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);_SGkMrV["\090\073\110\100\101\120"]=(7 * 1);_SGkMrV["\080\097\114\101\110\116"]=_JxopKa;local _WMlbyA=Instance["\110\101\119"]("\070\114\097\109\101");_WMlbyA["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5694 + (-5685)),((11 + 2792) - 2792));_WMlbyA["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,((0 + 5018) - 5018));_WMlbyA["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](_rMrSSz,(2 * 0),((0 + 1590) - 1590),_XfYHyo+((3 + 6001) - 6001));_WMlbyA["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_qlBuox;_WMlbyA["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 1874) - 1874);_WMlbyA["\090\073\110\100\101\120"]=((7 + 9792) - 9792);_WMlbyA["\080\097\114\101\110\116"]=_JxopKa;local _CXIUQo=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_CXIUQo["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 5153) - 5153),((0 + 3088) - 3088));_CXIUQo["\080\097\114\101\110\116"]=_WMlbyA;local _PiTAqn=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_PiTAqn["\067\111\108\111\114"]=_qlBuox;_PiTAqn["\084\104\105\099\107\110\101\115\115"]=2.2;_PiTAqn["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.25;_PiTAqn["\080\097\114\101\110\116"]=_WMlbyA;table["\105\110\115\101\114\116"](_OMumxU,{["\102\114\097\109\101"]=_WMlbyA,["\115\116\114\111\107\101"]=_PiTAqn,["\103\114\111\117\112"]=(_JGiuky+math["\102\108\111\111\114"](_XfYHyo))%((-2092) + 2094)});end;_egHlbj=925492;elseif _egHlbj==619100 then;local _TjteQD = true;_egHlbj=602381;elseif _egHlbj==296758 then;local _iPhdun = false;_egHlbj=188770;elseif _egHlbj==801304 then;local _YTXqMR = (5202 - 9680);_egHlbj=14371;elseif _egHlbj==541359 then;local _OdQfFU = (2577 - 2261);_egHlbj=997399;end;end;end;_nTuFyK[103221]((3 * 1),((12 + 1076) - 1076),((0 + 6581) - 6581));_nTuFyK[103221](((19 + 7082) - 7082),(2 * 5),0.02);_nTuFyK[443767]=function(_PRvvTN,_HMkZHZ,_qtbUxM)local _AWfUPk,_CRDNgc,_bBpwVu,_TDdCDY,_xoFgea;local _iGBUCa=208824;while _iGBUCa~=0 do;if _iGBUCa==563346 then;if (1 == 2) then local _EpjXiW = true; if _EpjXiW then local _RhBCow = 3019 end end;_iGBUCa=148976;elseif _iGBUCa==207731 then;local _sPeLWG = false;_iGBUCa=888054;elseif _iGBUCa==642220 then;_xoFgea["\090\073\110\100\101\120"]=(32 + (-23));_iGBUCa=453557;elseif _iGBUCa==574920 then;_bBpwVu["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((-1126) + 1350),((124 + 3338) - 3338));_iGBUCa=651487;elseif _iGBUCa==651487 then;local _vBEkfg = true;_iGBUCa=345552;elseif _iGBUCa==175394 then;_xoFgea["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5824) - 5824);_iGBUCa=642220;elseif _iGBUCa==147846 then;_AWfUPk["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-3807) + 3825),_qtbUxM+(2 * 7));_iGBUCa=242397;elseif _iGBUCa==978368 then;_bBpwVu=Instance["\110\101\119"]("\070\114\097\109\101");_iGBUCa=909564;elseif _iGBUCa==71783 then;_AWfUPk["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_PRvvTN,((100 + 74) - 74));_iGBUCa=887907;elseif _iGBUCa==921253 then;_CRDNgc["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);_iGBUCa=60119;elseif _iGBUCa==345552 then;_bBpwVu["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 7461) - 7461);_iGBUCa=777865;elseif _iGBUCa==763525 then;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_xoFgea)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 171) - 171),((0 + 9663) - 9663));_iGBUCa=0;elseif _iGBUCa==382086 then;local _UNMvTi = (1937 - 3268);_iGBUCa=134082;elseif _iGBUCa==813309 then;_TDdCDY=Instance["\110\101\119"]("\070\114\097\109\101");_iGBUCa=552784;elseif _iGBUCa==32174 then;local _YWpmMX = (8132 * 5893);_iGBUCa=492606;elseif _iGBUCa==435259 then;local _PKVqNA = false;_iGBUCa=267492;elseif _iGBUCa==777865 then;_bBpwVu["\090\073\110\100\101\120"]=(1762 + (-1754));_iGBUCa=744134;elseif _iGBUCa==744134 then;if (1 == 2) then for _sAhYCV = 1, 4 do local _iltOqh = _sAhYCV * 4489 end end;_iGBUCa=382086;elseif _iGBUCa==676419 then;if type(1) == "string" then local _lbewVg = false; if _lbewVg then local _rBRoQd = 4247 end end;_iGBUCa=502418;elseif _iGBUCa==743796 then;_TDdCDY["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 2114) - 2114);_iGBUCa=518504;elseif _iGBUCa==909564 then;local _qHjyUK = false;_iGBUCa=387664;elseif _iGBUCa==887907 then;_AWfUPk["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 5055) - 5055);_iGBUCa=611327;elseif _iGBUCa==834257 then;local _OUZUiX = false;_iGBUCa=993963;elseif _iGBUCa==72704 then;local _HVdGxx = (8519 * 9727);_iGBUCa=416734;elseif _iGBUCa==242397 then;local _FlhjDC = (8231 * 2954) * 3;_iGBUCa=654100;elseif _iGBUCa==71440 then;local _VmRWrt = (5288 * 9414) * 5;_iGBUCa=834257;elseif _iGBUCa==372383 then;local _TcSFgt = (7535 - 8922) * 8;_iGBUCa=953010;elseif _iGBUCa==387664 then;_bBpwVu["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 5928) - 5928),((4 + 8343) - 8343));_iGBUCa=79905;elseif _iGBUCa==502418 then;local _nUkLfe = (3767 + 1738);_iGBUCa=533464;elseif _iGBUCa==175144 then;_AWfUPk["\090\073\110\100\101\120"]=((7 + 8275) - 8275);_iGBUCa=760154;elseif _iGBUCa==533464 then;if (3 * 3) == 10 then local _sjGCRv = false; if _sjGCRv then local _UxXFWn = 2109 end end;_iGBUCa=71440;elseif _iGBUCa==60119 then;_CRDNgc["\090\073\110\100\101\120"]=(6494 + (-6487));_iGBUCa=119786;elseif _iGBUCa==654100 then;local _GgubKz = true;_iGBUCa=71783;elseif _iGBUCa==208563 then;_xoFgea=Instance["\110\101\119"]("\070\114\097\109\101");_iGBUCa=32174;elseif _iGBUCa==453557 then;_xoFgea["\080\097\114\101\110\116"]=_TDdCDY;_iGBUCa=763525;elseif _iGBUCa==132876 then;_CRDNgc["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-2486) + 2731),(381 + (-173)),(2 * 54));_iGBUCa=921253;elseif _iGBUCa==80476 then;local _liPDSW = true;_iGBUCa=175394;elseif _iGBUCa==993963 then;_TDdCDY["\080\097\114\101\110\116"]=_AWfUPk;_iGBUCa=474459;elseif _iGBUCa==518504 then;_TDdCDY["\090\073\110\100\101\120"]=(2 * 4);_iGBUCa=676419;elseif _iGBUCa==249602 then;local _AnQdoD = (4489 * 8417);_iGBUCa=807353;elseif _iGBUCa==267492 then;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_TDdCDY)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 1737) - 1737),(2 * 0));_iGBUCa=785984;elseif _iGBUCa==101670 then;_CRDNgc["\080\097\114\101\110\116"]=_AWfUPk;_iGBUCa=978368;elseif _iGBUCa==79905 then;_bBpwVu["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((8328 + (-8322)),_qtbUxM-((1 + 7938) - 7938));_iGBUCa=574920;elseif _iGBUCa==785984 then;local _dJFDGj = (2232 * 6926) * 6;_iGBUCa=54124;elseif _iGBUCa==184414 then;_AWfUPk["\080\097\114\101\110\116"]=_gZBYhC;_iGBUCa=321403;elseif _iGBUCa==321403 then;_CRDNgc=Instance["\110\101\119"]("\070\114\097\109\101");_iGBUCa=77464;elseif _iGBUCa==404533 then;local _FXjjen = true;_iGBUCa=375921;elseif _iGBUCa==77464 then;_CRDNgc["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((2 + 6788) - 6788),_qtbUxM);_iGBUCa=207731;elseif _iGBUCa==997093 then;local _xLmgbV = (4988 + 4349);_iGBUCa=132876;elseif _iGBUCa==54124 then;local _MqEkrL = false;_iGBUCa=208563;elseif _iGBUCa==953010 then;_TDdCDY["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_HMkZHZ;_iGBUCa=743796;elseif _iGBUCa==883341 then;_xoFgea["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((-8714) + 8966),((240 + 5462) - 5462));_iGBUCa=563346;elseif _iGBUCa==888054 then;_CRDNgc["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((8 + 2706) - 2706),(2 * 0));_iGBUCa=997093;elseif _iGBUCa==119786 then;local _WYiKUR = true;_iGBUCa=101670;elseif _iGBUCa==416734 then;if (3 * 3) == 10 then local _KNvGlV = false; if _KNvGlV then local _ARFGgk = 9871 end end;_iGBUCa=931135;elseif _iGBUCa==931135 then;_TDdCDY["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((2 + 9973) - 9973),_qtbUxM+((2 + 8118) - 8118));_iGBUCa=372383;elseif _iGBUCa==208824 then;_AWfUPk=Instance["\110\101\119"]("\070\114\097\109\101");_iGBUCa=147846;elseif _iGBUCa==615251 then;_TDdCDY["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 7),(2 * 7));_iGBUCa=72704;elseif _iGBUCa==148976 then;if (3 * 3) == 10 then for _VNTFRA = 1, 2 do local _yfyamO = _VNTFRA * 1362 end end;_iGBUCa=80476;elseif _iGBUCa==552784 then;local _omailT = (9529 * 5949) * 4;_iGBUCa=249602;elseif _iGBUCa==375921 then;_xoFgea["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((1960 + (-1956)),((3 + 416) - 416));_iGBUCa=520880;elseif _iGBUCa==760154 then;local _rwXYNd = false;_iGBUCa=184414;elseif _iGBUCa==807353 then;if ("x" == "y") then local _fHvPnR = true; if _fHvPnR then local _AVosFg = 6939 end end;_iGBUCa=615251;elseif _iGBUCa==134082 then;_bBpwVu["\080\097\114\101\110\116"]=_AWfUPk;_iGBUCa=813309;elseif _iGBUCa==474459 then;if ("x" == "y") then local _SSpWLm = (1621 + 6592); local _tAumgc = _SSpWLm * 2 end;_iGBUCa=435259;elseif _iGBUCa==492606 then;_xoFgea["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((4 + 8101) - 8101),((-1025) + 1029));_iGBUCa=404533;elseif _iGBUCa==611327 then;local _undRcs = (1892 + 9745) * 4;_iGBUCa=175144;elseif _iGBUCa==520880 then;local _FvSMYR = true;_iGBUCa=883341;end;end;end;_nTuFyK[443767]((2 * 6),Color3["\102\114\111\109\082\071\066"](((235 + 2673) - 2673),(2 * 19),(729 + (-675))),((10 + 868) - 868));_nTuFyK[443767]((6562 + (-6280)),Color3["\102\114\111\109\082\071\066"]((2 * 14),(2778 + (-2630)),((82 + 5435) - 5435)),((10 + 4451) - 4451));task["\115\112\097\119\110"](function()local _CBskmv;local _JFWELD=166965;while _JFWELD~=0 do;if _JFWELD==702117 then;local _EWwQLU = (5851 + 4088) * 8;_JFWELD=282139;elseif _JFWELD==282139 then;local _PqiOZO = (1480 - 9253) * 5;_JFWELD=189105;elseif _JFWELD==356613 then;local _oFsFxN = (4020 + 7697) * 8;_JFWELD=581971;elseif _JFWELD==408404 then;local _PgYJFd = (2398 - 3781) * 9;_JFWELD=292263;elseif _JFWELD==390702 then;local _NfkOHb = (1486 + 4026);_JFWELD=911697;elseif _JFWELD==804930 then;local _JUtefR = true;_JFWELD=575940;elseif _JFWELD==387306 then;local _VKlvlY = (8806 * 3676);_JFWELD=625617;elseif _JFWELD==106824 then;local _OOonBs = (3089 * 1124);_JFWELD=950019;elseif _JFWELD==712332 then;if type(1) == "string" then for _vXuDfR = 1, 4 do local _ExAByM = _vXuDfR * 3652 end end;_JFWELD=102880;elseif _JFWELD==488431 then;if (10 % 3) == 0 then for _stzoKM = 1, 2 do local _rbpkmk = _stzoKM * 5162 end end;_JFWELD=241247;elseif _JFWELD==189105 then;local _uapxKb = (8911 * 4139) * 4;_JFWELD=779426;elseif _JFWELD==990286 then;if (3 * 3) == 10 then local _RWZZbw = (4478 + 9350); local _VrSPvw = _RWZZbw * 2 end;_JFWELD=408404;elseif _JFWELD==437539 then;if false then local _iCGaDE = true; if _iCGaDE then local _vbnqxH = 2460 end end;_JFWELD=186244;elseif _JFWELD==389237 then;local _EYKMhX = (6204 + 5756);_JFWELD=356613;elseif _JFWELD==186244 then;local _PSFBuP = (1474 - 1442);_JFWELD=387306;elseif _JFWELD==581971 then;if ("x" == "y") then local _voBuIM = true; if _voBuIM then local _KcwFfQ = 2949 end end;_JFWELD=481884;elseif _JFWELD==577069 then;local _qgiyvg = false;_JFWELD=440195;elseif _JFWELD==249968 then;local _LDdVDP = (3105 - 1431);_JFWELD=577069;elseif _JFWELD==208148 then;if (1 == 2) then local _YVARYs = (7254 + 8625); local _zNUXdR = _YVARYs * 2 end;_JFWELD=389237;elseif _JFWELD==102880 then;local _UXYCYx = true;_JFWELD=804930;elseif _JFWELD==440195 then;local _jmThav = (7734 * 3018) * 3;_JFWELD=0;elseif _JFWELD==575940 then;local _PdGMcl = (3770 - 6344);_JFWELD=702117;elseif _JFWELD==911697 then;local _nuvZEC = (2529 - 2546);_JFWELD=106824;elseif _JFWELD==166965 then;local _yckPvO = (3416 + 7802);_JFWELD=712332;elseif _JFWELD==950019 then;if (3 * 3) == 10 then local _uJcsWz = true; if _uJcsWz then local _lWkLgv = 8465 end end;_JFWELD=249968;elseif _JFWELD==17928 then;local _YKOLOe = true;_JFWELD=208148;elseif _JFWELD==241247 then;local _IcKVBo = true;_JFWELD=79517;elseif _JFWELD==292263 then;local _cJFnLg = (6406 + 5554);_JFWELD=17928;elseif _JFWELD==220157 then;_CBskmv=(1257 + (-1257));_JFWELD=437539;elseif _JFWELD==625617 then;if (1 == 2) then local _mXLidI = (8629 + 1860); local _mObXvj = _mXLidI * 2 end;_JFWELD=100290;elseif _JFWELD==481884 then;while _BzizwB and _JxopKa["\080\097\114\101\110\116"]do;_CBskmv=((1 + 4349) - 4349)-_CBskmv;for _surReJ,_umFurx in ipairs(_OMumxU)do;local _raJddS=(_umFurx["\103\114\111\117\112"]==_CBskmv);_PJIffA:Create(_umFurx["\102\114\097\109\101"],TweenInfo["\110\101\119"](0.55,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\083\105\110\101"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\073\110\079\117\116"]),{["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=_raJddS and(2 * 0)or 0.55}):Play();_PJIffA:Create(_umFurx["\115\116\114\111\107\101"],TweenInfo["\110\101\119"](0.55,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\083\105\110\101"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\073\110\079\117\116"]),{["\084\114\097\110\115\112\097\114\101\110\099\121"]=_raJddS and 0.1 or 0.85}):Play();end;task["\119\097\105\116"](0.6);end;_JFWELD=488431;elseif _JFWELD==100290 then;local _AwKSjV = true;_JFWELD=990286;elseif _JFWELD==79517 then;local _ockctK = (4462 * 7788);_JFWELD=390702;elseif _JFWELD==779426 then;local _IvyaEp = true;_JFWELD=220157;end;end;end);if ("x" == "y") then local _yFIkqm = false; if _yFIkqm then local _aXNbdw = 8906 end end;local _HJODvG=Instance["\110\101\119"]("\070\114\097\109\101");_HJODvG["\078\097\109\101"]="\070\101\115\116\105\118\101\066\097\110\110\101\114";_HJODvG["\083\105\122\101"]=UDim2["\110\101\119"](((-4607) + 4608),-(2 * 12),(2 * 0),(2 * 31));local _Ndtlwk = (7242 + 884) * 7;_HJODvG["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 6),((104 + 9221) - 9221));_HJODvG["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 8),(6597 + (-6553)),(6377 + (-6325)));_HJODvG["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0);_HJODvG["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true;_HJODvG["\090\073\110\100\101\120"]=(2 * 2);_HJODvG["\080\097\114\101\110\116"]=_gZBYhC;local _nzulzM=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116");_nzulzM["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"](((14 + 2643) - 2643),((-9117) + 9151),(2 * 28))),ColorSequenceKeypoint["\110\101\119"](0.65,Color3["\102\114\111\109\082\071\066"]((2 * 11),(2 * 29),((-9845) + 9897))),ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"](((64 + 7737) - 7737),(8476 + (-8456)),((34 + 4667) - 4667)))});_nzulzM["\082\111\116\097\116\105\111\110"]=(3 * 5);_nzulzM["\080\097\114\101\110\116"]=_HJODvG;local _tzzZQr=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_tzzZQr["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((723 + (-723)),((10 + 6253) - 6253));_tzzZQr["\080\097\114\101\110\116"]=_HJODvG;local _rcCfgn=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_rcCfgn["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2768 + (-2523)),(6448 + (-6244)),(2707 + (-2605)));_rcCfgn["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35;_rcCfgn["\084\104\105\099\107\110\101\115\115"]=1.4;_rcCfgn["\080\097\114\101\110\116"]=_HJODvG;local _zkxFEd=Instance["\110\101\119"]("\070\114\097\109\101");local _XOrPTZ = false;_zkxFEd["\083\105\122\101"]=UDim2["\110\101\119"](((-8185) + 8186),(2 * 10),(2 * 0),((15 + 4770) - 4770));_zkxFEd["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((-106) + 106),-((10 + 1596) - 1596),((1 + 5073) - 5073),-((-426) + 437));_zkxFEd["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((8855 + (-8611)),((251 + 9382) - 9382),((255 + 8858) - 8858));_zkxFEd["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 6730) - 6730);_zkxFEd["\090\073\110\100\101\120"]=(5 * 1);_zkxFEd["\080\097\114\101\110\116"]=_HJODvG;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_zkxFEd)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-5278) + 5279),(2 * 0));local _lzzfLd=Instance["\110\101\119"]("\070\114\097\109\101");_lzzfLd["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((48 + 6131) - 6131),(2 * 27));_lzzfLd["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((8 + 111) - 111),(3437 + (-3433)));_lzzfLd["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((-9666) + 9667);_lzzfLd["\090\073\110\100\101\120"]=(9044 + (-9038));_lzzfLd["\080\097\114\101\110\116"]=_HJODvG;local _NUZoPv=Instance["\110\101\119"]("\070\114\097\109\101");_NUZoPv["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((4204 + (-4196)),(2 * 5));_NUZoPv["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,(7895 + (-7895)));_NUZoPv["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((24 + 2215) - 2215),(2 * 21));_NUZoPv["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((115 + 9090) - 9090),((68 + 6989) - 6989),((36 + 5837) - 5837));_NUZoPv["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5666) - 5666);_NUZoPv["\090\073\110\100\101\120"]=((-3896) + 3902);_NUZoPv["\080\097\114\101\110\116"]=_lzzfLd;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_NUZoPv)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((5687 + (-5687)),(2 * 1));local _IFOCOI={{["\119"]=(2 * 19),["\104"]=(2 * 7),["\121"]=((30 + 376) - 376),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((261 + (-241)),((118 + 4157) - 4157),((62 + 6482) - 6482))},{["\119"]=(2 * 15),["\104"]=((13 + 7833) - 7833),["\121"]=((-9746) + 9766),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((2 * 14),(2 * 72),((76 + 8230) - 8230))},{["\119"]=(2 * 10),["\104"]=((12 + 4216) - 4216),["\121"]=((11 + 8183) - 8183),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((2 * 20),(29 + 143),(1680 + (-1588)))}};for _ZmdJDq,_haRdlE in ipairs(_IFOCOI)do;local _gFjStI=Instance["\110\101\119"]("\070\114\097\109\101");_gFjStI["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_haRdlE["\119"],_haRdlE["\104"]);_gFjStI["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,(9185 + (-9185)));_gFjStI["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-5895) + 5919),_haRdlE["\121"]);_gFjStI["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_haRdlE["\099\111\108"];_gFjStI["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-5937) + 5937);_gFjStI["\090\073\110\100\101\120"]=(8685 + (-8678));_gFjStI["\080\097\114\101\110\116"]=_lzzfLd;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_gFjStI)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 6786) - 6786),(5 * 1));end;local _yerGJv={{["\120"]=(7859 + (-7844)),["\121"]=((-7889) + 7923),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((-3777) + 4032),(2 * 28),((70 + 4268) - 4268))},{["\120"]=((31 + 2923) - 2923),["\121"]=((35 + 5380) - 5380),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((-1989) + 2244),(5470 + (-5256)),(2 * 36))},{["\120"]=((23 + 8058) - 8058),["\121"]=((31 + 258) - 258),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((-1673) + 1761),((-296) + 514),((255 + 8132) - 8132))},{["\120"]=((17 + 4371) - 4371),["\121"]=((23 + 1853) - 1853),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((2616 + (-2361)),(2 * 107),(2 * 36))},{["\120"]=((-6244) + 6273),["\121"]=((-6971) + 6995),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((255 + 226) - 226),((-3512) + 3568),((70 + 7979) - 7979))},{["\120"]=((23 + 7738) - 7738),["\121"]=((15 + 6649) - 6649),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((248 + 2717) - 2717),((-4985) + 5209))}};for _jDjXWK,_lFvBgG in ipairs(_yerGJv)do;local _WjqstN=Instance["\110\101\119"]("\070\114\097\109\101");_WjqstN["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 2),((4 + 3935) - 3935));_WjqstN["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_lFvBgG["\120"],_lFvBgG["\121"]);_WjqstN["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_lFvBgG["\099\111\108"];_WjqstN["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 2487) - 2487);_WjqstN["\090\073\110\100\101\120"]=((8 + 8135) - 8135);_WjqstN["\080\097\114\101\110\116"]=_lzzfLd;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_WjqstN)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 9711) - 9711),((-1898) + 1898));end;local _bGcjuL=Instance["\110\101\119"]("\070\114\097\109\101");_bGcjuL["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),(8530 + (-8522)));_bGcjuL["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,0.5);_bGcjuL["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((24 + 4332) - 4332),((-1436) + 1442));_bGcjuL["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((255 + 968) - 968),(2 * 114),(2 * 46));_bGcjuL["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5156) - 5156);_bGcjuL["\090\073\110\100\101\120"]=(3 * 3);_bGcjuL["\080\097\114\101\110\116"]=_lzzfLd;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_bGcjuL)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((1304 + (-1303)),((-1074) + 1074));local _wMSCJX=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_bGcjuL);_wMSCJX["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((-1878) + 2124),((175 + 1918) - 1918));_wMSCJX["\084\104\105\099\107\110\101\115\115"]=((-452) + 454);local _VSdSqE=Instance["\110\101\119"]("\070\114\097\109\101");_VSdSqE["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((11 + 5173) - 5173),((10 + 5362) - 5362));_VSdSqE["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-4209) + 4251),((-8198) + 8239));_VSdSqE["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((4583 + (-4358)),((42 + 2593) - 2593),((-4936) + 4994));_VSdSqE["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5358) - 5358);_VSdSqE["\090\073\110\100\101\120"]=(7 * 1);_VSdSqE["\080\097\114\101\110\116"]=_lzzfLd;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_VSdSqE)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),((2 + 6794) - 6794));local _OuDVeu=Instance["\110\101\119"]("\070\114\097\109\101");_OuDVeu["\083\105\122\101"]=UDim2["\110\101\119"](((-6747) + 6747),(3 * 1),((1 + 1092) - 1092),((0 + 5076) - 5076));if (3 * 3) == 10 then local _SNKmYA = true; if _SNKmYA then local _YNvCZl = 3634 end end;_OuDVeu["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((4 + 4051) - 4051),((0 + 3125) - 3125));_OuDVeu["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-2560) + 2815),((216 + 5536) - 5536),(9180 + (-9088)));_OuDVeu["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 3143) - 3143);_OuDVeu["\090\073\110\100\101\120"]=(2 * 4);_OuDVeu["\080\097\114\101\110\116"]=_VSdSqE;local _BhAMrm=Instance["\110\101\119"]("\070\114\097\109\101");_BhAMrm["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 11),(2 * 11));_BhAMrm["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 3692) - 3692),-((28 + 8645) - 8645),(2 * 0),((-9702) + 9707));_BhAMrm["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 8835) - 8835);_BhAMrm["\090\073\110\100\101\120"]=(5994 + (-5987));_BhAMrm["\080\097\114\101\110\116"]=_HJODvG;local _ScfVqk=Instance["\110\101\119"]("\070\114\097\109\101");_ScfVqk["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 9),((18 + 8560) - 8560));_ScfVqk["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-7378) + 7380),(2 * 1));_ScfVqk["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 8853) - 8853);_ScfVqk["\090\073\110\100\101\120"]=(2200 + (-2193));_ScfVqk["\080\097\114\101\110\116"]=_BhAMrm;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_ScfVqk)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((5028 + (-5027)),((0 + 4333) - 4333));local _nzkbsw=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_ScfVqk);_nzkbsw["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((34 + 3605) - 3605),(2 * 79),(2 * 41));_nzkbsw["\084\104\105\099\107\110\101\115\115"]=3.5;local _bURMSa=Instance["\110\101\119"]("\070\114\097\109\101");_bURMSa["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),((6 + 2065) - 2065));_bURMSa["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,0.5);local _RUsRfS = true;_bURMSa["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-6720) + 6731),(2 * 1));_bURMSa["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((44 + 6774) - 6774),(2 * 31));_bURMSa["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-2113) + 2113);local _CdDrvw = (1583 * 6215) * 5;_bURMSa["\090\073\110\100\101\120"]=(2 * 4);_bURMSa["\080\097\114\101\110\116"]=_BhAMrm;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_bURMSa)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-3398) + 3399),((0 + 3111) - 3111));local _fDNdtw=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108");_fDNdtw["\083\105\122\101"]=UDim2["\110\101\119"]((299 + (-298)),-((-8829) + 8925),(8765 + (-8765)),(6762 + (-6746)));local _YahMVx = true;_fDNdtw["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 32),(7087 + (-7079)));_fDNdtw["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 2011) - 2011);_fDNdtw["\084\101\120\116"]="\070\065\082\077\032\083\084\065\084\085\083";_fDNdtw["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((255 + 9258) - 9258),((-4143) + 4369),(2682 + (-2548)));_fDNdtw["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];_fDNdtw["\084\101\120\116\083\105\122\101"]=((-9715) + 9725);_fDNdtw["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"];_fDNdtw["\090\073\110\100\101\120"]=((7 + 3470) - 3470);_fDNdtw["\080\097\114\101\110\116"]=_HJODvG;local _daaAst=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108");_daaAst["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 8325) - 8325),-(2 * 38),(9185 + (-9185)),(8808 + (-8784)));_daaAst["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((64 + 4839) - 4839),(1489 + (-1465)));_daaAst["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 4254) - 4254);_daaAst["\084\101\120\116"]="\073\110\105\116\105\097\108\105\122\105\110\103\046\046\046";_daaAst["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((6770 + (-6572)),((255 + 5378) - 5378),(2 * 110));_daaAst["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\083\101\109\105\098\111\108\100"];_daaAst["\084\101\120\116\083\105\122\101"]=(2669 + (-2658));_daaAst["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"];_daaAst["\084\101\120\116\084\114\117\110\099\097\116\101"]=Enum["\084\101\120\116\084\114\117\110\099\097\116\101"]["\065\116\069\110\100"];_daaAst["\090\073\110\100\101\120"]=((-7182) + 7189);_daaAst["\080\097\114\101\110\116"]=_HJODvG;local _zmkKeU="\073\110\105\116\105\097\108\105\122\105\110\103\046\046\046";local _qJFkwX = (284 + 2194);_nTuFyK[652277]=function(_TzxuuZ)local _tWmhNe=697907;while _tWmhNe~=0 do;if _tWmhNe==210359 then;if (10 % 3) == 0 then for _hLTSZw = 1, 5 do local _UfmIIP = _hLTSZw * 9799 end end;_tWmhNe=955738;elseif _tWmhNe==748254 then;local _QSBpQu = (5295 - 5932);_tWmhNe=777084;elseif _tWmhNe==700425 then;local _WimRNr = (2190 - 899);_tWmhNe=966538;elseif _tWmhNe==858202 then;local _SeDFOz = (6398 * 5302) * 7;_tWmhNe=748254;elseif _tWmhNe==700702 then;local _LwpUFn = false;_tWmhNe=510378;elseif _tWmhNe==340007 then;local _zpfwCW = (9639 * 4654);_tWmhNe=776527;elseif _tWmhNe==777084 then;local _LmviZX = true;_tWmhNe=319131;elseif _tWmhNe==606924 then;if (3 * 3) == 10 then local _GpfAAE = (1543 + 4262); local _oJtUPv = _GpfAAE * 2 end;_tWmhNe=745148;elseif _tWmhNe==955738 then;if _TzxuuZ==_zmkKeU then return end;_tWmhNe=519404;elseif _tWmhNe==776527 then;if ("x" == "y") then local _KaSqwV = false; if _KaSqwV then local _RgqQso = 3981 end end;_tWmhNe=463499;elseif _tWmhNe==319131 then;local _bXuvsH = (5590 + 7533) * 1;_tWmhNe=337810;elseif _tWmhNe==499595 then;local _WvFZsg = false;_tWmhNe=0;elseif _tWmhNe==463499 then;if (3 * 3) == 10 then for _xoapGD = 1, 3 do local _jUjljZ = _xoapGD * 2403 end end;_tWmhNe=210359;elseif _tWmhNe==768927 then;if false then local _gKKxwo = (4951 + 6342); local _LyQgrT = _gKKxwo * 2 end;_tWmhNe=381300;elseif _tWmhNe==946909 then;local _VgUaOU = (63 - 3326) * 1;_tWmhNe=658130;elseif _tWmhNe==991117 then;local _nakKIl = (8891 - 542) * 9;_tWmhNe=499595;elseif _tWmhNe==720594 then;local _QAafef = (213 - 8590) * 3;_tWmhNe=443167;elseif _tWmhNe==381300 then;local _UrimtT = true;_tWmhNe=946909;elseif _tWmhNe==329338 then;local _euWjNT = (9534 - 5630);_tWmhNe=606924;elseif _tWmhNe==877362 then;local _dzrFNn = (772 + 6460) * 4;_tWmhNe=977486;elseif _tWmhNe==510378 then;local _uzwkTp = true;_tWmhNe=315627;elseif _tWmhNe==519404 then;local _wIJLWR = (5642 * 7872) * 4;_tWmhNe=700425;elseif _tWmhNe==966538 then;local _taLZVJ = (1312 * 2116) * 2;_tWmhNe=329338;elseif _tWmhNe==337810 then;local _ZhSkPD = false;_tWmhNe=720594;elseif _tWmhNe==697907 then;local _wDqKet = (1392 + 7024);_tWmhNe=768927;elseif _tWmhNe==982118 then;local _dEvhUh = (7543 + 2550);_tWmhNe=308753;elseif _tWmhNe==308753 then;local _muWEUg = (4511 * 6453);_tWmhNe=517178;elseif _tWmhNe==443167 then;local _OkPNBv = (4258 - 2740);_tWmhNe=993259;elseif _tWmhNe==745148 then;_zmkKeU=_TzxuuZ;_tWmhNe=858202;elseif _tWmhNe==517178 then;local _uhGQLJ = (1189 * 3876) * 4;_tWmhNe=209370;elseif _tWmhNe==977486 then;if type(1) == "string" then local _ptseLb = (9806 + 5990); local _rvbNGG = _ptseLb * 2 end;_tWmhNe=982118;elseif _tWmhNe==993259 then;_daaAst["\084\101\120\116"]=_TzxuuZ;_tWmhNe=700702;elseif _tWmhNe==315627 then;if type(1) == "string" then local _PwHEsa = (4240 + 2417); local _KOnCJR = _PwHEsa * 2 end;_tWmhNe=877362;elseif _tWmhNe==209370 then;if ("x" == "y") then local _olltAx = false; if _olltAx then local _tmGffl = 151 end end;_tWmhNe=991117;elseif _tWmhNe==658130 then;local _YKtcqT = false;_tWmhNe=340007;end;end;end;local _lIUUdP=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110");local _OnVStJ = (3095 - 7119);_lIUUdP["\078\097\109\101"]="\082\101\111\112\101\110\066\117\116\116\111\110";_lIUUdP["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 73),(2 * 17));_lIUUdP["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((0 + 4432) - 4432),(2 * 12),0.12,(3531 + (-3531)));_lIUUdP["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-2737) + 2909),(2 * 12),(2 * 19));_lIUUdP["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 9594) - 9594);_lIUUdP["\084\101\120\116"]="\042\032\080\114\111\106\101\099\116\032\052\050\032\088\109\097\115\032\042";_lIUUdP["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((240 + 2625) - 2625),((-6701) + 6881));_lIUUdP["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];_lIUUdP["\084\101\120\116\083\105\122\101"]=((12 + 4796) - 4796);_lIUUdP["\086\105\115\105\098\108\101"]=false;_lIUUdP["\080\097\114\101\110\116"]=_fnKAgN;local _nKnuKW=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");local _VlVljD = true;_nKnuKW["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 5962) - 5962),((10 + 2120) - 2120));_nKnuKW["\080\097\114\101\110\116"]=_lIUUdP;local _KFrRCB=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_KFrRCB["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((4184 + (-3929)),((-211) + 429),((-5552) + 5660));_KFrRCB["\084\104\105\099\107\110\101\115\115"]=((2 + 4721) - 4721);_KFrRCB["\080\097\114\101\110\116"]=_lIUUdP;local _TxhpFH=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110");_TxhpFH["\078\097\109\101"]="\077\105\110\105\109\105\122\101\066\117\116\116\111\110";_TxhpFH["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((1874 + (-1846)),(2 * 13));_TxhpFH["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 9462) - 9462),-(2 * 34),((-2846) + 2846),(9418 + (-9410)));_TxhpFH["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 14),(2 * 59),((68 + 4414) - 4414));_TxhpFH["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 9248) - 9248);if (10 % 3) == 0 then local _NKynsn = false; if _NKynsn then local _ExWRjA = 6548 end end;_TxhpFH["\084\101\120\116"]="\045";_TxhpFH["\084\101\120\116\067\111\108\111\114\051"]=Color3["\110\101\119"](((1 + 3011) - 3011),((1 + 2213) - 2213),((1 + 6025) - 6025));_TxhpFH["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];_TxhpFH["\084\101\120\116\083\105\122\101"]=(2 * 10);_TxhpFH["\090\073\110\100\101\120"]=(2 * 4);_TxhpFH["\080\097\114\101\110\116"]=_YstBMZ;local _jvTCDk = (6623 + 5967);local _BxQLEL = (5202 - 3909) * 8;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_TxhpFH)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-6788) + 6788),((7 + 3472) - 3472));local _iJNuqc=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_TxhpFH);_iJNuqc["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2985 + (-2730)),((224 + 6151) - 6151),((130 + 6811) - 6811));_iJNuqc["\084\104\105\099\107\110\101\115\115"]=((1 + 4395) - 4395);local _yPBYuv=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110");_yPBYuv["\078\097\109\101"]="\067\108\111\115\101\066\117\116\116\111\110";_yPBYuv["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((8001 + (-7973)),((-2609) + 2635));_yPBYuv["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 7106) - 7106),-((35 + 4609) - 4609),((0 + 9982) - 9982),(2 * 4));_yPBYuv["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((4385 + (-4289)),(2 * 9),(2 * 14));_yPBYuv["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-2378) + 2378);_yPBYuv["\084\101\120\116"]="\088";_yPBYuv["\084\101\120\116\067\111\108\111\114\051"]=Color3["\110\101\119"](((1 + 5370) - 5370),((1 + 4540) - 4540),((1 + 4389) - 4389));_yPBYuv["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"];local _oftSqu = true;_yPBYuv["\084\101\120\116\083\105\122\101"]=(3 * 5);_yPBYuv["\090\073\110\100\101\120"]=(2 * 4);if (3 * 3) == 10 then local _UNEeHB = false; if _UNEeHB then local _Gqdcql = 526 end end;_yPBYuv["\080\097\114\101\110\116"]=_YstBMZ;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_yPBYuv)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2300 + (-2300)),(7 * 1));local _ZCGYos=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_yPBYuv);_ZCGYos["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((-6118) + 6342),((130 + 8509) - 8509));_ZCGYos["\084\104\105\099\107\110\101\115\115"]=((1 + 8681) - 8681);_nTuFyK[390569](_yPBYuv["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _fxAZPg=143217;while _fxAZPg~=0 do;if _fxAZPg==375231 then;_lIUUdP["\080\111\115\105\116\105\111\110"]=_saucft["\080\111\115\105\116\105\111\110"];_fxAZPg=354631;elseif _fxAZPg==20702 then;local _fiMvPw = true;_fxAZPg=76065;elseif _fxAZPg==175718 then;if false then local _AKOOMc = false; if _AKOOMc then local _jKFHob = 353 end end;_fxAZPg=553572;elseif _fxAZPg==285570 then;local _wuOUUU = (5512 - 9209) * 8;_fxAZPg=20702;elseif _fxAZPg==39505 then;if ("x" == "y") then for _gpIBqm = 1, 4 do local _xYeKDN = _gpIBqm * 8707 end end;_fxAZPg=55319;elseif _fxAZPg==646276 then;local _xxQWAE = false;_fxAZPg=375231;elseif _fxAZPg==76065 then;if (3 * 3) == 10 then for _mzUpBg = 1, 5 do local _RXnbrU = _mzUpBg * 6384 end end;_fxAZPg=708181;elseif _fxAZPg==317884 then;local _QeYdcx = (6944 + 5477) * 4;_fxAZPg=378485;elseif _fxAZPg==394385 then;if false then local _tsGOCp = true; if _tsGOCp then local _AMfmBs = 6651 end end;_fxAZPg=815752;elseif _fxAZPg==419718 then;local _HMKhXs = false;_fxAZPg=845775;elseif _fxAZPg==146717 then;local _OhRtKb = (6162 + 5155) * 5;_fxAZPg=690229;elseif _fxAZPg==845775 then;_lIUUdP["\086\105\115\105\098\108\101"]=true;_fxAZPg=146717;elseif _fxAZPg==896435 then;local _HVVINc = (7294 * 3605) * 2;_fxAZPg=45796;elseif _fxAZPg==913634 then;if (10 % 3) == 0 then local _ClUKuP = true; if _ClUKuP then local _yMrMvG = 9253 end end;_fxAZPg=897884;elseif _fxAZPg==975241 then;local _kfOhHW = true;_fxAZPg=718777;elseif _fxAZPg==336444 then;if (10 % 3) == 0 then local _oClTSA = false; if _oClTSA then local _GcqLLp = 7936 end end;_fxAZPg=130103;elseif _fxAZPg==143217 then;local _QhMlKa = (9930 - 2378);_fxAZPg=285570;elseif _fxAZPg==815752 then;if false then for _XOtYET = 1, 3 do local _oythZt = _XOtYET * 4720 end end;_fxAZPg=330601;elseif _fxAZPg==191465 then;local _MajYdM = (8064 + 7302);_fxAZPg=175718;elseif _fxAZPg==354631 then;local _OHgBvq = (4724 - 7652) * 2;_fxAZPg=913634;elseif _fxAZPg==708181 then;local _IFuPCC = (7306 - 5598);_fxAZPg=646276;elseif _fxAZPg==96502 then;local _IAALrB = (3100 - 4441);_fxAZPg=294436;elseif _fxAZPg==378485 then;local _YIqZdx = (6091 + 4134) * 4;_fxAZPg=39505;elseif _fxAZPg==293351 then;local _LXuQFN = false;_fxAZPg=945798;elseif _fxAZPg==440088 then;local _rwEtkX = (645 * 8830);_fxAZPg=293351;elseif _fxAZPg==55319 then;local _TJmTIV = (5864 + 5854);_fxAZPg=0;elseif _fxAZPg==45796 then;local _cJplLX = (9295 * 5946);_fxAZPg=394385;elseif _fxAZPg==945798 then;local _hDOklW = true;_fxAZPg=419718;elseif _fxAZPg==130103 then;if type(1) == "string" then local _FtMjvJ = true; if _FtMjvJ then local _hZwcyG = 9946 end end;_fxAZPg=896435;elseif _fxAZPg==718777 then;local _gSrlTQ = false;_fxAZPg=336444;elseif _fxAZPg==330601 then;_saucft["\086\105\115\105\098\108\101"]=false;_fxAZPg=191465;elseif _fxAZPg==553572 then;local _XRCYeg = (1144 * 8257);_fxAZPg=440088;elseif _fxAZPg==294436 then;local _mkqMri = (8449 * 3712) * 2;_fxAZPg=317884;elseif _fxAZPg==690229 then;local _ErRiHx = true;_fxAZPg=96502;elseif _fxAZPg==897884 then;local _pDWjEH = (2325 - 1292);_fxAZPg=975241;end;end;end));_nTuFyK[390569](_lIUUdP["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _ZJnPJZ=962978;while _ZJnPJZ~=0 do;if _ZJnPJZ==243905 then;local _bVOdpV = (3837 * 9235) * 7;_ZJnPJZ=143823;elseif _ZJnPJZ==335827 then;local _NGfDYC = (6486 - 7544);_ZJnPJZ=363323;elseif _ZJnPJZ==780901 then;local _sSWjEF = (6478 * 6599) * 5;_ZJnPJZ=737383;elseif _ZJnPJZ==548220 then;local _hceive = (9719 * 1595) * 9;_ZJnPJZ=290185;elseif _ZJnPJZ==737383 then;local _WVuTaf = false;_ZJnPJZ=408570;elseif _ZJnPJZ==432960 then;local _SEDVdj = true;_ZJnPJZ=229534;elseif _ZJnPJZ==346626 then;if (3 * 3) == 10 then local _pUSJza = (7440 + 7269); local _wmjkjx = _pUSJza * 2 end;_ZJnPJZ=386980;elseif _ZJnPJZ==537495 then;local _IzEOpj = (1694 * 1571);_ZJnPJZ=46692;elseif _ZJnPJZ==76192 then;if false then local _oANWmF = (5102 + 7230); local _LRUoQe = _oANWmF * 2 end;_ZJnPJZ=820759;elseif _ZJnPJZ==962978 then;local _XfOIcu = false;_ZJnPJZ=837913;elseif _ZJnPJZ==546123 then;_lIUUdP["\086\105\115\105\098\108\101"]=false;_ZJnPJZ=350757;elseif _ZJnPJZ==854706 then;local _IuzGfr = (681 - 6040);_ZJnPJZ=765473;elseif _ZJnPJZ==350757 then;if (1 == 2) then for _TkzwaX = 1, 2 do local _ZulAck = _TkzwaX * 7531 end end;_ZJnPJZ=780901;elseif _ZJnPJZ==837913 then;local _BsTSUQ = (5884 * 6650);_ZJnPJZ=41581;elseif _ZJnPJZ==229534 then;_saucft["\086\105\115\105\098\108\101"]=true;_ZJnPJZ=293344;elseif _ZJnPJZ==485135 then;local _MJOWcb = (7749 + 9174) * 2;_ZJnPJZ=537495;elseif _ZJnPJZ==940971 then;local _gCPoBg = (4266 + 6956);_ZJnPJZ=371927;elseif _ZJnPJZ==64604 then;if (3 * 3) == 10 then local _perFTp = true; if _perFTp then local _dUMTIA = 9694 end end;_ZJnPJZ=638513;elseif _ZJnPJZ==293344 then;local _xEmmjy = (2652 - 7913) * 9;_ZJnPJZ=507967;elseif _ZJnPJZ==46692 then;if false then local _eVDOeR = false; if _eVDOeR then local _OeiAjy = 533 end end;_ZJnPJZ=546123;elseif _ZJnPJZ==386980 then;if (10 % 3) == 0 then for _TYOrhL = 1, 4 do local _auquIC = _TYOrhL * 8164 end end;_ZJnPJZ=76192;elseif _ZJnPJZ==247319 then;local _zWhqaM = (7794 + 2556) * 1;_ZJnPJZ=167239;elseif _ZJnPJZ==143823 then;local _CnWYNa = true;_ZJnPJZ=548220;elseif _ZJnPJZ==371927 then;local _lPgCwM = (5962 - 2029) * 4;_ZJnPJZ=432960;elseif _ZJnPJZ==820759 then;_saucft["\080\111\115\105\116\105\111\110"]=_lIUUdP["\080\111\115\105\116\105\111\110"];_ZJnPJZ=247319;elseif _ZJnPJZ==167239 then;local _hCnTVQ = false;_ZJnPJZ=940971;elseif _ZJnPJZ==363323 then;local _VnzGoX = (801 * 4582);_ZJnPJZ=64604;elseif _ZJnPJZ==41581 then;if (3 * 3) == 10 then local _dgeFor = (1060 + 7889); local _Gheunn = _dgeFor * 2 end;_ZJnPJZ=243905;elseif _ZJnPJZ==408570 then;local _labxKW = (5783 - 7297);_ZJnPJZ=146971;elseif _ZJnPJZ==765473 then;local _LpnQzi = false;_ZJnPJZ=0;elseif _ZJnPJZ==638513 then;local _fhIVjO = (2393 - 1671);_ZJnPJZ=405420;elseif _ZJnPJZ==507967 then;local _vfxdfb = false;_ZJnPJZ=335827;elseif _ZJnPJZ==146971 then;if (10 % 3) == 0 then for _oIqljA = 1, 3 do local _IIDxZX = _oIqljA * 9507 end end;_ZJnPJZ=854706;elseif _ZJnPJZ==405420 then;local _FLAnSc = (6701 + 2201);_ZJnPJZ=485135;elseif _ZJnPJZ==290185 then;local _zgtmRr = (3479 * 5474);_ZJnPJZ=346626;end;end;end));if (1 == 2) then local _EeJriI = false; if _EeJriI then local _DWCQWY = 3743 end end;local _fBqsmd=false;local _eMVLko=nil;local _OgkUOa=nil;local _ULBTWT,_OFFqdj=(2 * 0),(2 * 0);local _DlLRdO=nil;_nTuFyK[940171]=function()local _RZXotR=175071;while _RZXotR~=0 do;if _RZXotR==781709 then;if (10 % 3) == 0 then for _SgCDhc = 1, 2 do local _MPmWfy = _SgCDhc * 8131 end end;_RZXotR=958842;elseif _RZXotR==853887 then;if (1 == 2) then local _IdfWCK = (48 + 1005); local _FxWCoy = _IdfWCK * 2 end;_RZXotR=218814;elseif _RZXotR==610860 then;if (1 == 2) then for _HKBIQS = 1, 3 do local _QgHgSs = _HKBIQS * 5289 end end;_RZXotR=79396;elseif _RZXotR==305999 then;local _owilVm = (2152 + 274);_RZXotR=466093;elseif _RZXotR==489473 then;local _cAkNuA = true;_RZXotR=315279;elseif _RZXotR==453372 then;local _iHKXlT = (7918 + 9110) * 5;_RZXotR=82573;elseif _RZXotR==605670 then;local _jkRPHD = true;_RZXotR=128734;elseif _RZXotR==315279 then;if (1 == 2) then for _IspwIv = 1, 5 do local _RcsvBt = _IspwIv * 8155 end end;_RZXotR=970882;elseif _RZXotR==340884 then;local _nTrNyI = (7479 * 4400) * 2;_RZXotR=525688;elseif _RZXotR==175071 then;local _iLyExv = (590 + 8117) * 5;_RZXotR=610860;elseif _RZXotR==686800 then;local _tqSNpX = (8825 + 26);_RZXotR=7193;elseif _RZXotR==835201 then;local _HjHAwN = false;_RZXotR=537140;elseif _RZXotR==491348 then;local _FYKHzv = (7239 * 3489) * 8;_RZXotR=340884;elseif _RZXotR==57312 then;local _bRCRUV = (7742 + 2424) * 9;_RZXotR=475554;elseif _RZXotR==525688 then;_fBqsmd=false;_RZXotR=853887;elseif _RZXotR==796783 then;local _cGUdCF = true;_RZXotR=220892;elseif _RZXotR==128734 then;if _DlLRdO then;_DlLRdO:Disconnect();_DlLRdO=nil;end;_RZXotR=592169;elseif _RZXotR==958842 then;_eMVLko=nil;_RZXotR=796783;elseif _RZXotR==970882 then;local _TcNUwm = (5850 * 7428);_RZXotR=453372;elseif _RZXotR==183885 then;if false then for _pFglkp = 1, 5 do local _XYVtEI = _pFglkp * 373 end end;_RZXotR=507425;elseif _RZXotR==980074 then;local _lRLJzu = (9608 + 7562) * 9;_RZXotR=686800;elseif _RZXotR==537140 then;local _RDNoWF = true;_RZXotR=600491;elseif _RZXotR==220892 then;local _LcXosN = (6301 - 1017) * 3;_RZXotR=980074;elseif _RZXotR==218814 then;local _kjmUdq = (461 - 6379);_RZXotR=311483;elseif _RZXotR==7193 then;local _rFkKeP = true;_RZXotR=605670;elseif _RZXotR==168000 then;local _ovFiLL = (5121 * 6371);_RZXotR=491348;elseif _RZXotR==475554 then;local _wdXwAC = (4080 * 739);_RZXotR=305999;elseif _RZXotR==600491 then;local _xhufgz = true;_RZXotR=781709;elseif _RZXotR==466093 then;if type(1) == "string" then local _RGBjHm = false; if _RGBjHm then local _JfojGX = 1035 end end;_RZXotR=489473;elseif _RZXotR==592169 then;local _XfFlLA = (3345 + 9195);_RZXotR=57312;elseif _RZXotR==507425 then;local _tYQXuq = true;_RZXotR=0;elseif _RZXotR==572700 then;local _FONpdB = (4736 + 4208);_RZXotR=183885;elseif _RZXotR==79396 then;local _FHniPK = (7166 - 3864) * 3;_RZXotR=168000;elseif _RZXotR==311483 then;if (1 == 2) then local _CwTZZp = false; if _CwTZZp then local _JkhLiU = 6059 end end;_RZXotR=835201;elseif _RZXotR==82573 then;if (3 * 3) == 10 then local _KlFYAa = (9000 + 4672); local _YMqDdc = _KlFYAa * 2 end;_RZXotR=572700;end;end;end;_nTuFyK[854711]=function(_aldGsC)local _fqibcd=330990;while _fqibcd~=0 do;if _fqibcd==567248 then;local _wQbwxz = (642 - 7549);_fqibcd=11924;elseif _fqibcd==324932 then;if (1 == 2) then for _BbaXxQ = 1, 5 do local _ANPCCR = _BbaXxQ * 5562 end end;_fqibcd=505270;elseif _fqibcd==389093 then;local _iXMlvP = (9185 + 6836) * 1;_fqibcd=521444;elseif _fqibcd==577755 then;local _xItcHt = (3847 * 4840) * 5;_fqibcd=786878;elseif _fqibcd==459124 then;local _XRPwXh = true;_fqibcd=609881;elseif _fqibcd==191508 then;local _OVhHJc = (1043 - 3878) * 4;_fqibcd=218407;elseif _fqibcd==521444 then;local _TrtaCb = true;_fqibcd=378683;elseif _fqibcd==604475 then;local _DLofVb = (9386 * 1276) * 6;_fqibcd=248762;elseif _fqibcd==99750 then;local _TRsEtr = (652 + 7136);_fqibcd=942857;elseif _fqibcd==658824 then;local _BtAHtK = (4354 - 3231);_fqibcd=499571;elseif _fqibcd==499571 then;local _ECUvyc = (807 + 8944) * 3;_fqibcd=99750;elseif _fqibcd==847807 then;local _wMSAsI = true;_fqibcd=604475;elseif _fqibcd==11924 then;local _NoUcGi = (5029 * 442);_fqibcd=857031;elseif _fqibcd==227207 then;local _ElrkeZ = false;_fqibcd=845543;elseif _fqibcd==79202 then;if (3 * 3) == 10 then local _hdXddQ = true; if _hdXddQ then local _Sgsdhm = 8408 end end;_fqibcd=227207;elseif _fqibcd==330990 then;if (3 * 3) == 10 then local _RflYLS = (7411 + 8621); local _nsKbwR = _RflYLS * 2 end;_fqibcd=577755;elseif _fqibcd==505270 then;local _gdEQJI = (6112 + 3251) * 6;_fqibcd=308268;elseif _fqibcd==857031 then;if (1 == 2) then local _qllDbh = true; if _qllDbh then local _MseVPn = 9654 end end;_fqibcd=309729;elseif _fqibcd==889099 then;local _THZmSA = true;_fqibcd=229606;elseif _fqibcd==218407 then;local _xLTaVf = (8442 * 1082);_fqibcd=939881;elseif _fqibcd==378683 then;local _NqLcEW = (1217 * 3740) * 1;_fqibcd=0;elseif _fqibcd==786878 then;local _kDQmem = true;_fqibcd=191508;elseif _fqibcd==308268 then;local _PIyGKz = (324 * 1815);_fqibcd=81112;elseif _fqibcd==939881 then;local _YBapgV = (2200 - 4633);_fqibcd=324932;elseif _fqibcd==942857 then;if (3 * 3) == 10 then local _lpgIpL = (8902 + 5911); local _OtBQCt = _lpgIpL * 2 end;_fqibcd=389093;elseif _fqibcd==309729 then;if (3 * 3) == 10 then local _dSmFjI = (3010 + 5137); local _rttawx = _dSmFjI * 2 end;_fqibcd=889099;elseif _fqibcd==155985 then;if ("x" == "y") then for _aOzDyF = 1, 4 do local _GPoMFv = _aOzDyF * 2287 end end;_fqibcd=847807;elseif _fqibcd==221697 then;local _etwyFE = (2803 - 3241);_fqibcd=155985;elseif _fqibcd==81112 then;if not _fBqsmd then return end;_fqibcd=221697;elseif _fqibcd==609881 then;if ("x" == "y") then for _SkvAXo = 1, 3 do local _iSzNlB = _SkvAXo * 8443 end end;_fqibcd=368175;elseif _fqibcd==845543 then;local _QgnWfL = false;_fqibcd=567248;elseif _fqibcd==368175 then;if _aldGsC==_eMVLko or _aldGsC["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\077\111\117\115\101\077\111\118\101\109\101\110\116"]then;local _AGGABO=_aldGsC["\080\111\115\105\116\105\111\110"]-_OgkUOa;local _wyRshN=_fnKAgN["\065\098\115\111\108\117\116\101\083\105\122\101"];local _TqPzOe=_saucft["\065\098\115\111\108\117\116\101\083\105\122\101"];local _MFBeSv=math["\099\108\097\109\112"](_ULBTWT+_AGGABO["\088"],((0 + 6837) - 6837),math["\109\097\120"]((5024 + (-5024)),_wyRshN["\088"]-_TqPzOe["\088"]));local _JmkydC=math["\099\108\097\109\112"](_OFFqdj+_AGGABO["\089"],(759 + (-759)),math["\109\097\120"](((0 + 2126) - 2126),_wyRshN["\089"]-((74 + 6807) - 6807)));_saucft["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_MFBeSv,_JmkydC);end;_fqibcd=79202;elseif _fqibcd==248762 then;local _NBhNot = (9248 + 9649) * 2;_fqibcd=459124;elseif _fqibcd==229606 then;local _mzspPY = (5013 - 1636) * 6;_fqibcd=658824;end;end;end;if false then for _rTyuEs = 1, 5 do local _QiQnVT = _rTyuEs * 288 end end;_nTuFyK[390569](_YstBMZ["\073\110\112\117\116\066\101\103\097\110"]:Connect(function(_lltdre)local _oGpEhW=594029;while _oGpEhW~=0 do;if _oGpEhW==613603 then;local _zlnyJH = (2703 * 6807);_oGpEhW=302305;elseif _oGpEhW==846574 then;if type(1) == "string" then local _JaDiOY = false; if _JaDiOY then local _tQeMOO = 2232 end end;_oGpEhW=790447;elseif _oGpEhW==269695 then;local _GUEwuc = false;_oGpEhW=124605;elseif _oGpEhW==806000 then;if ("x" == "y") then for _xTkhge = 1, 3 do local _uRHKMr = _xTkhge * 4233 end end;_oGpEhW=737997;elseif _oGpEhW==790447 then;local _AHVYSq = (1496 * 3527) * 5;_oGpEhW=89657;elseif _oGpEhW==367511 then;if ("x" == "y") then local _gpkJeK = (7707 + 5916); local _VqedlP = _gpkJeK * 2 end;_oGpEhW=92391;elseif _oGpEhW==859766 then;local _WhYypa = (495 + 3293);_oGpEhW=367511;elseif _oGpEhW==725132 then;local _dkwILk = false;_oGpEhW=722943;elseif _oGpEhW==291402 then;local _VnCPja = false;_oGpEhW=786930;elseif _oGpEhW==594029 then;local _FefKjL = true;_oGpEhW=613603;elseif _oGpEhW==494101 then;local _LSMzit = true;_oGpEhW=269695;elseif _oGpEhW==827828 then;local _SkjhAV = (1893 * 1387) * 3;_oGpEhW=725132;elseif _oGpEhW==557593 then;local _VrBLxd = true;_oGpEhW=859766;elseif _oGpEhW==786930 then;local _hueuAC = (7094 - 4081) * 3;_oGpEhW=21518;elseif _oGpEhW==722943 then;local _kcjBCd = true;_oGpEhW=0;elseif _oGpEhW==325931 then;local _FwdJiE = (9040 * 2608) * 5;_oGpEhW=133232;elseif _oGpEhW==885961 then;if (3 * 3) == 10 then local _CSdPei = false; if _CSdPei then local _JecuJu = 8903 end end;_oGpEhW=557593;elseif _oGpEhW==89657 then;if (10 % 3) == 0 then for _eIdJwV = 1, 3 do local _jATCFz = _eIdJwV * 3906 end end;_oGpEhW=589278;elseif _oGpEhW==133232 then;local _WYvoLk = true;_oGpEhW=291402;elseif _oGpEhW==580323 then;local _LizRQs = (3893 * 3676) * 3;_oGpEhW=734367;elseif _oGpEhW==737997 then;local _VoAXnr = true;_oGpEhW=809612;elseif _oGpEhW==809612 then;local _FWDWno = true;_oGpEhW=846574;elseif _oGpEhW==904710 then;local _CWMjAu = (8545 + 7308);_oGpEhW=325931;elseif _oGpEhW==862046 then;if type(1) == "string" then for _RGXSFC = 1, 2 do local _bMrJEO = _RGXSFC * 9828 end end;_oGpEhW=269326;elseif _oGpEhW==575169 then;if (3 * 3) == 10 then local _EKQfhU = false; if _EKQfhU then local _mVnPZH = 3673 end end;_oGpEhW=904710;elseif _oGpEhW==21518 then;if (1 == 2) then local _QSUcWi = false; if _QSUcWi then local _axuDGr = 3150 end end;_oGpEhW=494101;elseif _oGpEhW==589278 then;local _iJpJGv = (4764 + 8928);_oGpEhW=900559;elseif _oGpEhW==302305 then;local _wZYzxF = (9764 * 7216) * 5;_oGpEhW=885961;elseif _oGpEhW==92391 then;local _XRzGOK = (9043 + 7193);_oGpEhW=862046;elseif _oGpEhW==269326 then;local _WHPPNH = true;_oGpEhW=580323;elseif _oGpEhW==900559 then;if _lltdre["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\077\111\117\115\101\066\117\116\116\111\110\049"]or _lltdre["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\084\111\117\099\104"]then;_nTuFyK[940171]();_fBqsmd=true;_eMVLko=_lltdre;_OgkUOa=_lltdre["\080\111\115\105\116\105\111\110"];local _UQIAwb=_saucft["\065\098\115\111\108\117\116\101\080\111\115\105\116\105\111\110"]-_fnKAgN["\065\098\115\111\108\117\116\101\080\111\115\105\116\105\111\110"];_ULBTWT,_OFFqdj=_UQIAwb["\088"],_UQIAwb["\089"];_DlLRdO=_oGzCWV["\073\110\112\117\116\067\104\097\110\103\101\100"]:Connect(_nTuFyK[854711]);local _BKgQAY;_BKgQAY=_lltdre["\067\104\097\110\103\101\100"]:Connect(function();if _lltdre["\085\115\101\114\073\110\112\117\116\083\116\097\116\101"]==Enum["\085\115\101\114\073\110\112\117\116\083\116\097\116\101"]["\069\110\100"]then;_BKgQAY:Disconnect();if _eMVLko==_lltdre then;_nTuFyK[940171]();end;end;end);end;_oGpEhW=575169;elseif _oGpEhW==734367 then;local _Xnuicf = (9968 + 6422) * 1;_oGpEhW=806000;elseif _oGpEhW==124605 then;local _bSsejC = false;_oGpEhW=827828;end;end;end));local _HBSeQa=Instance["\110\101\119"]("\070\114\097\109\101");_HBSeQa["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 7021) - 7021),-(2 * 12),((1 + 6595) - 6595),-(544 + (-360)));_HBSeQa["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((12 + 7169) - 7169),((172 + 7155) - 7155));_HBSeQa["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 378) - 378);local _yWHLRb = (9449 + 875);_HBSeQa["\090\073\110\100\101\120"]=((-4381) + 4385);_HBSeQa["\080\097\114\101\110\116"]=_gZBYhC;local _bpBMkp=Instance["\110\101\119"]("\085\073\076\105\115\116\076\097\121\111\117\116");_bpBMkp["\080\097\100\100\105\110\103"]=UDim["\110\101\119"]((2 * 0),((6 + 4731) - 4731));_bpBMkp["\083\111\114\116\079\114\100\101\114"]=Enum["\083\111\114\116\079\114\100\101\114"]["\076\097\121\111\117\116\079\114\100\101\114"];_bpBMkp["\080\097\114\101\110\116"]=_HBSeQa;local _AlPZOb=Instance["\110\101\119"]("\070\114\097\109\101");_AlPZOb["\078\097\109\101"]="\066\111\116\116\111\109\083\110\111\119";_AlPZOb["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2966) - 2966),(9107 + (-9091)),((0 + 7787) - 7787),(5375 + (-5361)));_AlPZOb["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"]((2 * 0),-(5395 + (-5387)),((1 + 2279) - 2279),-(2 * 4));_AlPZOb["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 123),((-2563) + 2815),(3 * 85));_AlPZOb["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.05;_AlPZOb["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-5681) + 5681);_AlPZOb["\090\073\110\100\101\120"]=((8 + 8678) - 8678);_AlPZOb["\080\097\114\101\110\116"]=_gZBYhC;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_AlPZOb)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-9551) + 9552),(2 * 0));_nTuFyK[810932]=function(_QQjhOD)local _aUSUFL=122354;while _aUSUFL~=0 do;if _aUSUFL==132461 then;_uqLheZ["\086\105\115\105\098\108\101"]=not _QQjhOD;_aUSUFL=160968;elseif _aUSUFL==835279 then;if false then for _kVGLhP = 1, 2 do local _waCubP = _kVGLhP * 7281 end end;_aUSUFL=553157;elseif _aUSUFL==279181 then;_HJODvG["\086\105\115\105\098\108\101"]=not _QQjhOD;_aUSUFL=228222;elseif _aUSUFL==372454 then;_CGCDcS=_PJIffA:Create(_saucft,TweenInfo["\110\101\119"](0.18,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\081\117\097\100"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\079\117\116"]),{["\083\105\122\101"]=_QQjhOD and _HdKHly or _JRlWFc});_aUSUFL=323066;elseif _aUSUFL==452397 then;if (1 == 2) then local _eEmfGh = true; if _eEmfGh then local _IGNdLn = 5519 end end;_aUSUFL=865280;elseif _aUSUFL==608977 then;local _Cwjcfz = (6946 - 4945) * 3;_aUSUFL=109990;elseif _aUSUFL==265499 then;if _CGCDcS then;_CGCDcS:Cancel();end;_aUSUFL=621540;elseif _aUSUFL==933757 then;local _jZEIWH = true;_aUSUFL=807999;elseif _aUSUFL==726137 then;if ("x" == "y") then for _QbxwFa = 1, 2 do local _OcLlfK = _QbxwFa * 5480 end end;_aUSUFL=23995;elseif _aUSUFL==323066 then;local _VuKzrj = false;_aUSUFL=930302;elseif _aUSUFL==449743 then;_CGCDcS:Play();_aUSUFL=704624;elseif _aUSUFL==917519 then;local _PGFvdW = (664 + 675);_aUSUFL=552622;elseif _aUSUFL==704624 then;local _icsLEg = false;_aUSUFL=0;elseif _aUSUFL==621540 then;local _DfLPFJ = false;_aUSUFL=726137;elseif _aUSUFL==138636 then;_HBSeQa["\086\105\115\105\098\108\101"]=not _QQjhOD;_aUSUFL=933757;elseif _aUSUFL==865280 then;local _xyqQTQ = (4926 * 8028);_aUSUFL=834222;elseif _aUSUFL==855529 then;local _ubuOVz = (8673 * 5487);_aUSUFL=798153;elseif _aUSUFL==807999 then;local _tkJXyX = (8638 - 23) * 6;_aUSUFL=132461;elseif _aUSUFL==848697 then;local _sUnzax = false;_aUSUFL=372454;elseif _aUSUFL==892152 then;local _VfXnSZ = (3616 - 4039) * 2;_aUSUFL=452397;elseif _aUSUFL==852681 then;local _GnVQvt = (9824 + 7197);_aUSUFL=164849;elseif _aUSUFL==11430 then;if (3 * 3) == 10 then local _CqsIhz = true; if _CqsIhz then local _YkBYCI = 273 end end;_aUSUFL=608977;elseif _aUSUFL==160968 then;local _OEtZRJ = true;_aUSUFL=174391;elseif _aUSUFL==23995 then;local _LwkrxZ = (1908 - 9841);_aUSUFL=980242;elseif _aUSUFL==983066 then;local _WUwSLO = (1833 + 9046) * 1;_aUSUFL=848697;elseif _aUSUFL==85624 then;local _sMJOXx = (5878 + 8012) * 7;_aUSUFL=265499;elseif _aUSUFL==297896 then;if (1 == 2) then for _wYsGxD = 1, 3 do local _BCVuTa = _wYsGxD * 9533 end end;_aUSUFL=892152;elseif _aUSUFL==553157 then;_AlPZOb["\086\105\115\105\098\108\101"]=not _QQjhOD;_aUSUFL=983066;elseif _aUSUFL==552622 then;if (10 % 3) == 0 then for _HSyYGv = 1, 5 do local _uwgyEn = _HSyYGv * 9821 end end;_aUSUFL=449743;elseif _aUSUFL==164849 then;_TxhpFH["\084\101\120\116"]=_QQjhOD and"\043"or"\045";_aUSUFL=85624;elseif _aUSUFL==54708 then;local _oDkLla = (7136 - 8045);_aUSUFL=11430;elseif _aUSUFL==122354 then;local _FBecNG = (958 + 6207);_aUSUFL=54708;elseif _aUSUFL==930302 then;local _EczgIf = true;_aUSUFL=917519;elseif _aUSUFL==746456 then;if ("x" == "y") then local _Yqbqgj = (8456 + 4649); local _RNtCgE = _Yqbqgj * 2 end;_aUSUFL=855529;elseif _aUSUFL==798153 then;local _ITwgTd = (8673 - 966);_aUSUFL=138636;elseif _aUSUFL==980242 then;_JxopKa["\086\105\115\105\098\108\101"]=not _QQjhOD;_aUSUFL=297896;elseif _aUSUFL==834222 then;local _bXpTQg = (2547 * 5437) * 9;_aUSUFL=279181;elseif _aUSUFL==266147 then;if type(1) == "string" then local _cNbHDK = false; if _cNbHDK then local _pKhGcN = 2117 end end;_aUSUFL=746456;elseif _aUSUFL==174391 then;local _yoJwsW = false;_aUSUFL=835279;elseif _aUSUFL==228222 then;local _UgyVZi = (1093 * 9261);_aUSUFL=266147;elseif _aUSUFL==109990 then;_eqYSwg=_QQjhOD;_aUSUFL=303124;elseif _aUSUFL==303124 then;local _pVbkkY = (7985 * 6665);_aUSUFL=852681;end;end;end;_nTuFyK[390569](_TxhpFH["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _RlHYeh=632751;while _RlHYeh~=0 do;if _RlHYeh==287873 then;local _YWphre = (3455 * 3872);_RlHYeh=688733;elseif _RlHYeh==185985 then;if (3 * 3) == 10 then local _vsXxCS = true; if _vsXxCS then local _bMSwNA = 3989 end end;_RlHYeh=699301;elseif _RlHYeh==785880 then;local _npdoXG = (7642 * 8577);_RlHYeh=0;elseif _RlHYeh==361403 then;local _xokRGN = (9165 * 9214) * 8;_RlHYeh=12204;elseif _RlHYeh==385973 then;local _AWfTLG = (18 - 6199);_RlHYeh=690487;elseif _RlHYeh==12204 then;local _paNXwh = (7037 * 2067) * 7;_RlHYeh=335127;elseif _RlHYeh==933505 then;local _IuKNTC = (4144 - 303) * 1;_RlHYeh=84105;elseif _RlHYeh==335324 then;if (3 * 3) == 10 then for _lADbJI = 1, 3 do local _umuAlC = _lADbJI * 1681 end end;_RlHYeh=785880;elseif _RlHYeh==609478 then;if (3 * 3) == 10 then local _aSJvLH = (9321 + 8123); local _nsQkKC = _aSJvLH * 2 end;_RlHYeh=404457;elseif _RlHYeh==688733 then;local _YKHARD = false;_RlHYeh=503553;elseif _RlHYeh==661984 then;if (10 % 3) == 0 then for _SlWjzs = 1, 3 do local _Ahfdzy = _SlWjzs * 7990 end end;_RlHYeh=180731;elseif _RlHYeh==437952 then;local _OejHPv = (4380 + 8910) * 5;_RlHYeh=93083;elseif _RlHYeh==680160 then;local _giQvsL = (3941 - 9009) * 4;_RlHYeh=361403;elseif _RlHYeh==298331 then;local _wxnNEW = (3558 * 394) * 3;_RlHYeh=680160;elseif _RlHYeh==180731 then;local _epSvkv = (1042 - 7292);_RlHYeh=929495;elseif _RlHYeh==413281 then;_nTuFyK[810932](not _eqYSwg);_RlHYeh=437952;elseif _RlHYeh==632751 then;local _UGwwio = (9915 + 9840) * 8;_RlHYeh=20160;elseif _RlHYeh==20160 then;local _wmNWeP = (7519 + 5004) * 2;_RlHYeh=718111;elseif _RlHYeh==61688 then;local _NycoSR = false;_RlHYeh=287873;elseif _RlHYeh==718111 then;local _uAoLuo = (4768 * 1795);_RlHYeh=298331;elseif _RlHYeh==164409 then;local _nECroN = (3928 * 6017) * 4;_RlHYeh=335324;elseif _RlHYeh==503553 then;if (10 % 3) == 0 then local _eapKBm = (6374 + 49); local _IjTDCb = _eapKBm * 2 end;_RlHYeh=855149;elseif _RlHYeh==855149 then;if type(1) == "string" then local _ZoBifi = true; if _ZoBifi then local _Fnhacf = 8797 end end;_RlHYeh=413281;elseif _RlHYeh==335127 then;local _EobEez = true;_RlHYeh=61688;elseif _RlHYeh==802981 then;if (10 % 3) == 0 then for _epbPEh = 1, 2 do local _XLEzvV = _epbPEh * 3712 end end;_RlHYeh=609478;elseif _RlHYeh==699301 then;local _JHzKIk = true;_RlHYeh=933505;elseif _RlHYeh==690487 then;local _SRfZWg = (7726 - 8419);_RlHYeh=322382;elseif _RlHYeh==404457 then;local _JkYKpL = (7860 - 2980) * 4;_RlHYeh=185985;elseif _RlHYeh==322382 then;local _fQnYSd = (1130 * 3005);_RlHYeh=999397;elseif _RlHYeh==84105 then;local _uokAal = (8018 * 6056) * 5;_RlHYeh=385973;elseif _RlHYeh==93083 then;if (10 % 3) == 0 then local _iPOMfB = (2916 + 3752); local _TwGlqL = _iPOMfB * 2 end;_RlHYeh=661984;elseif _RlHYeh==999397 then;local _aOoRwC = true;_RlHYeh=164409;elseif _RlHYeh==929495 then;local _fGowrK = true;_RlHYeh=802981;end;end;end));_nTuFyK[563808]=function(_dwkvXc,_pmolsh,_RhfuGO)local _JDTjXI,_Tdoqer,_kCmbyR,_iGztrt,_QkDYWc;local _LOboaf=786358;while _LOboaf~=0 do;if _LOboaf==553157 then;_iGztrt=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101");_LOboaf=834963;elseif _LOboaf==357512 then;_JDTjXI["\080\097\114\101\110\116"]=_HBSeQa;_LOboaf=619324;elseif _LOboaf==621797 then;_nTuFyK[390569](_JDTjXI["\077\111\117\115\101\069\110\116\101\114"]:Connect(function();_PJIffA:Create(_iGztrt,TweenInfo["\110\101\119"](0.12),{["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.1,["\084\104\105\099\107\110\101\115\115"]=1.6}):Play();end));_LOboaf=8947;elseif _LOboaf==740699 then;local _QzrLYw = (824 + 949);_LOboaf=99726;elseif _LOboaf==822390 then;_QkDYWc["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((252 + 2340) - 2340),(2078 + (-1823)),(3 * 85));_LOboaf=581586;elseif _LOboaf==721969 then;_kCmbyR=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116");_LOboaf=118332;elseif _LOboaf==504674 then;_JDTjXI["\076\097\121\111\117\116\079\114\100\101\114"]=_pmolsh;_LOboaf=357512;elseif _LOboaf==766601 then;_JDTjXI["\084\101\120\116"]=_dwkvXc;_LOboaf=2409;elseif _LOboaf==611421 then;_QkDYWc=Instance["\110\101\119"]("\070\114\097\109\101");_LOboaf=977061;elseif _LOboaf==99726 then;_JDTjXI["\090\073\110\100\101\120"]=((5 + 961) - 961);_LOboaf=46925;elseif _LOboaf==672871 then;if type(1) == "string" then local _xfHkmj = true; if _xfHkmj then local _KxXfaN = 2496 end end;_LOboaf=699572;elseif _LOboaf==374294 then;if (10 % 3) == 0 then local _AAhfjg = (809 + 1522); local _fkvMQj = _AAhfjg * 2 end;_LOboaf=912075;elseif _LOboaf==717821 then;if (10 % 3) == 0 then local _CTRNgB = true; if _CTRNgB then local _CTHjew = 252 end end;_LOboaf=583161;elseif _LOboaf==583161 then;_iGztrt["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.5;_LOboaf=26434;elseif _LOboaf==977061 then;local _vZnphs = (4993 * 159) * 8;_LOboaf=503291;elseif _LOboaf==888992 then;local _KjUikp = (8359 + 6737) * 5;_LOboaf=823319;elseif _LOboaf==878110 then;local _KPWDik = false;_LOboaf=859554;elseif _LOboaf==924600 then;local _yaINTv = (8736 * 2603) * 3;_LOboaf=740497;elseif _LOboaf==337894 then;local _uWBuXi = (4010 * 2026);_LOboaf=353226;elseif _LOboaf==46925 then;local _TCCINt = (7060 * 5906) * 7;_LOboaf=504674;elseif _LOboaf==12816 then;_kCmbyR["\080\097\114\101\110\116"]=_JDTjXI;_LOboaf=150140;elseif _LOboaf==503291 then;local _gVGSpe = (7015 * 8823) * 6;_LOboaf=564913;elseif _LOboaf==912075 then;_QkDYWc["\080\097\114\101\110\116"]=_JDTjXI;_LOboaf=26854;elseif _LOboaf==836894 then;local _aJTlHG = true;_LOboaf=924600;elseif _LOboaf==786358 then;_JDTjXI=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110");_LOboaf=788334;elseif _LOboaf==297950 then;local _OYYWNf = (1304 * 964) * 9;_LOboaf=611421;elseif _LOboaf==2409 then;_JDTjXI["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((255 + 6896) - 6896),((246 + 5627) - 5627),(2 * 109));_LOboaf=337894;elseif _LOboaf==864184 then;local _IYqIYq = false;_LOboaf=0;elseif _LOboaf==8947 then;local _XHYiiT = true;_LOboaf=108037;elseif _LOboaf==118332 then;local _FffwLl = true;_LOboaf=612277;elseif _LOboaf==442944 then;_Tdoqer=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114");_LOboaf=651158;elseif _LOboaf==170625 then;_JDTjXI["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 3141) - 3141);_LOboaf=766601;elseif _LOboaf==788334 then;local _zvkSXj = (7176 - 6311) * 2;_LOboaf=940751;elseif _LOboaf==403455 then;_nTuFyK[390569](_JDTjXI["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(_RhfuGO));_LOboaf=89985;elseif _LOboaf==332827 then;_kCmbyR["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({ColorSequenceKeypoint["\110\101\119"](((-3230) + 3230),Color3["\102\114\111\109\082\071\066"](((255 + 5307) - 5307),(3 * 85),(3 * 85))),ColorSequenceKeypoint["\110\101\119"]((7323 + (-7322)),Color3["\102\114\111\109\082\071\066"]((5 * 41),((215 + 2221) - 2221),(2 * 105)))});_LOboaf=876257;elseif _LOboaf==699572 then;_QkDYWc["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35;_LOboaf=230322;elseif _LOboaf==940751 then;_JDTjXI["\083\105\122\101"]=UDim2["\110\101\119"](((-3212) + 3213),(2 * 0),((-7232) + 7232),((36 + 9242) - 9242));_LOboaf=346051;elseif _LOboaf==651158 then;_Tdoqer["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 1761) - 1761),((8 + 1139) - 1139));_LOboaf=245270;elseif _LOboaf==346051 then;local _kqplbl = true;_LOboaf=836894;elseif _LOboaf==245270 then;local _yTAcAv = (1331 - 8898);_LOboaf=896159;elseif _LOboaf==108037 then;local _sVOtnD = true;_LOboaf=882963;elseif _LOboaf==581586 then;local _FyFbmf = (9241 * 4150);_LOboaf=672871;elseif _LOboaf==859554 then;local _aVleTX = true;_LOboaf=717821;elseif _LOboaf==89985 then;return _JDTjXI;elseif _LOboaf==470646 then;local _nWZYlH = (754 + 3351);_LOboaf=297950;elseif _LOboaf==153845 then;local _vGRaHk = (5341 - 8672);_LOboaf=403455;elseif _LOboaf==353226 then;_JDTjXI["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\111\108\100"];_LOboaf=366018;elseif _LOboaf==366018 then;_JDTjXI["\084\101\120\116\083\105\122\101"]=((-7783) + 7795);_LOboaf=740699;elseif _LOboaf==882963 then;local _zIDvmb = (1490 - 8367) * 6;_LOboaf=273529;elseif _LOboaf==363840 then;_QkDYWc["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-7048) + 7054),((1 + 4733) - 4733));_LOboaf=822390;elseif _LOboaf==247414 then;local _QmNWRA = (5592 - 6748) * 8;_LOboaf=553157;elseif _LOboaf==834963 then;_iGztrt["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((5 * 49),((204 + 2806) - 2806),((-979) + 1081));_LOboaf=878110;elseif _LOboaf==26434 then;_iGztrt["\084\104\105\099\107\110\101\115\115"]=1.2;_LOboaf=443401;elseif _LOboaf==26854 then;Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_QkDYWc)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-9629) + 9630),(2 * 0));_LOboaf=621797;elseif _LOboaf==230322 then;_QkDYWc["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 9462) - 9462);_LOboaf=443494;elseif _LOboaf==876257 then;_kCmbyR["\082\111\116\097\116\105\111\110"]=((90 + 8106) - 8106);_LOboaf=12816;elseif _LOboaf==619324 then;if (3 * 3) == 10 then local _PAKyad = (842 + 2991); local _ZbgHdS = _PAKyad * 2 end;_LOboaf=442944;elseif _LOboaf==443401 then;_iGztrt["\080\097\114\101\110\116"]=_JDTjXI;_LOboaf=888992;elseif _LOboaf==896159 then;_Tdoqer["\080\097\114\101\110\116"]=_JDTjXI;_LOboaf=721969;elseif _LOboaf==150140 then;local _nSWGXm = false;_LOboaf=247414;elseif _LOboaf==323344 then;if ("x" == "y") then local _LdqUqL = true; if _LdqUqL then local _sKPwMX = 5140 end end;_LOboaf=374294;elseif _LOboaf==823319 then;if ("x" == "y") then local _hvtbjl = false; if _hvtbjl then local _dImxHU = 5391 end end;_LOboaf=470646;elseif _LOboaf==443494 then;_QkDYWc["\090\073\110\100\101\120"]=((-9977) + 9983);_LOboaf=323344;elseif _LOboaf==612277 then;if (1 == 2) then local _agMEjr = (645 + 6628); local _IzilnT = _agMEjr * 2 end;_LOboaf=332827;elseif _LOboaf==740497 then;_JDTjXI["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((28 + 4489) - 4489),((96 + 7519) - 7519),((64 + 1178) - 1178));_LOboaf=958440;elseif _LOboaf==273529 then;_nTuFyK[390569](_JDTjXI["\077\111\117\115\101\076\101\097\118\101"]:Connect(function();_PJIffA:Create(_iGztrt,TweenInfo["\110\101\119"](0.12),{["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.5,["\084\104\105\099\107\110\101\115\115"]=1.2}):Play();end));_LOboaf=153845;elseif _LOboaf==958440 then;if ("x" == "y") then local _qHhzxK = true; if _qHhzxK then local _nRKwbR = 3868 end end;_LOboaf=170625;elseif _LOboaf==564913 then;_QkDYWc["\083\105\122\101"]=UDim2["\110\101\119"](((-9258) + 9259),-(7006 + (-6994)),(2 * 0),(2 * 1));_LOboaf=363840;end;end;end;local _FDIHFc;local _ozMEVG;local _wkVTUr;local _DJeSAK;local _ueWJfF = (4157 - 4370) * 9;local _XlvWwD;local _sunazF;local _DOUamB;local _DLnVoR;local _QkaFKm;_nTuFyK[714730]=function()local _caaEvR,_xXdDws;local _QSRaul=519672;while _QSRaul~=0 do;if _QSRaul==495002 then;_ozMEVG["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_hAcpzi=="\080\108\097\110\116\032\066\111\120\101\115"and Color3["\102\114\111\109\082\071\066"]((2505 + (-2337)),((-111) + 153),((-3631) + 3685))or Color3["\102\114\111\109\082\071\066"]((2 * 14),((116 + 2074) - 2074),((-4102) + 4172));_QSRaul=0;elseif _QSRaul==879469 then;_caaEvR=Color3["\102\114\111\109\082\071\066"]((5540 + (-5514)),((134 + 5660) - 5660),(2 * 37));_QSRaul=859105;elseif _QSRaul==630579 then;_DJeSAK["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_kivSni and _caaEvR or _xXdDws;_QSRaul=752208;elseif _QSRaul==75535 then;local _mrCeit = (1474 + 2343);_QSRaul=223106;elseif _QSRaul==833437 then;local _SPfgLD = (5094 * 3837);_QSRaul=630579;elseif _QSRaul==14418 then;local _SzWMQu = (5850 + 7399);_QSRaul=643014;elseif _QSRaul==427597 then;_sunazF["\084\101\120\116"]="\065\117\116\111\032\069\097\116\058\032"..(_rGMNhm and"\079\078"or"\079\070\070");_QSRaul=308396;elseif _QSRaul==643014 then;local _mlaqpf = (3100 - 4262) * 5;_QSRaul=918545;elseif _QSRaul==474800 then;local _jZRcmo = (763 * 8893);_QSRaul=5889;elseif _QSRaul==760022 then;local _QscBiQ = (7240 + 6769) * 8;_QSRaul=564390;elseif _QSRaul==265478 then;_wkVTUr["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_qEzuyS and _caaEvR or _xXdDws;_QSRaul=833437;elseif _QSRaul==145203 then;local _ayQpcS = (2537 * 7850) * 9;_QSRaul=162555;elseif _QSRaul==564390 then;_XlvWwD["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_UhnThx and _caaEvR or _xXdDws;_QSRaul=145203;elseif _QSRaul==446543 then;_ozMEVG["\084\101\120\116"]="\083\101\097\114\099\104\032\080\114\105\111\114\105\116\121\058\032".._hAcpzi;_QSRaul=685354;elseif _QSRaul==346320 then;local _yDBodm = false;_QSRaul=75535;elseif _QSRaul==162555 then;local _XdWpvQ = (7787 * 8060);_QSRaul=98461;elseif _QSRaul==672307 then;local _Bstbgl = (3203 + 2361);_QSRaul=525601;elseif _QSRaul==780512 then;_FDIHFc["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 82),((38 + 6864) - 6864),((-2359) + 2411));_QSRaul=186440;elseif _QSRaul==648276 then;_XlvWwD["\084\101\120\116"]="\077\111\118\101\109\101\110\116\058\032"..(_UhnThx and"\079\078"or"\079\070\070");_QSRaul=104356;elseif _QSRaul==413029 then;_DJeSAK["\084\101\120\116"]="\065\117\116\111\032\072\097\114\118\101\115\116\058\032"..(_kivSni and"\079\078"or"\079\070\070");_QSRaul=648276;elseif _QSRaul==711408 then;local _pSRiaa = true;_QSRaul=194940;elseif _QSRaul==685354 then;local _uNUGlE = (6298 + 3549) * 4;_QSRaul=672307;elseif _QSRaul==190886 then;local _aFOWXd = (7245 - 1551);_QSRaul=446543;elseif _QSRaul==567316 then;local _zhIEyK = (8516 + 5379);_QSRaul=297206;elseif _QSRaul==890301 then;local _hnXqst = true;_QSRaul=265478;elseif _QSRaul==918545 then;local _pUJJgs = (885 * 9460);_QSRaul=760022;elseif _QSRaul==194940 then;_QkaFKm["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 13),(2 * 43),((108 + 1646) - 1646));_QSRaul=60757;elseif _QSRaul==104356 then;local _vQctpq = (8156 * 7880);_QSRaul=582798;elseif _QSRaul==891677 then;_DOUamB["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 71),(4505 + (-4459)),(2 * 38));_QSRaul=567316;elseif _QSRaul==881856 then;local _ScaYUa = false;_QSRaul=554051;elseif _QSRaul==98461 then;local _NFyyqw = true;_QSRaul=873758;elseif _QSRaul==57159 then;if (3 * 3) == 10 then for _udsDrq = 1, 4 do local _xgEWni = _udsDrq * 1520 end end;_QSRaul=346320;elseif _QSRaul==873758 then;_sunazF["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_rGMNhm and _caaEvR or _xXdDws;_QSRaul=881856;elseif _QSRaul==605947 then;if (3 * 3) == 10 then local _uMUbQV = (2251 + 1669); local _pGjpYd = _uMUbQV * 2 end;_QSRaul=495002;elseif _QSRaul==859105 then;if ("x" == "y") then for _OlopLg = 1, 2 do local _BKYuqL = _OlopLg * 4894 end end;_QSRaul=353919;elseif _QSRaul==5889 then;_DLnVoR["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 13),((86 + 5490) - 5490),(2127 + (-2019)));_QSRaul=711408;elseif _QSRaul==297206 then;if false then for _yVZtHx = 1, 4 do local _OiOauj = _yVZtHx * 5797 end end;_QSRaul=474800;elseif _QSRaul==308396 then;if (3 * 3) == 10 then for _usPGhY = 1, 2 do local _tmKvXk = _usPGhY * 6646 end end;_QSRaul=947396;elseif _QSRaul==173275 then;_xXdDws=Color3["\102\114\111\109\082\071\066"]((2 * 74),((32 + 5539) - 5539),(8732 + (-8688)));_QSRaul=890301;elseif _QSRaul==532904 then;local _doTVYj = (804 - 2000);_QSRaul=413029;elseif _QSRaul==353919 then;local _AiwQIy = (2042 - 4250) * 4;_QSRaul=173275;elseif _QSRaul==725723 then;_FDIHFc["\084\101\120\116"]="\070\097\114\109\032\070\114\117\105\116\058\032".._mYcgXc;_QSRaul=190886;elseif _QSRaul==223106 then;_DLnVoR["\084\101\120\116"]="\083\101\097\114\099\104\032\082\097\100\105\117\115\058\032".._kGpgFK;_QSRaul=85914;elseif _QSRaul==752208 then;if (3 * 3) == 10 then for _NOQoIs = 1, 4 do local _xxpUIq = _NOQoIs * 3989 end end;_QSRaul=14418;elseif _QSRaul==582798 then;if (1 == 2) then local _BUKHdI = false; if _BUKHdI then local _kJrOJY = 6906 end end;_QSRaul=427597;elseif _QSRaul==186440 then;local _uTHxPG = (5613 + 7901);_QSRaul=891677;elseif _QSRaul==519672 then;local _GpejYB = true;_QSRaul=725723;elseif _QSRaul==947396 then;_DOUamB["\084\101\120\116"]="\069\097\116\032\070\114\117\105\116\058\032".._bYKtlO;_QSRaul=57159;elseif _QSRaul==85914 then;_QkaFKm["\084\101\120\116"]="\077\111\118\101\109\101\110\116\032\083\112\101\101\100\058\032".._fLdBne;_QSRaul=879469;elseif _QSRaul==525601 then;_wkVTUr["\084\101\120\116"]="\065\117\116\111\032\080\108\097\110\116\058\032"..(_qEzuyS and"\079\078"or"\079\070\070");_QSRaul=532904;elseif _QSRaul==554051 then;if type(1) == "string" then for _fCvPxY = 1, 3 do local _cIuxXA = _fCvPxY * 94 end end;_QSRaul=780512;elseif _QSRaul==60757 then;local _LOGaqe = (6426 + 1255) * 4;_QSRaul=605947;end;end;end;_FDIHFc=_nTuFyK[563808]("\070\097\114\109\032\070\114\117\105\116",(108 + (-107)),function()local _oCFxvB,_UcNYob;local _SlGyzQ=462730;while _SlGyzQ~=0 do;if _SlGyzQ==44286 then;if (1 == 2) then local _LKWAOH = false; if _LKWAOH then local _DAGFhr = 389 end end;_SlGyzQ=953071;elseif _SlGyzQ==200652 then;local _FNPwWb = true;_SlGyzQ=39701;elseif _SlGyzQ==132030 then;if (1 == 2) then local _hrkVhM = true; if _hrkVhM then local _tnKJaa = 4623 end end;_SlGyzQ=969963;elseif _SlGyzQ==605990 then;local _VuHogw = (7413 * 9716) * 7;_SlGyzQ=641263;elseif _SlGyzQ==494687 then;local _ezKGNe = (8457 + 8268);_SlGyzQ=605990;elseif _SlGyzQ==683965 then;if (3 * 3) == 10 then local _JhJuaU = true; if _JhJuaU then local _xqORRP = 5253 end end;_SlGyzQ=304515;elseif _SlGyzQ==39701 then;local _ugIJNN = (1018 * 3295) * 2;_SlGyzQ=561033;elseif _SlGyzQ==638743 then;if (10 % 3) == 0 then local _phcymd = true; if _phcymd then local _tZUdeN = 4203 end end;_SlGyzQ=326356;elseif _SlGyzQ==804390 then;local _KwGFDR = false;_SlGyzQ=298255;elseif _SlGyzQ==565190 then;_nTuFyK[714730]();_SlGyzQ=622784;elseif _SlGyzQ==243853 then;local _lkVStE = (1130 - 8474);_SlGyzQ=638743;elseif _SlGyzQ==622784 then;local _WTTYxS = (769 - 33);_SlGyzQ=170780;elseif _SlGyzQ==969963 then;local _mlEcBv = false;_SlGyzQ=590665;elseif _SlGyzQ==992853 then;local _SsRMCX = (1906 + 4139);_SlGyzQ=118209;elseif _SlGyzQ==641263 then;local _BqVGnB = false;_SlGyzQ=44286;elseif _SlGyzQ==760779 then;local _ZgRppb = (8490 * 6459);_SlGyzQ=423735;elseif _SlGyzQ==463414 then;if ("x" == "y") then for _ExVxzm = 1, 3 do local _kIfxxq = _ExVxzm * 4022 end end;_SlGyzQ=0;elseif _SlGyzQ==596361 then;local _zJTKZs = false;_SlGyzQ=243853;elseif _SlGyzQ==326356 then;local _kgHbgn = true;_SlGyzQ=635139;elseif _SlGyzQ==170780 then;local _CXPicW = (9790 * 7674) * 4;_SlGyzQ=596361;elseif _SlGyzQ==118209 then;_oCFxvB=table["\102\105\110\100"](_OpkUbD["\095\099\088\071\079\081\109"],_mYcgXc)or((1 + 6561) - 6561);_SlGyzQ=345726;elseif _SlGyzQ==561033 then;local _lOvvQV = false;_SlGyzQ=132030;elseif _SlGyzQ==267064 then;local _SOvnXI = true;_SlGyzQ=116472;elseif _SlGyzQ==116472 then;if (1 == 2) then local _WVrIgn = (1836 + 7785); local _heCjQc = _WVrIgn * 2 end;_SlGyzQ=494687;elseif _SlGyzQ==423735 then;local _NlArrA = (2628 + 1154);_SlGyzQ=992853;elseif _SlGyzQ==149463 then;local _BzyYhP = (722 - 4125) * 7;_SlGyzQ=267064;elseif _SlGyzQ==590665 then;if _nTuFyK[176030](_UcNYob)then;_nTuFyK[652277]("\083\101\108\101\099\116\101\100\058\032".._UcNYob);else;_nTuFyK[652277]("\070\114\117\105\116\032\117\110\097\118\097\105\108\097\098\108\101\058\032".._UcNYob);end;_SlGyzQ=683965;elseif _SlGyzQ==635139 then;local _kNprAe = (5399 - 1301);_SlGyzQ=463414;elseif _SlGyzQ==966869 then;local _APRYrH = (2247 * 5403) * 2;_SlGyzQ=89722;elseif _SlGyzQ==65890 then;local _DIeryd = (2442 - 7666) * 9;_SlGyzQ=760779;elseif _SlGyzQ==345726 then;local _mEimVZ = true;_SlGyzQ=804390;elseif _SlGyzQ==953071 then;if ("x" == "y") then local _qmtAuf = true; if _qmtAuf then local _QqlXMk = 9793 end end;_SlGyzQ=565190;elseif _SlGyzQ==304515 then;local _cgzYwG = false;_SlGyzQ=149463;elseif _SlGyzQ==298255 then;if (3 * 3) == 10 then local _zHYXjp = false; if _zHYXjp then local _WGfvln = 29 end end;_SlGyzQ=966869;elseif _SlGyzQ==462730 then;local _YAbilq = (4942 - 9494) * 8;_SlGyzQ=65890;elseif _SlGyzQ==89722 then;_UcNYob=_OpkUbD["\095\099\088\071\079\081\109"][(_oCFxvB%#_OpkUbD["\095\099\088\071\079\081\109"])+((1 + 1299) - 1299)];_SlGyzQ=200652;end;end;end);_ozMEVG=_nTuFyK[563808]("\083\101\097\114\099\104\032\080\114\105\111\114\105\116\121",(2 * 1),function()local _MqRcZK=402245;while _MqRcZK~=0 do;if _MqRcZK==67327 then;local _ETYRjI = (9550 * 4788);_MqRcZK=616951;elseif _MqRcZK==871272 then;local _ZXllwI = (5077 + 7513) * 6;_MqRcZK=538230;elseif _MqRcZK==241993 then;if (1 == 2) then local _qmRxWL = false; if _qmRxWL then local _TgvRbg = 8031 end end;_MqRcZK=156199;elseif _MqRcZK==602122 then;if ("x" == "y") then for _ZlzhDH = 1, 2 do local _ZhtuFA = _ZlzhDH * 9253 end end;_MqRcZK=887536;elseif _MqRcZK==812721 then;if false then local _KPBWYb = (4932 + 8766); local _EmtQev = _KPBWYb * 2 end;_MqRcZK=0;elseif _MqRcZK==89469 then;local _kFkENs = false;_MqRcZK=871272;elseif _MqRcZK==763491 then;local _bcmYUv = (4307 * 4874) * 6;_MqRcZK=588174;elseif _MqRcZK==538230 then;if type(1) == "string" then local _wDgErm = true; if _wDgErm then local _HDKvCF = 2531 end end;_MqRcZK=679082;elseif _MqRcZK==757378 then;if (1 == 2) then local _kBHNkl = true; if _kBHNkl then local _RkYQLk = 4024 end end;_MqRcZK=658131;elseif _MqRcZK==952090 then;local _tEZoOv = (1248 * 6359);_MqRcZK=530909;elseif _MqRcZK==658131 then;local _rYKWmB = true;_MqRcZK=636810;elseif _MqRcZK==402245 then;local _Pxlhri = (8119 + 3949);_MqRcZK=81787;elseif _MqRcZK==455568 then;local _nsFXWg = true;_MqRcZK=690635;elseif _MqRcZK==679082 then;local _HiChHn = (1794 * 6868) * 6;_MqRcZK=812721;elseif _MqRcZK==250061 then;local _YrkUUp = (6353 * 7131) * 3;_MqRcZK=525766;elseif _MqRcZK==13597 then;local _ioKwxj = (7369 + 8948);_MqRcZK=226298;elseif _MqRcZK==525766 then;_nTuFyK[714730]();_MqRcZK=338473;elseif _MqRcZK==695529 then;local _OJCZqn = (3390 + 5211) * 2;_MqRcZK=722975;elseif _MqRcZK==226298 then;if type(1) == "string" then local _kzJUci = false; if _kzJUci then local _rYautv = 4160 end end;_MqRcZK=455568;elseif _MqRcZK==588174 then;_nTuFyK[619456]();_MqRcZK=13597;elseif _MqRcZK==616951 then;local _hDnRQs = (9658 + 343) * 1;_MqRcZK=763491;elseif _MqRcZK==81787 then;local _skzkyu = (2570 + 6810);_MqRcZK=952090;elseif _MqRcZK==722975 then;if (10 % 3) == 0 then local _nkUvWQ = false; if _nkUvWQ then local _ogcnqo = 2618 end end;_MqRcZK=587429;elseif _MqRcZK==530909 then;local _HLSapy = (6104 * 4747);_MqRcZK=428971;elseif _MqRcZK==690635 then;local _OQkGUd = true;_MqRcZK=822568;elseif _MqRcZK==636810 then;local _SMWCzk = (9716 + 89);_MqRcZK=89469;elseif _MqRcZK==822568 then;local _MMriHI = false;_MqRcZK=241993;elseif _MqRcZK==873610 then;local _tPcZJv = (5625 + 1241) * 6;_MqRcZK=695529;elseif _MqRcZK==156199 then;if type(1) == "string" then local _KMVBcv = (7049 + 91); local _YxEOnL = _KMVBcv * 2 end;_MqRcZK=250061;elseif _MqRcZK==338473 then;local _sVUYJw = (9806 + 8157);_MqRcZK=953511;elseif _MqRcZK==887536 then;local _KmouAh = (7265 + 6221) * 2;_MqRcZK=757378;elseif _MqRcZK==953511 then;local _rEpEYn = (921 - 2754);_MqRcZK=602122;elseif _MqRcZK==428971 then;local _Uraguj = true;_MqRcZK=873610;elseif _MqRcZK==763056 then;local _LzlcGV = (6075 * 3693) * 3;_MqRcZK=67327;elseif _MqRcZK==587429 then;_hAcpzi=_hAcpzi=="\080\108\097\110\116\032\066\111\120\101\115"and"\080\108\097\110\116\115"or"\080\108\097\110\116\032\066\111\120\101\115";_MqRcZK=763056;end;end;end);_wkVTUr=_nTuFyK[563808]("\065\117\116\111\032\080\108\097\110\116",(3 * 1),function()local _mvfnio=960602;while _mvfnio~=0 do;if _mvfnio==164822 then;local _yQqxHt = (9710 * 7678);_mvfnio=943706;elseif _mvfnio==184034 then;local _nXpRng = true;_mvfnio=246842;elseif _mvfnio==635536 then;local _CjPfcR = true;_mvfnio=112660;elseif _mvfnio==940184 then;_qEzuyS=not _qEzuyS;_mvfnio=671387;elseif _mvfnio==225672 then;local _nJHBFo = (2130 - 5370);_mvfnio=254129;elseif _mvfnio==973616 then;if type(1) == "string" then local _sqEong = false; if _sqEong then local _zwGMxS = 5461 end end;_mvfnio=0;elseif _mvfnio==99076 then;if (1 == 2) then local _nycXPc = (7161 + 6773); local _bjEosL = _nycXPc * 2 end;_mvfnio=705285;elseif _mvfnio==458575 then;local _EdDgFA = true;_mvfnio=5784;elseif _mvfnio==535667 then;local _Rswgtr = (7592 * 4925) * 1;_mvfnio=474318;elseif _mvfnio==703325 then;local _VgCCtT = (5143 * 2874) * 5;_mvfnio=82009;elseif _mvfnio==82009 then;local _zDRSEQ = (2506 + 5422);_mvfnio=535667;elseif _mvfnio==254129 then;local _yMadyA = (5477 + 7445) * 8;_mvfnio=96200;elseif _mvfnio==5784 then;local _wlSwEf = (1418 + 863);_mvfnio=922803;elseif _mvfnio==576317 then;local _zbJxgm = (2806 + 2946);_mvfnio=49910;elseif _mvfnio==373411 then;local _qnXmQH = false;_mvfnio=569165;elseif _mvfnio==96200 then;local _ahHksz = (2201 - 8125);_mvfnio=99076;elseif _mvfnio==922803 then;local _wirZMX = (801 + 5310);_mvfnio=940184;elseif _mvfnio==705285 then;_nTuFyK[714730]();_mvfnio=184034;elseif _mvfnio==49910 then;if (3 * 3) == 10 then for _TQkPXD = 1, 2 do local _ZqJsiK = _TQkPXD * 6174 end end;_mvfnio=960785;elseif _mvfnio==112660 then;if false then local _MsqoXz = false; if _MsqoXz then local _DpkodN = 7499 end end;_mvfnio=778964;elseif _mvfnio==569165 then;if type(1) == "string" then for _FZWiSO = 1, 4 do local _rwllEo = _FZWiSO * 3380 end end;_mvfnio=461905;elseif _mvfnio==977788 then;local _qgVkkj = true;_mvfnio=678645;elseif _mvfnio==960785 then;local _MqoTiz = (8710 * 2607) * 4;_mvfnio=458575;elseif _mvfnio==943706 then;local _AoDeAN = false;_mvfnio=821255;elseif _mvfnio==461905 then;local _bYZUvg = (1498 * 3884);_mvfnio=635536;elseif _mvfnio==972823 then;local _fMjdUI = true;_mvfnio=373411;elseif _mvfnio==246842 then;if type(1) == "string" then local _ZHBSfK = (3729 + 9572); local _DDIFNw = _ZHBSfK * 2 end;_mvfnio=164822;elseif _mvfnio==960602 then;local _OcQyEH = true;_mvfnio=703325;elseif _mvfnio==671387 then;if (1 == 2) then local _gSSEWq = (3228 + 4062); local _lCLHGb = _gSSEWq * 2 end;_mvfnio=225672;elseif _mvfnio==474318 then;local _ZKfmhy = true;_mvfnio=660289;elseif _mvfnio==778964 then;if type(1) == "string" then local _NzDWNI = (4685 + 4556); local _RuZDBQ = _NzDWNI * 2 end;_mvfnio=977788;elseif _mvfnio==821255 then;local _rFjPjw = (4103 - 8730) * 6;_mvfnio=972823;elseif _mvfnio==660289 then;local _WbdWyo = true;_mvfnio=576317;elseif _mvfnio==678645 then;local _nvPMuP = (3737 - 5702) * 3;_mvfnio=973616;end;end;end);_DJeSAK=_nTuFyK[563808]("\065\117\116\111\032\072\097\114\118\101\115\116",(9374 + (-9370)),function()local _vOIZAn=398199;while _vOIZAn~=0 do;if _vOIZAn==853384 then;local _AEMxFu = false;_vOIZAn=846922;elseif _vOIZAn==263693 then;if (3 * 3) == 10 then local _kYrnok = false; if _kYrnok then local _bZXVUQ = 3362 end end;_vOIZAn=0;elseif _vOIZAn==195408 then;local _JjYiWO = true;_vOIZAn=223632;elseif _vOIZAn==969049 then;local _XSWZmz = (3290 * 6415);_vOIZAn=734813;elseif _vOIZAn==631924 then;local _mQawFa = false;_vOIZAn=491514;elseif _vOIZAn==223632 then;local _onrFDF = (6554 + 5884) * 2;_vOIZAn=445416;elseif _vOIZAn==846299 then;local _uHGLBA = (5687 * 4998);_vOIZAn=969049;elseif _vOIZAn==398199 then;local _UqLERG = true;_vOIZAn=631924;elseif _vOIZAn==534128 then;if type(1) == "string" then for _fRXeab = 1, 5 do local _bzuSQU = _fRXeab * 6526 end end;_vOIZAn=809115;elseif _vOIZAn==634211 then;local _MThGeX = (7853 + 2530);_vOIZAn=591411;elseif _vOIZAn==491514 then;local _hUZLVc = true;_vOIZAn=595243;elseif _vOIZAn==708291 then;local _UJEjnN = (8776 * 483);_vOIZAn=853384;elseif _vOIZAn==304473 then;local _Lblzrc = (1353 + 3635);_vOIZAn=846299;elseif _vOIZAn==591411 then;if (3 * 3) == 10 then for _JueFcE = 1, 5 do local _DIaAHf = _JueFcE * 7651 end end;_vOIZAn=304473;elseif _vOIZAn==228648 then;_nTuFyK[714730]();_vOIZAn=131067;elseif _vOIZAn==785487 then;local _MQtFXH = (1079 * 7824);_vOIZAn=504892;elseif _vOIZAn==669742 then;local _zPSBPu = (929 - 1685) * 4;_vOIZAn=76033;elseif _vOIZAn==76033 then;if ("x" == "y") then local _jcauAh = (4714 + 1923); local _XZEUwV = _jcauAh * 2 end;_vOIZAn=634211;elseif _vOIZAn==595243 then;local _LhhHob = (4994 * 187) * 4;_vOIZAn=534128;elseif _vOIZAn==781432 then;if ("x" == "y") then for _TGPgAU = 1, 4 do local _UmRkLC = _TGPgAU * 2565 end end;_vOIZAn=850097;elseif _vOIZAn==835448 then;local _iYvWcQ = (1899 - 4981);_vOIZAn=228648;elseif _vOIZAn==495205 then;local _fDnAye = (3784 + 1741);_vOIZAn=781432;elseif _vOIZAn==131067 then;local _DbcJqi = (7183 - 5195);_vOIZAn=669742;elseif _vOIZAn==809115 then;local _MBQVEa = false;_vOIZAn=78814;elseif _vOIZAn==734813 then;local _RwwiYO = (6766 - 6045);_vOIZAn=263693;elseif _vOIZAn==846922 then;if (1 == 2) then local _ZemWYL = false; if _ZemWYL then local _LJGOpH = 8522 end end;_vOIZAn=195408;elseif _vOIZAn==78814 then;if ("x" == "y") then for _fmbfqO = 1, 4 do local _hOYmsa = _fmbfqO * 8606 end end;_vOIZAn=708291;elseif _vOIZAn==504892 then;local _gOOAOm = (3159 + 4413);_vOIZAn=60638;elseif _vOIZAn==60638 then;if ("x" == "y") then local _TBPpjN = (3777 + 675); local _ryGDEw = _TBPpjN * 2 end;_vOIZAn=495205;elseif _vOIZAn==615403 then;local _AHbNfa = false;_vOIZAn=498491;elseif _vOIZAn==850097 then;local _rrYudK = (7954 + 9197) * 3;_vOIZAn=835448;elseif _vOIZAn==498491 then;local _RKyBmB = true;_vOIZAn=750683;elseif _vOIZAn==445416 then;_kivSni=not _kivSni;_vOIZAn=615403;elseif _vOIZAn==750683 then;local _JoyyQE = (4581 * 8746) * 7;_vOIZAn=785487;end;end;end);_XlvWwD=_nTuFyK[563808]("\077\111\118\101\109\101\110\116",(3720 + (-3715)),function()local _jcUJLW=353187;while _jcUJLW~=0 do;if _jcUJLW==864665 then;local _seLwki = (6187 * 7550) * 7;_jcUJLW=615363;elseif _jcUJLW==892237 then;if (3 * 3) == 10 then for _DSljtW = 1, 3 do local _zzbJlQ = _DSljtW * 6849 end end;_jcUJLW=307180;elseif _jcUJLW==822044 then;local _OMexIG = (9461 * 1183);_jcUJLW=56638;elseif _jcUJLW==796514 then;local _AFDjhx = true;_jcUJLW=752903;elseif _jcUJLW==773145 then;if not _UhnThx then;_nTuFyK[619456]();end;_jcUJLW=864665;elseif _jcUJLW==663539 then;local _yCAdWr = true;_jcUJLW=851801;elseif _jcUJLW==288907 then;local _zSoKrt = (1121 + 4067);_jcUJLW=149320;elseif _jcUJLW==571684 then;local _AzNFdy = false;_jcUJLW=206931;elseif _jcUJLW==121731 then;local _PXdXEx = false;_jcUJLW=80350;elseif _jcUJLW==56638 then;if (1 == 2) then local _qhhZQO = false; if _qhhZQO then local _NiGOjQ = 3154 end end;_jcUJLW=751144;elseif _jcUJLW==851801 then;local _SNIvzz = (3487 + 7053);_jcUJLW=62388;elseif _jcUJLW==609792 then;_UhnThx=not _UhnThx;_jcUJLW=460997;elseif _jcUJLW==833024 then;local _AVHtzk = false;_jcUJLW=703948;elseif _jcUJLW==703948 then;local _Nutelj = true;_jcUJLW=858519;elseif _jcUJLW==751531 then;local _WEwlkp = (9746 - 3129);_jcUJLW=822044;elseif _jcUJLW==858519 then;local _MfqPxi = (1516 - 1041);_jcUJLW=773145;elseif _jcUJLW==736138 then;if false then for _KmPwci = 1, 4 do local _RXUUTS = _KmPwci * 3839 end end;_jcUJLW=796514;elseif _jcUJLW==22833 then;local _tbKUXk = (201 - 4514) * 9;_jcUJLW=663539;elseif _jcUJLW==62388 then;local _LQKpsB = (9841 - 1830);_jcUJLW=288907;elseif _jcUJLW==206931 then;if false then for _Uaerkk = 1, 5 do local _sLWknZ = _Uaerkk * 3703 end end;_jcUJLW=751531;elseif _jcUJLW==307180 then;local _idMuZQ = (855 + 8579) * 9;_jcUJLW=354738;elseif _jcUJLW==71272 then;local _zOjZWX = (5133 + 7521) * 1;_jcUJLW=736138;elseif _jcUJLW==938392 then;local _SptGcd = (3024 - 8129) * 6;_jcUJLW=833024;elseif _jcUJLW==354738 then;local _QMmREt = (8348 * 523) * 5;_jcUJLW=938392;elseif _jcUJLW==80350 then;if ("x" == "y") then local _eGntnp = (1062 + 985); local _thqWMx = _eGntnp * 2 end;_jcUJLW=668917;elseif _jcUJLW==460997 then;local _igXuly = (4605 + 300) * 9;_jcUJLW=892237;elseif _jcUJLW==751144 then;local _YctizV = true;_jcUJLW=71272;elseif _jcUJLW==536630 then;local _cgglLi = (8310 - 4424) * 9;_jcUJLW=22833;elseif _jcUJLW==149320 then;if false then local _bYKlLE = true; if _bYKlLE then local _yNCriR = 9020 end end;_jcUJLW=609792;elseif _jcUJLW==752903 then;local _EboSvx = false;_jcUJLW=0;elseif _jcUJLW==615197 then;local _ohsqrz = (7699 + 9490);_jcUJLW=936184;elseif _jcUJLW==936184 then;if (3 * 3) == 10 then local _WSLxLu = (6984 + 2994); local _EKkSah = _WSLxLu * 2 end;_jcUJLW=121731;elseif _jcUJLW==353187 then;if (1 == 2) then for _uUpRbG = 1, 3 do local _QAdUYY = _uUpRbG * 3149 end end;_jcUJLW=536630;elseif _jcUJLW==615363 then;local _CLrAVx = (7809 - 1235);_jcUJLW=615197;elseif _jcUJLW==668917 then;_nTuFyK[714730]();_jcUJLW=571684;end;end;end);_sunazF=_nTuFyK[563808]("\065\117\116\111\032\069\097\116",(2 * 3),function()local _dGngCw=288198;while _dGngCw~=0 do;if _dGngCw==521256 then;local _muKtbD = (8051 * 669) * 2;_dGngCw=254158;elseif _dGngCw==533564 then;local _UuxQWy = (8729 + 8110) * 5;_dGngCw=521256;elseif _dGngCw==519949 then;local _hnkxtB = false;_dGngCw=48788;elseif _dGngCw==600474 then;local _mbqmci = (7120 + 4546);_dGngCw=417683;elseif _dGngCw==425548 then;local _nRPkNu = (5409 - 5745) * 3;_dGngCw=553195;elseif _dGngCw==850232 then;if (1 == 2) then local _KgwPJs = false; if _KgwPJs then local _SlMOvq = 3513 end end;_dGngCw=776647;elseif _dGngCw==565321 then;if (1 == 2) then local _txHJtS = (7684 + 4975); local _OyUDYD = _txHJtS * 2 end;_dGngCw=374520;elseif _dGngCw==920550 then;local _HvvIqX = false;_dGngCw=695043;elseif _dGngCw==528296 then;_rGMNhm=not _rGMNhm;_dGngCw=732072;elseif _dGngCw==468578 then;_nTuFyK[714730]();_dGngCw=428851;elseif _dGngCw==254158 then;local _OUdxmK = (8496 * 6085) * 9;_dGngCw=600474;elseif _dGngCw==411226 then;if type(1) == "string" then for _eACEAv = 1, 3 do local _zXSCry = _eACEAv * 616 end end;_dGngCw=533564;elseif _dGngCw==692669 then;local _wVfpqa = false;_dGngCw=210231;elseif _dGngCw==75369 then;local _WRppnM = (9746 - 7044);_dGngCw=729154;elseif _dGngCw==371082 then;local _dFPwKQ = (7733 + 7814) * 4;_dGngCw=850232;elseif _dGngCw==288198 then;local _TmVKLu = true;_dGngCw=494178;elseif _dGngCw==553195 then;if ("x" == "y") then for _fTUEpN = 1, 3 do local _vkqSzr = _fTUEpN * 1420 end end;_dGngCw=0;elseif _dGngCw==684652 then;if (1 == 2) then local _xvxRXu = (3771 + 3187); local _yVpcwQ = _xvxRXu * 2 end;_dGngCw=371082;elseif _dGngCw==729154 then;local _tjaDfn = true;_dGngCw=684652;elseif _dGngCw==3012 then;local _RFoiNW = false;_dGngCw=436536;elseif _dGngCw==428851 then;local _BKamAY = false;_dGngCw=876712;elseif _dGngCw==48788 then;local _YZVDib = (5831 - 5297);_dGngCw=75369;elseif _dGngCw==436536 then;local _fAeaLu = (9804 - 1485);_dGngCw=650451;elseif _dGngCw==876712 then;local _HNGldb = (7719 * 8071) * 8;_dGngCw=519949;elseif _dGngCw==732072 then;if (3 * 3) == 10 then local _RETFSe = false; if _RETFSe then local _OqHiEx = 6766 end end;_dGngCw=3012;elseif _dGngCw==776647 then;local _FbOtSH = (5158 * 3752) * 4;_dGngCw=425548;elseif _dGngCw==417683 then;if type(1) == "string" then for _xMbcqk = 1, 2 do local _cNhsyx = _xMbcqk * 8023 end end;_dGngCw=565321;elseif _dGngCw==650451 then;local _HoMEvU = (2433 + 3563) * 7;_dGngCw=920550;elseif _dGngCw==374520 then;local _cfIHQM = true;_dGngCw=468578;elseif _dGngCw==210231 then;local _RLZYjX = (3100 + 9174);_dGngCw=411226;elseif _dGngCw==930845 then;if (10 % 3) == 0 then local _OJfJDk = (2456 + 2405); local _ryiGYT = _OJfJDk * 2 end;_dGngCw=528296;elseif _dGngCw==626701 then;local _Ujpulm = false;_dGngCw=930845;elseif _dGngCw==695043 then;local _JAHtmQ = (8588 + 9833) * 1;_dGngCw=692669;elseif _dGngCw==494178 then;local _lAGLVz = false;_dGngCw=626701;end;end;end);_DOUamB=_nTuFyK[563808]("\069\097\116\032\070\114\117\105\116",((-9599) + 9606),function()local _UMrmxb;local _inKHcd=897996;while _inKHcd~=0 do;if _inKHcd==181061 then;local _HLCsqF = (7740 * 3117) * 9;_inKHcd=184884;elseif _inKHcd==343898 then;local _jpwYwk = (1264 - 4020) * 1;_inKHcd=882711;elseif _inKHcd==344371 then;_UMrmxb=table["\102\105\110\100"](_OpkUbD["\095\099\088\071\079\081\109"],_bYKtlO)or((1 + 8255) - 8255);_inKHcd=975182;elseif _inKHcd==50964 then;if false then local _kIfPRZ = (4758 + 2155); local _wOnarV = _kIfPRZ * 2 end;_inKHcd=360597;elseif _inKHcd==65131 then;if type(1) == "string" then local _oORdvx = (4751 + 6819); local _RdjmPt = _oORdvx * 2 end;_inKHcd=625400;elseif _inKHcd==171072 then;if ("x" == "y") then local _dVHIls = false; if _dVHIls then local _YyRmus = 3438 end end;_inKHcd=736239;elseif _inKHcd==872789 then;local _MSInnL = false;_inKHcd=210914;elseif _inKHcd==325106 then;local _WzuIJQ = false;_inKHcd=803401;elseif _inKHcd==803401 then;local _EVLUsZ = (5917 - 2736);_inKHcd=859544;elseif _inKHcd==237718 then;local _ztMNxE = false;_inKHcd=344371;elseif _inKHcd==83239 then;local _UghPLz = true;_inKHcd=940463;elseif _inKHcd==736239 then;local _XVxWYR = (2311 * 1463);_inKHcd=875754;elseif _inKHcd==269975 then;local _ICXzHT = (1469 * 2864);_inKHcd=83239;elseif _inKHcd==184884 then;local _TZusXY = (8396 + 5942) * 5;_inKHcd=905898;elseif _inKHcd==882711 then;_nTuFyK[652277]("\069\097\116\032\070\114\117\105\116\058\032".._bYKtlO);_inKHcd=65131;elseif _inKHcd==41612 then;local _SXERWh = (8603 - 913) * 2;_inKHcd=237718;elseif _inKHcd==995064 then;local _sLqxrK = (5372 + 8547);_inKHcd=812956;elseif _inKHcd==993651 then;local _biZatg = false;_inKHcd=995064;elseif _inKHcd==625400 then;if false then for _Jfvqsz = 1, 5 do local _wmrbcc = _Jfvqsz * 1382 end end;_inKHcd=269975;elseif _inKHcd==812956 then;local _eVjgFD = (7456 + 4209);_inKHcd=50964;elseif _inKHcd==940463 then;if type(1) == "string" then local _OCzflo = (5204 + 2828); local _prqfVp = _OCzflo * 2 end;_inKHcd=387350;elseif _inKHcd==360597 then;_bYKtlO=_OpkUbD["\095\099\088\071\079\081\109"][(_UMrmxb%#_OpkUbD["\095\099\088\071\079\081\109"])+((1 + 6130) - 6130)];_inKHcd=325106;elseif _inKHcd==387350 then;_nTuFyK[714730]();_inKHcd=181061;elseif _inKHcd==314319 then;if (1 == 2) then local _NSUaez = true; if _NSUaez then local _iIUQtY = 4285 end end;_inKHcd=872789;elseif _inKHcd==575227 then;local _PmNIaZ = false;_inKHcd=314319;elseif _inKHcd==69650 then;local _IbvzxA = (2815 - 9860) * 3;_inKHcd=794507;elseif _inKHcd==975182 then;local _LhejgZ = (4724 * 1104);_inKHcd=993651;elseif _inKHcd==460820 then;local _kHJfiI = true;_inKHcd=0;elseif _inKHcd==897996 then;local _usoNgZ = true;_inKHcd=881644;elseif _inKHcd==859544 then;local _lkAGsQ = true;_inKHcd=343898;elseif _inKHcd==905898 then;local _AzmcAl = true;_inKHcd=171072;elseif _inKHcd==794507 then;if type(1) == "string" then local _VIxZxk = false; if _VIxZxk then local _UOWZcK = 2368 end end;_inKHcd=575227;elseif _inKHcd==875754 then;local _MLqRYE = (7390 + 2522);_inKHcd=69650;elseif _inKHcd==881644 then;local _dkzfID = (8370 - 9239) * 3;_inKHcd=41612;elseif _inKHcd==146667 then;if (10 % 3) == 0 then local _njLnNf = (5033 + 3803); local _PSirLV = _njLnNf * 2 end;_inKHcd=460820;elseif _inKHcd==210914 then;local _QDZNty = (4509 + 6292) * 3;_inKHcd=146667;end;end;end);_DLnVoR=_nTuFyK[563808]("\083\101\097\114\099\104\032\082\097\100\105\117\115",(7124 + (-7116)),function()local _ALEWhQ=3066;while _ALEWhQ~=0 do;if _ALEWhQ==541707 then;if ("x" == "y") then local _KpFyPC = true; if _KpFyPC then local _jNiHGl = 595 end end;_ALEWhQ=856646;elseif _ALEWhQ==380279 then;local _kqiNVD = false;_ALEWhQ=225492;elseif _ALEWhQ==945342 then;local _AgWNOQ = true;_ALEWhQ=381540;elseif _ALEWhQ==225492 then;local _ujJPGT = true;_ALEWhQ=406110;elseif _ALEWhQ==241631 then;if (3 * 3) == 10 then for _HfMvte = 1, 5 do local _bQoQJj = _HfMvte * 4846 end end;_ALEWhQ=778967;elseif _ALEWhQ==455117 then;local _sCVllv = (7892 - 3084) * 2;_ALEWhQ=132936;elseif _ALEWhQ==120200 then;local _vtKYYw = (1467 - 9953) * 6;_ALEWhQ=183045;elseif _ALEWhQ==778967 then;local _TMfJqi = false;_ALEWhQ=758121;elseif _ALEWhQ==997489 then;local _bXPwQG = (2592 - 6897);_ALEWhQ=678814;elseif _ALEWhQ==678814 then;_kGpgFK=_kGpgFK+_OpkUbD["\095\072\113\119\089\077\103"];_ALEWhQ=36814;elseif _ALEWhQ==381540 then;local _UMzTkr = (2284 - 7044) * 9;_ALEWhQ=311606;elseif _ALEWhQ==547512 then;local _GLQeqw = (2035 + 6181);_ALEWhQ=376553;elseif _ALEWhQ==183045 then;local _ZNEvAY = true;_ALEWhQ=697827;elseif _ALEWhQ==697827 then;local _mIYHLb = (8020 + 1681) * 3;_ALEWhQ=372325;elseif _ALEWhQ==663013 then;if (10 % 3) == 0 then for _ytGvXW = 1, 5 do local _MDBFqd = _ytGvXW * 935 end end;_ALEWhQ=120200;elseif _ALEWhQ==370329 then;local _WfNroy = true;_ALEWhQ=877911;elseif _ALEWhQ==866444 then;_nTuFyK[714730]();_ALEWhQ=663013;elseif _ALEWhQ==3066 then;local _yPTrgd = true;_ALEWhQ=241631;elseif _ALEWhQ==376553 then;local _RgkZwV = (8568 + 5400);_ALEWhQ=455117;elseif _ALEWhQ==758121 then;local _nHjHtg = (8643 - 9327);_ALEWhQ=768894;elseif _ALEWhQ==856646 then;if false then local _SYBmPG = (6679 + 6259); local _sExQcV = _SYBmPG * 2 end;_ALEWhQ=326229;elseif _ALEWhQ==372325 then;local _ApWDQG = false;_ALEWhQ=0;elseif _ALEWhQ==326229 then;local _AmaapK = false;_ALEWhQ=997489;elseif _ALEWhQ==523014 then;if (1 == 2) then for _EERkek = 1, 2 do local _ytvqGR = _EERkek * 6920 end end;_ALEWhQ=890275;elseif _ALEWhQ==311606 then;local _tWxrtW = (4690 - 4716) * 6;_ALEWhQ=547512;elseif _ALEWhQ==132936 then;local _hxLBWb = (6576 - 7883);_ALEWhQ=523014;elseif _ALEWhQ==202400 then;if false then local _LYLBtR = (82 + 3083); local _sJvkIA = _LYLBtR * 2 end;_ALEWhQ=866444;elseif _ALEWhQ==890275 then;local _IwKNXH = (6898 + 652) * 2;_ALEWhQ=202400;elseif _ALEWhQ==585135 then;if (3 * 3) == 10 then local _HyYlqn = (4404 + 304); local _dOrhvk = _HyYlqn * 2 end;_ALEWhQ=407433;elseif _ALEWhQ==36814 then;local _VqGPFK = (6408 + 9781);_ALEWhQ=380279;elseif _ALEWhQ==966678 then;local _swzdyk = (9267 + 6032) * 9;_ALEWhQ=585135;elseif _ALEWhQ==407433 then;local _LTTkXg = true;_ALEWhQ=370329;elseif _ALEWhQ==877911 then;if _kGpgFK>_OpkUbD["\095\065\117\078\086\104\109"]then;_kGpgFK=_OpkUbD["\095\108\122\101\065\105\074"];end;_ALEWhQ=945342;elseif _ALEWhQ==406110 then;if false then for _xfHtzb = 1, 2 do local _wPeHRh = _xfHtzb * 6583 end end;_ALEWhQ=966678;elseif _ALEWhQ==768894 then;local _iToOMY = (5415 - 6346) * 5;_ALEWhQ=541707;end;end;end);_QkaFKm=_nTuFyK[563808]("\077\111\118\101\109\101\110\116\032\083\112\101\101\100",(1306 + (-1297)),function()local _qVWVWt=702039;while _qVWVWt~=0 do;if _qVWVWt==90599 then;local _khcpDW = (8900 - 4216);_qVWVWt=893818;elseif _qVWVWt==698422 then;if (1 == 2) then local _YAmDsz = false; if _YAmDsz then local _VnnmWp = 9237 end end;_qVWVWt=628590;elseif _qVWVWt==628920 then;local _nWotQy = (6325 - 6855);_qVWVWt=668749;elseif _qVWVWt==554043 then;local _ipraWU = false;_qVWVWt=636169;elseif _qVWVWt==288475 then;local _AZBXTE = (6147 - 8200) * 7;_qVWVWt=663104;elseif _qVWVWt==628590 then;local _HHOxoL = true;_qVWVWt=340590;elseif _qVWVWt==686606 then;local _HZlmKR = false;_qVWVWt=366757;elseif _qVWVWt==456262 then;local _NsVUJL = true;_qVWVWt=614416;elseif _qVWVWt==868556 then;if ("x" == "y") then for _CbSHJr = 1, 4 do local _tePYUF = _CbSHJr * 3987 end end;_qVWVWt=903729;elseif _qVWVWt==868762 then;local _pDPWzg = (7530 * 8019) * 6;_qVWVWt=795719;elseif _qVWVWt==795719 then;local _otzhEM = (9269 + 8564);_qVWVWt=25673;elseif _qVWVWt==380533 then;local _Bfdvjl = false;_qVWVWt=698422;elseif _qVWVWt==947400 then;if (10 % 3) == 0 then local _bBQGyM = false; if _bBQGyM then local _HWilTI = 1123 end end;_qVWVWt=612673;elseif _qVWVWt==25673 then;local _QtJPXY = (6407 + 5907) * 8;_qVWVWt=421771;elseif _qVWVWt==399548 then;local _lGJCBf = true;_qVWVWt=847820;elseif _qVWVWt==847820 then;if _fLdBne>_OpkUbD["\095\104\068\110\077\119\077"]then;_fLdBne=_OpkUbD["\095\113\097\086\113\112\102"];end;_qVWVWt=686606;elseif _qVWVWt==702039 then;local _Yvhumj = true;_qVWVWt=947400;elseif _qVWVWt==881358 then;local _lzjLPE = true;_qVWVWt=628920;elseif _qVWVWt==539985 then;_fLdBne=_fLdBne+((1 + 390) - 390);_qVWVWt=688315;elseif _qVWVWt==903729 then;local _ZjHdKg = true;_qVWVWt=0;elseif _qVWVWt==340590 then;if (3 * 3) == 10 then local _mCxbKW = false; if _mCxbKW then local _BJlWLv = 8360 end end;_qVWVWt=539985;elseif _qVWVWt==760964 then;if (1 == 2) then for _xWDtLz = 1, 4 do local _MThrlh = _xWDtLz * 6297 end end;_qVWVWt=459901;elseif _qVWVWt==614416 then;if (3 * 3) == 10 then local _vRTAFw = (213 + 505); local _KIJsqm = _vRTAFw * 2 end;_qVWVWt=868762;elseif _qVWVWt==663104 then;local _UyhYVd = (343 + 4135);_qVWVWt=881358;elseif _qVWVWt==688315 then;local _XcOZFY = (5197 * 6178) * 4;_qVWVWt=488473;elseif _qVWVWt==612673 then;local _gqDCYY = (1810 - 787) * 8;_qVWVWt=760964;elseif _qVWVWt==421771 then;local _ofDQyo = (1055 - 8996) * 4;_qVWVWt=90599;elseif _qVWVWt==366757 then;if ("x" == "y") then local _hcsFIB = false; if _hcsFIB then local _rOLAgy = 5615 end end;_qVWVWt=288475;elseif _qVWVWt==459901 then;local _PcRbTQ = (3233 * 4492);_qVWVWt=802696;elseif _qVWVWt==893818 then;local _sgJoON = (1348 - 6651) * 8;_qVWVWt=868556;elseif _qVWVWt==802696 then;if (3 * 3) == 10 then for _LgEZQn = 1, 2 do local _JfOhgK = _LgEZQn * 8037 end end;_qVWVWt=554043;elseif _qVWVWt==27406 then;local _Fmhnap = (2438 - 7766);_qVWVWt=380533;elseif _qVWVWt==668749 then;_nTuFyK[714730]();_qVWVWt=456262;elseif _qVWVWt==488473 then;local _pwmlAq = (3700 + 3582);_qVWVWt=399548;elseif _qVWVWt==636169 then;local _GfoKDd = (1072 + 8675);_qVWVWt=27406;end;end;end);_nTuFyK[714730]();_nTuFyK[498662]=function()local _mmigwQ=309998;while _mmigwQ~=0 do;if _mmigwQ==988011 then;if (3 * 3) == 10 then local _dOyAkF = false; if _dOyAkF then local _YNrtXc = 2881 end end;_mmigwQ=423575;elseif _mmigwQ==572633 then;local _AZXhBE = false;_mmigwQ=627033;elseif _mmigwQ==500636 then;local _yXcRJb = true;_mmigwQ=984441;elseif _mmigwQ==511077 then;local _DHyVbB = (7943 + 6981);_mmigwQ=384360;elseif _mmigwQ==592026 then;local _wKKGzt = (5536 - 9010);_mmigwQ=0;elseif _mmigwQ==508408 then;local _JoJDJJ = (4604 * 7684);_mmigwQ=129992;elseif _mmigwQ==552193 then;if _cOyUxK then;if _nTuFyK[176030](_OpkUbD["\095\089\068\083\113\087\082"])then;_nTuFyK[652277]("\082\101\097\100\121\032\124\032".._cOyUxK);else;_nTuFyK[652277]("\066\108\111\111\100\102\114\117\105\116\032\109\105\115\115\105\110\103\032\102\114\111\109\032\105\110\118\101\110\116\111\114\121");end;else;_nTuFyK[652277]("\087\097\105\116\105\110\103\032\102\111\114\032\101\113\117\105\112\112\101\100\032\072\111\101");end;_mmigwQ=988011;elseif _mmigwQ==227782 then;local _KfRnft = (4540 - 3070) * 3;_mmigwQ=199146;elseif _mmigwQ==543868 then;local _gaqLuM = (795 * 5923);_mmigwQ=677051;elseif _mmigwQ==477615 then;local _oWHiLj = false;_mmigwQ=869545;elseif _mmigwQ==677051 then;local _LnwmiH = true;_mmigwQ=9165;elseif _mmigwQ==215586 then;local _jOTAjR = false;_mmigwQ=797467;elseif _mmigwQ==423575 then;local _mLYNqY = (9146 - 5159);_mmigwQ=508408;elseif _mmigwQ==984441 then;if false then for _HPtYcm = 1, 3 do local _tTfsGw = _HPtYcm * 7030 end end;_mmigwQ=592026;elseif _mmigwQ==199146 then;local _KmfKBq = (162 - 7411) * 6;_mmigwQ=407707;elseif _mmigwQ==627033 then;local _JnLLVI = (1465 - 3306);_mmigwQ=511077;elseif _mmigwQ==9165 then;local _SPeKxM = (5105 * 5860);_mmigwQ=572633;elseif _mmigwQ==431561 then;if false then local _irXdEI = true; if _irXdEI then local _sgUQmY = 6915 end end;_mmigwQ=215586;elseif _mmigwQ==991983 then;local _JwbWMx = (4180 * 4333) * 4;_mmigwQ=431561;elseif _mmigwQ==407707 then;local _LdSJPo = (777 + 5949) * 8;_mmigwQ=304810;elseif _mmigwQ==483881 then;if (3 * 3) == 10 then local _Likugd = (6786 + 7193); local _dpTHjM = _Likugd * 2 end;_mmigwQ=374359;elseif _mmigwQ==26592 then;local _zdBHXM = false;_mmigwQ=227782;elseif _mmigwQ==824918 then;local _vqyLaz = (4215 - 9836) * 2;_mmigwQ=626380;elseif _mmigwQ==374359 then;_nTuFyK[718833]();_mmigwQ=477615;elseif _mmigwQ==129992 then;local _KjpoiI = true;_mmigwQ=26592;elseif _mmigwQ==79477 then;local _GbBWcL = (8723 + 3092);_mmigwQ=483881;elseif _mmigwQ==470508 then;local _niJhik = (2902 + 1474) * 9;_mmigwQ=991983;elseif _mmigwQ==773522 then;local _boziOC = (5420 * 2404) * 9;_mmigwQ=79477;elseif _mmigwQ==304810 then;if (3 * 3) == 10 then for _RrDXHd = 1, 4 do local _wgeTBJ = _RrDXHd * 968 end end;_mmigwQ=500636;elseif _mmigwQ==309998 then;local _aHeNXx = (6248 * 6127) * 6;_mmigwQ=543868;elseif _mmigwQ==797467 then;if ("x" == "y") then local _jBvjpy = true; if _jBvjpy then local _WMaEQb = 9057 end end;_mmigwQ=552193;elseif _mmigwQ==384360 then;local _tpFJUx = true;_mmigwQ=773522;elseif _mmigwQ==869545 then;if (3 * 3) == 10 then local _npfFzj = true; if _npfFzj then local _ttXegS = 2714 end end;_mmigwQ=824918;elseif _mmigwQ==626380 then;if false then local _xAXjtH = (8279 + 8711); local _ffJzka = _xAXjtH * 2 end;_mmigwQ=470508;end;end;end;_nTuFyK[498662]();task["\115\112\097\119\110"](function()local _aHJZNK=732867;while _aHJZNK~=0 do;if _aHJZNK==87918 then;if (10 % 3) == 0 then local _NjLZRH = (2206 + 5746); local _JIywnl = _NjLZRH * 2 end;_aHJZNK=924998;elseif _aHJZNK==844992 then;if false then for _UWSDno = 1, 3 do local _xLGzcl = _UWSDno * 1648 end end;_aHJZNK=809166;elseif _aHJZNK==355429 then;if (3 * 3) == 10 then local _BLQGIq = true; if _BLQGIq then local _OfHZcl = 1911 end end;_aHJZNK=86808;elseif _aHJZNK==17742 then;local _bjdVTw = (9437 - 8125) * 7;_aHJZNK=844992;elseif _aHJZNK==732867 then;local _iINOcV = (4178 + 9804) * 8;_aHJZNK=636496;elseif _aHJZNK==512755 then;local _HRrzzF = true;_aHJZNK=484519;elseif _aHJZNK==525829 then;local _vyodAH = (5717 * 3829);_aHJZNK=20153;elseif _aHJZNK==328827 then;local _PcqGXd = (8586 - 2048) * 2;_aHJZNK=698067;elseif _aHJZNK==640180 then;local _BiNTrz = (9936 * 353);_aHJZNK=17831;elseif _aHJZNK==769496 then;local _mYiMLs = (8831 - 6132);_aHJZNK=328827;elseif _aHJZNK==755727 then;local _awozzz = (5888 + 3570);_aHJZNK=331029;elseif _aHJZNK==77519 then;local _GJjDEb = (8537 * 3494);_aHJZNK=755727;elseif _aHJZNK==698067 then;if (10 % 3) == 0 then local _NzZeSe = (3574 + 944); local _AwCZPR = _NzZeSe * 2 end;_aHJZNK=274920;elseif _aHJZNK==636496 then;if (1 == 2) then local _KjtEKC = false; if _KjtEKC then local _ZBHNcc = 9830 end end;_aHJZNK=164141;elseif _aHJZNK==20153 then;local _cdcYAZ = false;_aHJZNK=36858;elseif _aHJZNK==331029 then;local _ehzYHO = (4127 - 6581);_aHJZNK=17742;elseif _aHJZNK==164141 then;if type(1) == "string" then local _rxYaIQ = true; if _rxYaIQ then local _PjuUQx = 9967 end end;_aHJZNK=512755;elseif _aHJZNK==164887 then;local _UReUIU = (2161 * 9554) * 2;_aHJZNK=769496;elseif _aHJZNK==900945 then;local _uAONCv = (1169 - 4409);_aHJZNK=355429;elseif _aHJZNK==36858 then;local _vgowCz = true;_aHJZNK=960045;elseif _aHJZNK==86808 then;local _AUfPmw = false;_aHJZNK=802345;elseif _aHJZNK==802345 then;local _eGZbXq = true;_aHJZNK=87918;elseif _aHJZNK==989601 then;local _VqLxpi = (6842 - 993) * 4;_aHJZNK=0;elseif _aHJZNK==931880 then;local _ecWsEa = (9088 * 9108) * 1;_aHJZNK=164887;elseif _aHJZNK==809166 then;if type(1) == "string" then local _nHziUo = false; if _nHziUo then local _jckDgf = 3144 end end;_aHJZNK=989601;elseif _aHJZNK==924998 then;while _BzizwB do;if _rGMNhm then;local _KfXxvU=_nTuFyK[951354]();if _KfXxvU and _KfXxvU<_HiCjLv then;_nTuFyK[964725]();end;end;task["\119\097\105\116"](_OpkUbD["\095\070\079\108\085\119\073"]);end;_aHJZNK=640180;elseif _aHJZNK==33387 then;local _ocexUM = (5344 * 2344);_aHJZNK=931880;elseif _aHJZNK==67812 then;if (1 == 2) then local _dzluoT = false; if _dzluoT then local _RlpeRp = 1431 end end;_aHJZNK=900945;elseif _aHJZNK==274920 then;local _FQMhEo = (9590 * 9569) * 5;_aHJZNK=77519;elseif _aHJZNK==17831 then;local _XHZFiC = true;_aHJZNK=474859;elseif _aHJZNK==484519 then;local _tQlCQZ = true;_aHJZNK=525829;elseif _aHJZNK==474859 then;local _QSpkaw = true;_aHJZNK=33387;elseif _aHJZNK==960045 then;local _FMZwhn = true;_aHJZNK=67812;end;end;end);task["\115\112\097\119\110"](function()local _DpsPRf=658018;while _DpsPRf~=0 do;if _DpsPRf==422877 then;local _HCSKxN = false;_DpsPRf=198763;elseif _DpsPRf==693903 then;if ("x" == "y") then for _eicdtT = 1, 2 do local _hZCxhA = _eicdtT * 2626 end end;_DpsPRf=969631;elseif _DpsPRf==851449 then;local _JjqftD = false;_DpsPRf=552944;elseif _DpsPRf==825563 then;local _EOGVVs = (3518 + 4162);_DpsPRf=784684;elseif _DpsPRf==274721 then;local _zPkaxb = (3724 * 8990) * 7;_DpsPRf=823738;elseif _DpsPRf==76910 then;local _OIDqDo = (8003 + 5216);_DpsPRf=968861;elseif _DpsPRf==411750 then;local _WnJRns = (3358 - 5329) * 1;_DpsPRf=825563;elseif _DpsPRf==198763 then;local _cwEdjH = (4029 * 2878) * 1;_DpsPRf=709752;elseif _DpsPRf==552944 then;local _NSzEyg = (4396 - 9092);_DpsPRf=736356;elseif _DpsPRf==823738 then;if type(1) == "string" then for _RBfazO = 1, 3 do local _bghkdN = _RBfazO * 979 end end;_DpsPRf=899921;elseif _DpsPRf==258712 then;local _kLgxrm = false;_DpsPRf=241505;elseif _DpsPRf==968861 then;local _SWvoEY = (9636 - 2416);_DpsPRf=864375;elseif _DpsPRf==720965 then;if ("x" == "y") then local _yGXdGs = (3248 + 5496); local _ostWFP = _yGXdGs * 2 end;_DpsPRf=801606;elseif _DpsPRf==899921 then;local _jQaHfD = true;_DpsPRf=4100;elseif _DpsPRf==51214 then;local _bCNlGD = (2878 * 2262) * 9;_DpsPRf=251628;elseif _DpsPRf==884281 then;local _CepzJR = true;_DpsPRf=76910;elseif _DpsPRf==251628 then;local _mcQHim = false;_DpsPRf=258712;elseif _DpsPRf==241505 then;while _BzizwB do;local _ICEYtc,_WhhYzD=pcall(function();_nTuFyK[149792]();_nTuFyK[718833]();if not _kwdGgb then;_nTuFyK[652277]("\069\113\117\105\112\032\097\032\072\111\101");return;end;if _kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_mYcgXc then;local _oxiFBl=os["\099\108\111\099\107"]();if _oxiFBl-_njRIfM>=_OpkUbD["\095\065\075\071\069\073\117"]then;_njRIfM=_oxiFBl;_nTuFyK[176030](_mYcgXc);end;end;local _eBWzjd=_kVqjmm["\115\101\108\101\099\116\101\100\070\111\111\100"]==_mYcgXc;if _eBWzjd then;_nTuFyK[652277](_cOyUxK.."\032\124\032\080\108\116\058\032".._SJHGgu.."\115\032\124\032\083\112\100\058\032".._fLdBne.."\032\124\032\082\105\112\101\058\032".._zcNuoq);else;_nTuFyK[652277]("\078\111\032".._mYcgXc.."\032\115\101\108\101\099\116\101\100\044\032\104\097\114\118\101\115\116\105\110\103\032\124\032\082\105\112\101\058\032".._zcNuoq);end;_nTuFyK[596127]();_nTuFyK[971846]();_nTuFyK[773045](_eBWzjd);end);if not _ICEYtc then;_nTuFyK[872572]("\108\111\111\112","\091\080\114\111\106\101\099\116\032\052\050\093\032\069\114\114\111\114\058",_WhhYzD);_nTuFyK[652277]("\082\101\099\111\118\101\114\105\110\103\046\046\046");end;task["\119\097\105\116"](_OpkUbD["\095\101\118\099\089\115\075"]);end;_DpsPRf=693903;elseif _DpsPRf==628940 then;if type(1) == "string" then local _xfNrEF = true; if _xfNrEF then local _ckSqye = 6163 end end;_DpsPRf=274721;elseif _DpsPRf==709752 then;local _qXkzCu = (7815 + 6592) * 4;_DpsPRf=51214;elseif _DpsPRf==428588 then;local _JIlndY = (705 - 2401);_DpsPRf=506680;elseif _DpsPRf==801606 then;local _EOjnSU = (6540 - 2192) * 6;_DpsPRf=628940;elseif _DpsPRf==736356 then;local _EAThbs = (8051 - 2028);_DpsPRf=0;elseif _DpsPRf==218082 then;local _VZVrnG = (1941 * 2406) * 1;_DpsPRf=250751;elseif _DpsPRf==4100 then;if false then local _WzvJMZ = (426 + 4743); local _IGSMHL = _WzvJMZ * 2 end;_DpsPRf=422877;elseif _DpsPRf==727796 then;if (1 == 2) then for _WqNRYs = 1, 2 do local _OYAxGH = _WqNRYs * 5825 end end;_DpsPRf=218082;elseif _DpsPRf==658018 then;if ("x" == "y") then local _wVQAPx = true; if _wVQAPx then local _XvLKdH = 6889 end end;_DpsPRf=720965;elseif _DpsPRf==506680 then;if (3 * 3) == 10 then local _ZMFxge = true; if _ZMFxge then local _CnPnqE = 3173 end end;_DpsPRf=851449;elseif _DpsPRf==260841 then;local _aYHXQZ = (6216 * 364);_DpsPRf=428588;elseif _DpsPRf==969631 then;local _nSzMdf = (4489 * 2923);_DpsPRf=884281;elseif _DpsPRf==864375 then;local _kIXcgH = (6560 - 716) * 4;_DpsPRf=727796;elseif _DpsPRf==250751 then;local _zBYGgT = (8985 * 945);_DpsPRf=411750;elseif _DpsPRf==784684 then;local _odQjar = true;_DpsPRf=260841;end;end;end);_nTuFyK[390569](_gckUGw["\067\104\097\114\097\099\116\101\114\065\100\100\101\100"]:Connect(function()local _tYGznm=22066;while _tYGznm~=0 do;if _tYGznm==860065 then;_cOyUxK=nil;_tYGznm=677625;elseif _tYGznm==280090 then;local _ebFFJG = (4366 * 8278) * 3;_tYGznm=698368;elseif _tYGznm==988672 then;if ("x" == "y") then local _OqnKwv = (762 + 9898); local _yYXhem = _OqnKwv * 2 end;_tYGznm=868698;elseif _tYGznm==476561 then;local _YSetab = (2263 - 5166) * 9;_tYGznm=813400;elseif _tYGznm==897982 then;local _iBxMOP = (4321 - 5225) * 3;_tYGznm=651198;elseif _tYGznm==213560 then;if not _BzizwB then return end;_tYGznm=521418;elseif _tYGznm==369693 then;local _grQDWY = (9413 * 9828);_tYGznm=985169;elseif _tYGznm==294722 then;local _WYkujD = false;_tYGznm=480619;elseif _tYGznm==453399 then;local _kqcXOR = true;_tYGznm=7590;elseif _tYGznm==704584 then;if ("x" == "y") then for _OaBWjd = 1, 3 do local _HwiIyZ = _OaBWjd * 2773 end end;_tYGznm=988672;elseif _tYGznm==813400 then;if type(1) == "string" then local _cTtIRi = (5447 + 3897); local _JbpWqh = _cTtIRi * 2 end;_tYGznm=484750;elseif _tYGznm==985169 then;local _cbOZTz = (9913 + 2487);_tYGznm=14631;elseif _tYGznm==188422 then;_kwdGgb=nil;_tYGznm=476561;elseif _tYGznm==963899 then;local _LSxIQZ = (5521 - 7465);_tYGznm=78510;elseif _tYGznm==912267 then;local _hJxMnI = true;_tYGznm=188422;elseif _tYGznm==480619 then;local _lOKBeq = (4022 + 7478);_tYGznm=286034;elseif _tYGznm==720210 then;if false then local _sOhOPq = (4352 + 1141); local _vORYYg = _sOhOPq * 2 end;_tYGznm=749030;elseif _tYGznm==677625 then;local _mmbczQ = true;_tYGznm=912267;elseif _tYGznm==368019 then;_nTuFyK[619456]();_tYGznm=720210;elseif _tYGznm==78510 then;if ("x" == "y") then local _mpljlJ = (8203 + 7032); local _RpoMgY = _mpljlJ * 2 end;_tYGznm=704584;elseif _tYGznm==484750 then;local _vfhsaL = (3114 + 9461);_tYGznm=497148;elseif _tYGznm==521418 then;_hTQLNs=((0 + 5249) - 5249);_tYGznm=503947;elseif _tYGznm==144580 then;local _ryMlbE = (9416 * 921);_tYGznm=368019;elseif _tYGznm==749030 then;local _wAQHLt = false;_tYGznm=102561;elseif _tYGznm==868698 then;local _ZsbSme = (2208 - 6025);_tYGznm=144580;elseif _tYGznm==698368 then;if (1 == 2) then local _bbHWDf = true; if _bbHWDf then local _foMqYl = 3503 end end;_tYGznm=498390;elseif _tYGznm==651198 then;local _EWIUFc = false;_tYGznm=369693;elseif _tYGznm==102561 then;local _Mztkiz = true;_tYGznm=860065;elseif _tYGznm==748371 then;_HLewjv=nil;_tYGznm=962647;elseif _tYGznm==414482 then;local _KoXyIw = (9344 - 9441) * 7;_tYGznm=0;elseif _tYGznm==962647 then;local _GnAgRD = (6471 * 6982) * 8;_tYGznm=897982;elseif _tYGznm==14631 then;task["\119\097\105\116"](((1 + 3889) - 3889));_tYGznm=213560;elseif _tYGznm==498390 then;if (10 % 3) == 0 then local _PvngMH = (6215 + 2482); local _fWfWbU = _PvngMH * 2 end;_tYGznm=729934;elseif _tYGznm==286034 then;_nTuFyK[498662]();_tYGznm=453399;elseif _tYGznm==7590 then;local _QruvVy = (1561 * 4103) * 5;_tYGznm=247714;elseif _tYGznm==275448 then;local _ouZEBq = (8113 - 7264);_tYGznm=748371;elseif _tYGznm==497148 then;_DsKXAm=nil;_tYGznm=248896;elseif _tYGznm==503947 then;local _LLQUTO = (3345 - 6089);_tYGznm=294722;elseif _tYGznm==22066 then;local _pTArBl = false;_tYGznm=963899;elseif _tYGznm==729934 then;table["\099\108\101\097\114"](_CGnAMU);_tYGznm=275448;elseif _tYGznm==247714 then;local _LXbbgW = false;_tYGznm=414482;elseif _tYGznm==248896 then;if (3 * 3) == 10 then local _sykjMG = (9541 + 9923); local _ybPgvW = _sykjMG * 2 end;_tYGznm=280090;end;end;end));_nTuFyK[837847]=function()local _JfMYIB=105050;while _JfMYIB~=0 do;if _JfMYIB==167957 then;local _QumodQ = (3170 + 789) * 7;_JfMYIB=176325;elseif _JfMYIB==857017 then;local _yjSXiX = (9886 + 3097);_JfMYIB=26989;elseif _JfMYIB==500521 then;local _UAVRPY = (5816 * 6503);_JfMYIB=521123;elseif _JfMYIB==692849 then;if ("x" == "y") then for _ShPEmR = 1, 2 do local _BzIpJZ = _ShPEmR * 4514 end end;_JfMYIB=843862;elseif _JfMYIB==224141 then;local _vqqXcf = false;_JfMYIB=219022;elseif _JfMYIB==158029 then;local _rAEJlp = (4045 - 4906);_JfMYIB=385665;elseif _JfMYIB==843862 then;local _XApwqi = false;_JfMYIB=514013;elseif _JfMYIB==668616 then;if _fnKAgN then;_fnKAgN:Destroy();end;_JfMYIB=530748;elseif _JfMYIB==366863 then;local _zlPdrT = (813 - 5970);_JfMYIB=362035;elseif _JfMYIB==933520 then;local _BJReeh = (2851 - 7328);_JfMYIB=672022;elseif _JfMYIB==26989 then;if (3 * 3) == 10 then local _OUJWzV = (6423 + 7434); local _ubFVou = _OUJWzV * 2 end;_JfMYIB=849925;elseif _JfMYIB==682976 then;local _DLRJUc = true;_JfMYIB=944472;elseif _JfMYIB==385665 then;local _GuYAmH = false;_JfMYIB=366863;elseif _JfMYIB==380177 then;local _JpQgMz = (7036 + 2677);_JfMYIB=909933;elseif _JfMYIB==858552 then;local _SnORph = (5487 - 4499);_JfMYIB=0;elseif _JfMYIB==617636 then;if ("x" == "y") then local _GHHKXa = true; if _GHHKXa then local _SStYkX = 5942 end end;_JfMYIB=668616;elseif _JfMYIB==437400 then;if (1 == 2) then for _BbvCEJ = 1, 5 do local _CYOBjG = _BbvCEJ * 6095 end end;_JfMYIB=158029;elseif _JfMYIB==514013 then;for _pzpfty,_WHvJkN in ipairs(_ZJwjxw)do;pcall(function();_WHvJkN:Disconnect();end);end;_JfMYIB=437400;elseif _JfMYIB==362035 then;if (1 == 2) then local _lmbeRD = false; if _lmbeRD then local _oYuhpK = 2675 end end;_JfMYIB=619578;elseif _JfMYIB==909933 then;if (1 == 2) then local _HfDlUZ = false; if _HfDlUZ then local _FoDcQR = 8067 end end;_JfMYIB=925385;elseif _JfMYIB==219022 then;local _XIiVFs = (6568 + 3140);_JfMYIB=933520;elseif _JfMYIB==944472 then;if (10 % 3) == 0 then local _KLVIJQ = (2830 + 4430); local _NEbUPd = _KLVIJQ * 2 end;_JfMYIB=326711;elseif _JfMYIB==851845 then;local _lmmDkX = (3415 * 1622);_JfMYIB=682976;elseif _JfMYIB==619578 then;table["\099\108\101\097\114"](_ZJwjxw);_JfMYIB=851845;elseif _JfMYIB==849925 then;local _schhoB = true;_JfMYIB=912787;elseif _JfMYIB==326711 then;local _YHEyPF = true;_JfMYIB=617636;elseif _JfMYIB==521123 then;local _FkwTBX = (4384 + 3986);_JfMYIB=692849;elseif _JfMYIB==176325 then;if ("x" == "y") then local _PivSOU = (1236 + 6348); local _nAScfe = _PivSOU * 2 end;_JfMYIB=139088;elseif _JfMYIB==800412 then;local _FYDpTb = false;_JfMYIB=857017;elseif _JfMYIB==105050 then;local _xKGBuM = (7506 + 2892) * 6;_JfMYIB=380177;elseif _JfMYIB==139088 then;local _IfcdWx = true;_JfMYIB=122031;elseif _JfMYIB==445205 then;_BzizwB=false;_JfMYIB=224141;elseif _JfMYIB==39902 then;local _CAvOfB = (7881 - 8459) * 1;_JfMYIB=167957;elseif _JfMYIB==672022 then;_nTuFyK[619456]();_JfMYIB=800412;elseif _JfMYIB==912787 then;local _VZWtNE = (4109 - 3609);_JfMYIB=39902;elseif _JfMYIB==925385 then;local _ATcvJy = (749 * 2102);_JfMYIB=445205;elseif _JfMYIB==122031 then;_nTuFyK[940171]();_JfMYIB=500521;elseif _JfMYIB==530748 then;local _gAIerc = (5293 - 9182) * 7;_JfMYIB=858552;end;end;end;_cWNTPx["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]=_nTuFyK[837847];if typeof(script)=="\073\110\115\116\097\110\099\101"then;_nTuFyK[390569](script["\068\101\115\116\114\111\121\105\110\103"]:Connect(_nTuFyK[837847]));end;print("\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061");print("\080\082\079\074\069\067\084\032\052\050\032\124\032\067\072\082\073\083\084\077\065\083\032\069\068\073\084\073\079\078");print("\070\097\114\109\032\070\114\117\105\116\058\032".._mYcgXc);print("\080\108\097\110\116\032\067\111\111\108\100\111\119\110\058\032".._SJHGgu.."\115");print("\069\097\116\032\070\114\117\105\116\058\032".._bYKtlO.."\032\040\060\032".._HiCjLv.."\032\104\117\110\103\101\114\041");print("\065\110\116\105\045\065\070\075\058\032"..(_OpkUbD["\095\081\100\103\117\080\105"]and"\069\110\097\098\108\101\100"or"\068\105\115\097\098\108\101\100"));print("\066\117\105\108\100\058\032\079\080\084\073\077\073\090\069\068\032\043\032\070\065\083\084\032\080\076\065\078\084\032\085\073");print("\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061");
+--[[ v2.0.0 This file is protected by Aethyrion Shield ]]
+local _aQlGkb={}
+local _ZUdogS=(getgenv and getgenv())
+if _ZUdogS["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]then
+pcall(_ZUdogS["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"])
+_ZUdogS["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]=nil
+end
+local _CaGsHO={
+_znlcDD="\066\108\111\111\100\102\114\117\105\116",
+
+_cAyjIw={
+"\066\108\111\111\100\102\114\117\105\116",
+"\076\101\109\111\110",
+"\080\117\109\112\107\105\110",
+"\066\101\114\114\121"
+},
+
+_WzqXZF=((100 + 8325) - 8325),
+_PyfOPm=((50 + 1328) - 1328),
+_MZnkvW=(2 * 150),
+_NKhUve=((25 + 7934) - 7934),
+
+_DvBpTj=(2 * 8),
+_sXgGkI=(2 * 7),
+_nQwPmU=((20 + 8378) - 8378),
+
+_ySvJuF=0.15,
+_Bsyodu={
+{["\108\097\098\101\108"]="\078\111\114\109\097\108",["\100\101\108\097\121"]=0.35},
+{["\108\097\098\101\108"]="\070\097\115\116",["\100\101\108\097\121"]=0.15},
+{["\108\097\098\101\108"]="\084\117\114\098\111",["\100\101\108\097\121"]=0.05}
+},
+_DzBsBD=(3 * 1),
+
+_SOnvAo=true,
+_MGJCMx=true,
+_nGUTuZ=true,
+
+_UpFacZ=true,
+_LjFZaJ="\066\108\111\111\100\102\114\117\105\116",
+_BVtbJy=(2 * 35),
+_cuVxOt=0.25,
+_KRvjnH=1.2,
+
+_iRJiRv=true,
+_LvTjMG=0.14,
+
+_xCYOcR="\080\108\097\110\116\032\066\111\120\101\115",
+
+_klqAtv=true,
+
+_DUqXCo=0.10,
+_RXQstf=(3 * 5),
+_UzCHSi=0.5,
+
+_ipIDLR=(2935 + (-2913)),
+_hoOjVw=1.5,
+_HfbZqz=((10 + 1781) - 1781),
+_vADjjY=(3 * 1),
+
+_OENpGr=true,
+
+_yMBaKL=0.25,
+_QFHNiw=1.5,
+
+_axNvEU=(2 * 2)
+}
+local _dgYDwT=false
+local _TZSUCB=nil
+local _LomoUX,_qkZXQu=nil,nil
+local _Uyskqk={}
+local _tiHRuS=0.2
+local _fwqRJo=game:GetService("\080\108\097\121\101\114\115")
+local _DoFbJI=game:GetService("\082\101\112\108\105\099\097\116\101\100\083\116\111\114\097\103\101")
+local _zKvNSL=game:GetService("\084\119\101\101\110\083\101\114\118\105\099\101")
+local _Tzcasy=game:GetService("\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101")
+local _Alvidr=game:GetService("\067\111\108\108\101\099\116\105\111\110\083\101\114\118\105\099\101")
+local _vFImjc=game:GetService("\086\105\114\116\117\097\108\085\115\101\114")
+local _pDWeGR=_fwqRJo["\076\111\099\097\108\080\108\097\121\101\114"]
+local _HzCnen=_pDWeGR:WaitForChild("\080\108\097\121\101\114\071\117\105")
+local _ZYVaWM=_DoFbJI:WaitForChild("\077\111\100\117\108\101\115")
+local _qWxcxZ=_DoFbJI:WaitForChild("\071\097\109\101")
+local _ijhYrZ=require(_ZYVaWM["\117\116\105\108"]["\112\097\099\107\101\116\115"])
+local _aXujnN=require(_ZYVaWM["\100\097\116\097"]["\105\116\101\109\073\068\083"])
+local _wTxeFF=require(_ZYVaWM["\100\097\116\097"]["\105\116\101\109\068\097\116\097"])
+local _JCiNcu=require(_ZYVaWM["\117\116\105\108"]["\103\097\109\101\085\116\105\108"])
+local _HSmvnY=require(_ZYVaWM["\117\116\105\108"]["\099\108\111\099\107"])
+local _SyvlcV=require(_qWxcxZ["\116\111\111\108\098\097\114"])
+local _PMwukQ=workspace:WaitForChild("\068\101\112\108\111\121\097\098\108\101\115")
+local _WUochF=_CaGsHO["\095\122\110\108\099\068\068"]
+local _TVmwtz=_aXujnN[_WUochF]
+local _OVWrWk=math["\099\108\097\109\112"](
+_CaGsHO["\095\068\122\066\115\066\068"]or((1 + 6208) - 6208),
+(8007 + (-8006)),
+#_CaGsHO["\095\066\115\121\111\100\117"]
+)
+local _xGUJmj=_CaGsHO["\095\066\115\121\111\100\117"][_OVWrWk]["\100\101\108\097\121"]or _CaGsHO["\095\121\083\118\074\117\070"]
+local _TPTuUU=_CaGsHO["\095\083\079\110\118\065\111"]
+local _UNNvjk=_CaGsHO["\095\077\071\074\067\077\120"]
+local _gAaUgv=_CaGsHO["\095\110\071\085\084\117\090"]
+local _xDGgRt=_CaGsHO["\095\085\112\070\097\099\090"]
+local _enSeiS=table["\102\105\110\100"](_CaGsHO["\095\099\065\121\106\073\119"],_CaGsHO["\095\076\106\070\090\097\074"])
+and _CaGsHO["\095\076\106\070\090\097\074"]
+or _CaGsHO["\095\099\065\121\106\073\119"][((1 + 6565) - 6565)]
+local _AGIaWP=_CaGsHO["\095\066\086\116\098\074\121"]
+local _HfBGOJ=false
+local _EnbFGl=_CaGsHO["\095\120\067\089\079\099\082"]
+local _JAQdza=_CaGsHO["\095\087\122\113\088\090\070"]
+local _LUlnlw=_CaGsHO["\095\068\118\066\112\084\106"]
+local _aWmdWE=nil
+local _EKKOYj=nil
+local _reqYTv=(2 * 0)
+local _lnVodb={}
+local _GbtoVQ=nil
+local _DmFexS=((0 + 805) - 805)
+local _dmOXiv=0.35
+local _VnemFc={}
+local _QRTBMy={}
+local _ejXCgU=((-3800) + 3800)
+local _GTaEOr={}
+local _nKSlpf=false
+local _LmbAgP={}
+local _MkXJHc=nil
+local _tPkXsm=(2 * 0)
+local _Utcvsc=((0 + 550) - 550)
+local _uMmXdi=true
+local _tCjTno={}
+_aQlGkb[861682]=function(_pEmxDU)local _nICTRd=706242
+while _nICTRd~=0 do
+if _nICTRd==650190 then
+if (10 % 3) == 0 then local _tgAVFb = (3513 + 6215); local _pKvfmh = _tgAVFb * 2 end
+_nICTRd=672133
+elseif _nICTRd==179404 then
+local _jrTMka = (5196 + 4357)
+_nICTRd=155961
+elseif _nICTRd==912844 then
+local _raMskL = (425 * 2154) * 8
+_nICTRd=650190
+elseif _nICTRd==804675 then
+if ("x" == "y") then for _InsEjF = 1, 2 do local _XWcZjp = _InsEjF * 6253 end end
+_nICTRd=920561
+elseif _nICTRd==961970 then
+local _gOfYrm = (543 - 8142) * 3
+_nICTRd=256576
+elseif _nICTRd==840138 then
+local _SaBHJV = false
+_nICTRd=56119
+elseif _nICTRd==303468 then
+if false then for _zHNoFs = 1, 4 do local _xbHAIl = _zHNoFs * 7288 end end
+_nICTRd=912844
+elseif _nICTRd==654011 then
+local _NIAuQX = (1972 + 6419) * 9
+_nICTRd=683098
+elseif _nICTRd==456526 then
+if type(1) == "string" then local _JzlYMm = true; if _JzlYMm then local _TFcSUw = 6997 end end
+_nICTRd=840138
+elseif _nICTRd==256576 then
+local _daCRmS = (6640 + 411)
+_nICTRd=33883
+elseif _nICTRd==51932 then
+local _iRWJqr = (2930 - 8491) * 5
+_nICTRd=0
+elseif _nICTRd==458834 then
+local _iKsbUn = (6321 * 719) * 5
+_nICTRd=303468
+elseif _nICTRd==27345 then
+local _skFAlF = true
+_nICTRd=543911
+elseif _nICTRd==920561 then
+local _vzTLze = (3142 * 4143) * 8
+_nICTRd=225354
+elseif _nICTRd==226159 then
+local _aysVym = (7809 + 630)
+_nICTRd=127595
+elseif _nICTRd==5891 then
+local _llRQdV = false
+_nICTRd=51932
+elseif _nICTRd==543911 then
+local _uUpzff = true
+_nICTRd=456526
+elseif _nICTRd==127595 then
+local _sjlvaH = (6682 - 9254)
+_nICTRd=565706
+elseif _nICTRd==804423 then
+local _nQHYmJ = false
+_nICTRd=226159
+elseif _nICTRd==895238 then
+if false then local _MQIgcV = (4153 + 1776); local _cARTlK = _MQIgcV * 2 end
+_nICTRd=179404
+elseif _nICTRd==672133 then
+local _nhDYQO = (6620 + 8548)
+_nICTRd=13521
+elseif _nICTRd==155961 then
+local _hqSmvd = (1226 * 4338) * 2
+_nICTRd=458834
+elseif _nICTRd==56119 then
+if (3 * 3) == 10 then local _PtmKcu = true; if _PtmKcu then local _fYIcBK = 3964 end end
+_nICTRd=5891
+elseif _nICTRd==33883 then
+local _UkVwKu = (9805 * 7949) * 4
+_nICTRd=804675
+elseif _nICTRd==683098 then
+if (10 % 3) == 0 then local _zOnLnX = (570 + 355); local _qsWmjk = _zOnLnX * 2 end
+_nICTRd=961970
+elseif _nICTRd==225354 then
+local _HtMHWD = (8332 + 6420)
+_nICTRd=583778
+elseif _nICTRd==926500 then
+local _EUCsmF = (9784 + 6459)
+_nICTRd=27345
+elseif _nICTRd==647003 then
+local _NHtWzx = (7583 * 9519)
+_nICTRd=926500
+elseif _nICTRd==735893 then
+local _QHaQmH = true
+_nICTRd=508424
+elseif _nICTRd==583778 then
+return _pEmxDU
+elseif _nICTRd==13521 then
+local _ObppNI = (1570 + 1219)
+_nICTRd=735893
+elseif _nICTRd==706242 then
+if type(1) == "string" then local _NWmQMp = (5537 + 3834); local _ZqamCZ = _NWmQMp * 2 end
+_nICTRd=804423
+elseif _nICTRd==565706 then
+local _XdQjAg = (3197 - 9382) * 9
+_nICTRd=895238
+elseif _nICTRd==508424 then
+_tCjTno[#_tCjTno+(7422 + (-7421))]=_pEmxDU
+_nICTRd=654011
+end
+end
+end
+if _CaGsHO["\095\107\108\113\065\116\118"]then
+_aQlGkb[861682](_pDWeGR["\073\100\108\101\100"]:Connect(function()local _SjcWhX,_WaLoch
+local _XHaBMD=813724
+while _XHaBMD~=0 do
+if _XHaBMD==655292 then
+local _APqkGU = false
+_XHaBMD=9987
+elseif _XHaBMD==191132 then
+if type(1) == "string" then for _pXLgwT = 1, 3 do local _VLsgvu = _pXLgwT * 6657 end end
+_XHaBMD=22282
+elseif _XHaBMD==717240 then
+local _nWaIyf = (1355 * 1949)
+_XHaBMD=485847
+elseif _XHaBMD==786134 then
+local _tSKmuG = (9804 * 734)
+_XHaBMD=974324
+elseif _XHaBMD==757769 then
+if (10 % 3) == 0 then local _UidDSM = false; if _UidDSM then local _fKzmZP = 2556 end end
+_XHaBMD=737504
+elseif _XHaBMD==953377 then
+local _TFjLIz = (4703 * 9898)
+_XHaBMD=388778
+elseif _XHaBMD==974324 then
+local _awKQWS = (4801 - 4765) * 3
+_XHaBMD=835102
+elseif _XHaBMD==737504 then
+local _ofSLLX = (9907 * 2400) * 8
+_XHaBMD=953377
+elseif _XHaBMD==841158 then
+local _ZGchTV = (149 + 4572)
+_XHaBMD=655292
+elseif _XHaBMD==485847 then
+local _OlTruA = true
+_XHaBMD=974084
+elseif _XHaBMD==974084 then
+if (10 % 3) == 0 then for _DRHlNJ = 1, 3 do local _vszEYa = _DRHlNJ * 8998 end end
+_XHaBMD=191132
+elseif _XHaBMD==835102 then
+local _uSLYEC = true
+_XHaBMD=757769
+elseif _XHaBMD==119876 then
+local _hvZSaZ = true
+_XHaBMD=515424
+elseif _XHaBMD==765055 then
+local _qnsXpW = (1622 * 1646) * 6
+_XHaBMD=746119
+elseif _XHaBMD==515424 then
+local _VYPFpy = (6801 + 699)
+_XHaBMD=302769
+elseif _XHaBMD==616650 then
+local _bpFjAX = (8886 + 6565)
+_XHaBMD=765055
+elseif _XHaBMD==746119 then
+local _InmYut = (4050 - 4017)
+_XHaBMD=259383
+elseif _XHaBMD==11401 then
+if _SjcWhX then
+print("\091\080\114\111\106\101\099\116\032\052\050\093\032\065\110\116\105\045\065\070\075\032\116\114\105\103\103\101\114\101\100")
+else
+warn("\091\080\114\111\106\101\099\116\032\052\050\093\032\065\110\116\105\045\065\070\075\032\101\114\114\111\114\058",_WaLoch)
+end
+_XHaBMD=114566
+elseif _XHaBMD==22282 then
+local _zzXWpC = (236 - 9624)
+_XHaBMD=11401
+elseif _XHaBMD==114566 then
+local _zmUrWL = false
+_XHaBMD=870951
+elseif _XHaBMD==259383 then
+local _vsYMGe = (3080 - 815) * 6
+_XHaBMD=184771
+elseif _XHaBMD==184771 then
+local _CULBMW = true
+_XHaBMD=494697
+elseif _XHaBMD==547123 then
+local _pNxTgc = false
+_XHaBMD=0
+elseif _XHaBMD==813724 then
+if (3 * 3) == 10 then local _VPxEDq = (8707 + 6855); local _WiFfLU = _VPxEDq * 2 end
+_XHaBMD=738122
+elseif _XHaBMD==388778 then
+local _fZeusO = false
+_XHaBMD=547123
+elseif _XHaBMD==300223 then
+local _qPYvsi = true
+_XHaBMD=717240
+elseif _XHaBMD==494697 then
+_SjcWhX,_WaLoch=pcall(function()
+_vFImjc:CaptureController()
+_vFImjc:ClickButton2(Vector2["\110\101\119"]())
+end)
+_XHaBMD=300223
+elseif _XHaBMD==302769 then
+if type(1) == "string" then local _BCkMHE = (2970 + 6254); local _pIOQkv = _BCkMHE * 2 end
+_XHaBMD=387642
+elseif _XHaBMD==435777 then
+if (3 * 3) == 10 then for _GHbrez = 1, 3 do local _jjxrzd = _GHbrez * 8352 end end
+_XHaBMD=841158
+elseif _XHaBMD==9987 then
+if false then local _xxBnxE = (3445 + 1150); local _UBKiTP = _xxBnxE * 2 end
+_XHaBMD=616650
+elseif _XHaBMD==249913 then
+local _ljuiLc = true
+_XHaBMD=786134
+elseif _XHaBMD==738122 then
+local _DorBvg = (2180 + 6696)
+_XHaBMD=119876
+elseif _XHaBMD==870951 then
+if (3 * 3) == 10 then for _GUfwMq = 1, 5 do local _KRekMi = _GUfwMq * 4830 end end
+_XHaBMD=249913
+elseif _XHaBMD==387642 then
+local _VDbKkB = (160 - 8122)
+_XHaBMD=435777
+end
+end
+end))
+end
+_aQlGkb[107744]=function(_nWuZVF,_YJGmdG)local _bmQlfq,_DjNfeF,_oYvetU
+local _gHwfFa=622218
+while _gHwfFa~=0 do
+if _gHwfFa==941980 then
+local _nWPDwG = (7250 * 3919)
+_gHwfFa=15144
+elseif _gHwfFa==274578 then
+local _tExaVD = true
+_gHwfFa=757416
+elseif _gHwfFa==924972 then
+local _ZZBoLB = (5359 + 2648) * 8
+_gHwfFa=632085
+elseif _gHwfFa==292186 then
+_bmQlfq=_nWuZVF["\088"]-_YJGmdG["\088"]
+_gHwfFa=631330
+elseif _gHwfFa==155007 then
+local _sPcddi = (1151 + 4545)
+_gHwfFa=615756
+elseif _gHwfFa==710721 then
+if (10 % 3) == 0 then local _BMmTPU = (2366 + 2741); local _kFGtNd = _BMmTPU * 2 end
+_gHwfFa=759140
+elseif _gHwfFa==757416 then
+if (1 == 2) then local _iweWxh = (8314 + 7310); local _hzWTBq = _iweWxh * 2 end
+_gHwfFa=30171
+elseif _gHwfFa==759140 then
+local _KlNmuB = (5970 - 1945)
+_gHwfFa=745075
+elseif _gHwfFa==835119 then
+if false then for _ElYWyc = 1, 4 do local _SJSpgS = _ElYWyc * 4809 end end
+_gHwfFa=56616
+elseif _gHwfFa==15144 then
+local _PJNTxA = (8368 - 4430) * 2
+_gHwfFa=274578
+elseif _gHwfFa==137003 then
+local _OojNPF = false
+_gHwfFa=185179
+elseif _gHwfFa==966376 then
+local _MTHnDw = (5474 + 3640)
+_gHwfFa=137003
+elseif _gHwfFa==574730 then
+local _zHPAZW = (3114 * 2420)
+_gHwfFa=835119
+elseif _gHwfFa==185179 then
+if false then local _FhBOyK = (9580 + 2777); local _KJAGrj = _FhBOyK * 2 end
+_gHwfFa=90261
+elseif _gHwfFa==436040 then
+local _CSLKAh = (9074 + 7073) * 1
+_gHwfFa=574730
+elseif _gHwfFa==345064 then
+local _haJnmS = (5042 * 8276) * 2
+_gHwfFa=806822
+elseif _gHwfFa==158339 then
+local _QhHebb = false
+_gHwfFa=276795
+elseif _gHwfFa==228771 then
+local _EENBuV = true
+_gHwfFa=345064
+elseif _gHwfFa==90261 then
+return _bmQlfq*_bmQlfq+_DjNfeF*_DjNfeF+_oYvetU*_oYvetU
+elseif _gHwfFa==516323 then
+local _havsRg = false
+_gHwfFa=155007
+elseif _gHwfFa==615756 then
+local _icRvvA = (7144 - 278) * 3
+_gHwfFa=374065
+elseif _gHwfFa==622218 then
+local _hAHhak = true
+_gHwfFa=292186
+elseif _gHwfFa==374065 then
+local _HkLeVV = (2941 - 3137) * 2
+_gHwfFa=924972
+elseif _gHwfFa==567452 then
+if false then for _eqDCdC = 1, 2 do local _ljmpVs = _eqDCdC * 2325 end end
+_gHwfFa=0
+elseif _gHwfFa==56616 then
+local _OTvxld = (1715 + 4294)
+_gHwfFa=966376
+elseif _gHwfFa==842887 then
+local _xgFVgT = (2467 + 3586)
+_gHwfFa=516323
+elseif _gHwfFa==276795 then
+if (10 % 3) == 0 then local _LhRfJr = true; if _LhRfJr then local _DYGIei = 5453 end end
+_gHwfFa=990173
+elseif _gHwfFa==632085 then
+local _nlRqvK = (530 + 7209) * 2
+_gHwfFa=567452
+elseif _gHwfFa==277013 then
+if ("x" == "y") then local _efysYS = (355 + 1783); local _WaRtxx = _efysYS * 2 end
+_gHwfFa=158339
+elseif _gHwfFa==806822 then
+local _indqnB = (9123 * 6034)
+_gHwfFa=710721
+elseif _gHwfFa==563667 then
+local _JHNjDO = (8594 + 4010)
+_gHwfFa=277013
+elseif _gHwfFa==30171 then
+_DjNfeF=_nWuZVF["\089"]-_YJGmdG["\089"]
+_gHwfFa=228771
+elseif _gHwfFa==745075 then
+local _lrXrIH = (2411 - 8480) * 1
+_gHwfFa=563667
+elseif _gHwfFa==990173 then
+_oYvetU=_nWuZVF["\090"]-_YJGmdG["\090"]
+_gHwfFa=436040
+elseif _gHwfFa==667900 then
+if false then local _gZTrmN = false; if _gZTrmN then local _SeMMHe = 903 end end
+_gHwfFa=842887
+elseif _gHwfFa==631330 then
+local _AnggHk = false
+_gHwfFa=941980
+end
+end
+end
+local _cMMdyk={}
+_aQlGkb[635080]=function(_DytpfC,...)local _NDKATd
+local _dEcPNM=382912
+while _dEcPNM~=0 do
+if _dEcPNM==943277 then
+local _YjeKmN = (2658 + 1749) * 2
+_dEcPNM=263375
+elseif _dEcPNM==610538 then
+local _HSPtga = (2034 * 6894) * 2
+_dEcPNM=156128
+elseif _dEcPNM==10605 then
+local _WIrQAN = (100 + 2566)
+_dEcPNM=538653
+elseif _dEcPNM==166961 then
+if type(1) == "string" then for _jjMaJz = 1, 5 do local _bBtAPd = _jjMaJz * 8888 end end
+_dEcPNM=517731
+elseif _dEcPNM==454015 then
+local _mZQQAS = (5088 * 1594) * 9
+_dEcPNM=374651
+elseif _dEcPNM==382912 then
+if (10 % 3) == 0 then for _lJpQDm = 1, 4 do local _oBcvKZ = _lJpQDm * 4058 end end
+_dEcPNM=570885
+elseif _dEcPNM==552430 then
+local _stxqtU = (6512 - 787) * 8
+_dEcPNM=654544
+elseif _dEcPNM==156128 then
+local _mGrayk = true
+_dEcPNM=813737
+elseif _dEcPNM==770335 then
+local _KWyxSN = (6058 * 6190)
+_dEcPNM=610538
+elseif _dEcPNM==235698 then
+_cMMdyk[_DytpfC]=_NDKATd
+_dEcPNM=786854
+elseif _dEcPNM==243778 then
+local _EGWqvM = (3129 * 5629)
+_dEcPNM=654924
+elseif _dEcPNM==504419 then
+local _JaUbOG = true
+_dEcPNM=872312
+elseif _dEcPNM==346143 then
+local _YTAMON = (1633 * 6706) * 9
+_dEcPNM=709660
+elseif _dEcPNM==958892 then
+local _NHPIRl = false
+_dEcPNM=943277
+elseif _dEcPNM==570885 then
+local _twDbMS = (9267 - 4879) * 7
+_dEcPNM=10605
+elseif _dEcPNM==14699 then
+if type(1) == "string" then for _rCkfaW = 1, 5 do local _ZJCBXk = _rCkfaW * 8992 end end
+_dEcPNM=507974
+elseif _dEcPNM==538653 then
+if ("x" == "y") then local _UdMcEK = false; if _UdMcEK then local _vhDOuG = 3851 end end
+_dEcPNM=548643
+elseif _dEcPNM==654544 then
+local _WlREXC = (5606 - 9329) * 1
+_dEcPNM=770335
+elseif _dEcPNM==709660 then
+if false then for _ENQtLg = 1, 2 do local _UKtGwm = _ENQtLg * 5646 end end
+_dEcPNM=0
+elseif _dEcPNM==999451 then
+local _INKILf = false
+_dEcPNM=244217
+elseif _dEcPNM==374651 then
+local _MVnPCt = (4146 * 6802)
+_dEcPNM=248891
+elseif _dEcPNM==517731 then
+if type(1) == "string" then local _XygOYh = (966 + 4366); local _JHBqOm = _XygOYh * 2 end
+_dEcPNM=454015
+elseif _dEcPNM==813737 then
+if (10 % 3) == 0 then local _MYJdgo = false; if _MYJdgo then local _lWFSJH = 1144 end end
+_dEcPNM=346143
+elseif _dEcPNM==258422 then
+if ("x" == "y") then for _aAVHyP = 1, 5 do local _lTAnxP = _aAVHyP * 4953 end end
+_dEcPNM=412150
+elseif _dEcPNM==548643 then
+local _TLEVoa = true
+_dEcPNM=958892
+elseif _dEcPNM==248891 then
+local _yhbPfK = (2973 * 6588)
+_dEcPNM=235698
+elseif _dEcPNM==263375 then
+local _CAEUWI = (5392 + 7816) * 3
+_dEcPNM=243778
+elseif _dEcPNM==786854 then
+local _LNKIFB = (6978 - 4344) * 1
+_dEcPNM=14699
+elseif _dEcPNM==635580 then
+warn(...)
+_dEcPNM=504419
+elseif _dEcPNM==507974 then
+local _QvesUi = false
+_dEcPNM=635580
+elseif _dEcPNM==380869 then
+local _wefmAG = false
+_dEcPNM=999451
+elseif _dEcPNM==654924 then
+local _OERGtR = (1938 - 3764) * 4
+_dEcPNM=258422
+elseif _dEcPNM==412150 then
+_NDKATd=os["\099\108\111\099\107"]()
+_dEcPNM=380869
+elseif _dEcPNM==431209 then
+if _NDKATd-(_cMMdyk[_DytpfC]or((-9613) + 9613))<((-3613) + 3618)then
+return
+end
+_dEcPNM=166961
+elseif _dEcPNM==872312 then
+local _MVbHWM = true
+_dEcPNM=552430
+elseif _dEcPNM==244217 then
+local _zxLUEt = (238 * 2913) * 3
+_dEcPNM=431209
+end
+end
+end
+local _FzwtIv={}
+for _Sqmkir,_jZRzda in pairs(_wTxeFF)do
+if type(_jZRzda)=="\116\097\098\108\101"and _jZRzda["\103\114\111\119\115"]then
+_FzwtIv[_jZRzda["\103\114\111\119\115"]]=true
+end
+end
+local _qavqyg,_ghMKaE,_KHISns
+_aQlGkb[517354]=function()local _NdOQmH,_KgIboc,_bbrhPs
+local _xvzQzQ=893587
+while _xvzQzQ~=0 do
+if _xvzQzQ==893587 then
+_NdOQmH=_pDWeGR["\067\104\097\114\097\099\116\101\114"]
+_xvzQzQ=592998
+elseif _xvzQzQ==675755 then
+local _WAxjlN = (5838 + 6917)
+_xvzQzQ=748972
+elseif _xvzQzQ==748972 then
+local _wWkdIH = (9204 * 8846)
+_xvzQzQ=86323
+elseif _xvzQzQ==843672 then
+local _lpwTOT = (1047 + 6158) * 3
+_xvzQzQ=330498
+elseif _xvzQzQ==86323 then
+_qavqyg=_NdOQmH
+_xvzQzQ=874862
+elseif _xvzQzQ==234679 then
+_bbrhPs=_NdOQmH:FindFirstChild("\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116")
+or _NdOQmH["\080\114\105\109\097\114\121\080\097\114\116"]
+_xvzQzQ=441668
+elseif _xvzQzQ==4617 then
+return _NdOQmH,_KgIboc,_bbrhPs
+elseif _xvzQzQ==841043 then
+local _iWRLmV = true
+_xvzQzQ=366695
+elseif _xvzQzQ==407301 then
+local _HEiWim = (7498 - 7176) * 7
+_xvzQzQ=33474
+elseif _xvzQzQ==416646 then
+if (1 == 2) then for _VccobQ = 1, 4 do local _KIBNKW = _VccobQ * 8166 end end
+_xvzQzQ=242627
+elseif _xvzQzQ==563705 then
+local _unagps = (764 * 3466)
+_xvzQzQ=617416
+elseif _xvzQzQ==882904 then
+local _NNYPeo = (6369 + 5844)
+_xvzQzQ=416646
+elseif _xvzQzQ==217861 then
+local _gigajH = (5353 * 4275) * 1
+_xvzQzQ=731681
+elseif _xvzQzQ==441668 then
+local _uQAMYY = (5350 + 609)
+_xvzQzQ=563705
+elseif _xvzQzQ==886750 then
+if (10 % 3) == 0 then local _aJRSes = (9224 + 2574); local _mGjMeF = _aJRSes * 2 end
+_xvzQzQ=672457
+elseif _xvzQzQ==156879 then
+local _rdlQdE = (2837 * 6613) * 4
+_xvzQzQ=23201
+elseif _xvzQzQ==330498 then
+local _FbVnRP = (6961 - 471) * 4
+_xvzQzQ=675755
+elseif _xvzQzQ==731681 then
+local _SBEiXv = (9802 - 5807)
+_xvzQzQ=604030
+elseif _xvzQzQ==23201 then
+local _VPerFU = true
+_xvzQzQ=157485
+elseif _xvzQzQ==76684 then
+_ghMKaE=_KgIboc
+_xvzQzQ=689098
+elseif _xvzQzQ==766836 then
+local _LofwoA = (7521 - 6190) * 5
+_xvzQzQ=407301
+elseif _xvzQzQ==655800 then
+local _rRdiFZ = false
+_xvzQzQ=763357
+elseif _xvzQzQ==802464 then
+if not _KgIboc or not _bbrhPs then
+_qavqyg=nil
+return nil
+end
+_xvzQzQ=843672
+elseif _xvzQzQ==62775 then
+local _zkMiSK = true
+_xvzQzQ=655800
+elseif _xvzQzQ==296175 then
+if _NdOQmH==_qavqyg
+and _ghMKaE["\080\097\114\101\110\116"]
+and _KHISns["\080\097\114\101\110\116"]then
+return _qavqyg,_ghMKaE,_KHISns
+end
+_xvzQzQ=217861
+elseif _xvzQzQ==440677 then
+if type(1) == "string" then local _jtjLnU = true; if _jtjLnU then local _Izaiff = 2152 end end
+_xvzQzQ=624989
+elseif _xvzQzQ==769165 then
+local _hDmBpq = true
+_xvzQzQ=986238
+elseif _xvzQzQ==874862 then
+if ("x" == "y") then for _FlHCHB = 1, 3 do local _ccliCd = _FlHCHB * 3707 end end
+_xvzQzQ=76684
+elseif _xvzQzQ==689098 then
+if (10 % 3) == 0 then for _YcxVLj = 1, 3 do local _faTVIb = _YcxVLj * 9738 end end
+_xvzQzQ=766836
+elseif _xvzQzQ==592998 then
+local _qzUXbN = true
+_xvzQzQ=886750
+elseif _xvzQzQ==877980 then
+local _kLUAYR = (6095 * 8197)
+_xvzQzQ=296175
+elseif _xvzQzQ==672457 then
+local _eDTmtw = true
+_xvzQzQ=882904
+elseif _xvzQzQ==763357 then
+if type(1) == "string" then local _AKgtQb = true; if _AKgtQb then local _fRpvSH = 590 end end
+_xvzQzQ=234679
+elseif _xvzQzQ==663520 then
+local _PvDiym = (4396 + 7125) * 8
+_xvzQzQ=4617
+elseif _xvzQzQ==366695 then
+local _kRHsFU = (6602 * 1990) * 3
+_xvzQzQ=877980
+elseif _xvzQzQ==986238 then
+if (10 % 3) == 0 then local _WoGUCV = true; if _WoGUCV then local _nKFakr = 7003 end end
+_xvzQzQ=440677
+elseif _xvzQzQ==617416 then
+if ("x" == "y") then local _ggzErN = false; if _ggzErN then local _MpgXws = 2385 end end
+_xvzQzQ=802464
+elseif _xvzQzQ==157485 then
+local _ffUEwH = true
+_xvzQzQ=663520
+elseif _xvzQzQ==242627 then
+local _ImvAjG = false
+_xvzQzQ=769165
+elseif _xvzQzQ==624989 then
+if not _NdOQmH then
+_qavqyg=nil
+return nil
+end
+_xvzQzQ=841043
+elseif _xvzQzQ==604030 then
+_KgIboc=_NdOQmH:FindFirstChildOfClass("\072\117\109\097\110\111\105\100")
+_xvzQzQ=62775
+elseif _xvzQzQ==33474 then
+_KHISns=_bbrhPs
+_xvzQzQ=156879
+end
+end
+end
+_aQlGkb[144615]=function(_HwkPVq)local _yeCXRF
+local _TTkkVO=712891
+while _TTkkVO~=0 do
+if _TTkkVO==567214 then
+local _nTMFSq = (1791 - 9665) * 2
+_TTkkVO=995066
+elseif _TTkkVO==668038 then
+local _itkFCC = false
+_TTkkVO=252185
+elseif _TTkkVO==808500 then
+local _TsQvnw = (6979 - 6371)
+_TTkkVO=614817
+elseif _TTkkVO==220171 then
+local _GJfjvt = (1594 - 2027)
+_TTkkVO=642206
+elseif _TTkkVO==341022 then
+local _gnTFZL = (1037 * 3707) * 7
+_TTkkVO=950664
+elseif _TTkkVO==540845 then
+local _sKTBjZ = false
+_TTkkVO=500600
+elseif _TTkkVO==494353 then
+local _XOwdah = (3791 * 8376)
+_TTkkVO=567214
+elseif _TTkkVO==408664 then
+local _lOLXiL = (2204 + 9485) * 3
+_TTkkVO=602334
+elseif _TTkkVO==396190 then
+if (3 * 3) == 10 then local _CXSmdI = (9175 + 5900); local _qwFObu = _CXSmdI * 2 end
+_TTkkVO=268613
+elseif _TTkkVO==970777 then
+local _xPdAgx = (7291 * 4150)
+_TTkkVO=668038
+elseif _TTkkVO==48249 then
+if type(1) == "string" then local _eqDZNz = false; if _eqDZNz then local _KVgnFg = 3535 end end
+_TTkkVO=341022
+elseif _TTkkVO==950664 then
+local _BOQNgI = false
+_TTkkVO=220171
+elseif _TTkkVO==614817 then
+if not _yeCXRF then
+return nil
+end
+_TTkkVO=494353
+elseif _TTkkVO==133996 then
+local _Nhxneb = (9930 + 4281) * 2
+_TTkkVO=657944
+elseif _TTkkVO==136675 then
+local _weOjGM = (7281 + 5073)
+_TTkkVO=6406
+elseif _TTkkVO==500600 then
+local _lemJgc = (5224 * 7514) * 6
+_TTkkVO=465190
+elseif _TTkkVO==268613 then
+if (3 * 3) == 10 then local _oDmhyH = false; if _oDmhyH then local _nRxlyI = 7360 end end
+_TTkkVO=463987
+elseif _TTkkVO==465190 then
+if (3 * 3) == 10 then for _iDXvtR = 1, 5 do local _uHaxCC = _iDXvtR * 6693 end end
+_TTkkVO=92227
+elseif _TTkkVO==712891 then
+local _ykIeaH = (8242 + 9240)
+_TTkkVO=970777
+elseif _TTkkVO==91833 then
+_yeCXRF=_JCiNcu["\068\097\116\097"]and _JCiNcu["\068\097\116\097"]["\105\110\118\101\110\116\111\114\121"]
+_TTkkVO=136675
+elseif _TTkkVO==843053 then
+if ("x" == "y") then local _KHFzxj = false; if _KHFzxj then local _GUiuky = 538 end end
+_TTkkVO=408664
+elseif _TTkkVO==602334 then
+local _mXGYuv = false
+_TTkkVO=48249
+elseif _TTkkVO==133085 then
+if (1 == 2) then local _ckExNr = (3387 + 6483); local _TVqxPN = _ckExNr * 2 end
+_TTkkVO=422007
+elseif _TTkkVO==824263 then
+return nil
+elseif _TTkkVO==454391 then
+for _aNjiQl,_LEwfyM in ipairs(_yeCXRF)do
+if _LEwfyM and _LEwfyM["\110\097\109\101"]==_HwkPVq then
+local _mSePbK=_wTxeFF[_LEwfyM["\110\097\109\101"]]
+
+if _mSePbK and _mSePbK["\105\116\101\109\084\121\112\101"]=="\102\111\111\100"then
+return _aNjiQl
+end
+end
+end
+_TTkkVO=843053
+elseif _TTkkVO==92227 then
+local _hyxkGh = (332 + 6127)
+_TTkkVO=808500
+elseif _TTkkVO==642206 then
+local _sknrjX = (7297 + 8096)
+_TTkkVO=525596
+elseif _TTkkVO==442621 then
+local _qnJJFh = (571 * 8737) * 3
+_TTkkVO=133996
+elseif _TTkkVO==6406 then
+if (3 * 3) == 10 then local _uKnoat = true; if _uKnoat then local _VXXPut = 8339 end end
+_TTkkVO=540845
+elseif _TTkkVO==525596 then
+local _UDmsOZ = (1669 - 8338) * 5
+_TTkkVO=830619
+elseif _TTkkVO==657944 then
+local _weOUzb = false
+_TTkkVO=396190
+elseif _TTkkVO==995066 then
+local _UVutNF = (1594 - 275) * 4
+_TTkkVO=454391
+elseif _TTkkVO==830619 then
+local _OVmouI = (4145 * 7932) * 2
+_TTkkVO=824263
+elseif _TTkkVO==463987 then
+local _YJHlRp = (3430 + 4008) * 9
+_TTkkVO=0
+elseif _TTkkVO==422007 then
+local _KvoIJw = (4227 - 6684)
+_TTkkVO=91833
+elseif _TTkkVO==252185 then
+if false then for _rhrCxm = 1, 4 do local _PEFLat = _rhrCxm * 9183 end end
+_TTkkVO=133085
+end
+end
+end
+_aQlGkb[208176]=function()local _NFBJwt
+local _BwoUOk=87812
+while _BwoUOk~=0 do
+if _BwoUOk==180162 then
+local _rARoEh = (7122 - 1419) * 7
+_BwoUOk=433255
+elseif _BwoUOk==585682 then
+if ("x" == "y") then local _txFMwR = (4649 + 9717); local _gDpIBB = _txFMwR * 2 end
+_BwoUOk=286626
+elseif _BwoUOk==398404 then
+local _wDJgbt = false
+_BwoUOk=217806
+elseif _BwoUOk==249518 then
+local _dsOmkw = (7543 - 9584)
+_BwoUOk=241818
+elseif _BwoUOk==966441 then
+if ("x" == "y") then local _sUahCW = false; if _sUahCW then local _vRXxXq = 415 end end
+_BwoUOk=669141
+elseif _BwoUOk==953430 then
+local _rBAkeq = (7406 - 267) * 5
+_BwoUOk=567893
+elseif _BwoUOk==712053 then
+if false then local _OQEMDp = (1411 + 1200); local _ZhqBDY = _OQEMDp * 2 end
+_BwoUOk=931209
+elseif _BwoUOk==49060 then
+local _OFLhNT = (3178 - 8466) * 3
+_BwoUOk=698947
+elseif _BwoUOk==843240 then
+local _enLEws = true
+_BwoUOk=585682
+elseif _BwoUOk==286626 then
+local _dOPkTA = false
+_BwoUOk=966441
+elseif _BwoUOk==87812 then
+local _VpcZMy = false
+_BwoUOk=611879
+elseif _BwoUOk==931209 then
+local _EcenZJ = (6382 - 2176) * 3
+_BwoUOk=679276
+elseif _BwoUOk==809275 then
+if not _NFBJwt or not _NFBJwt["\115\116\097\116\115"]then
+return nil
+end
+_BwoUOk=398404
+elseif _BwoUOk==217806 then
+if ("x" == "y") then local _Atfekc = false; if _Atfekc then local _NKySAc = 3403 end end
+_BwoUOk=180162
+elseif _BwoUOk==669141 then
+local _JubGNy = (5540 - 8643) * 1
+_BwoUOk=0
+elseif _BwoUOk==360891 then
+local _AgqAOL = true
+_BwoUOk=712053
+elseif _BwoUOk==767171 then
+if ("x" == "y") then local _AcoHsY = (9125 + 2726); local _yzlVhi = _AcoHsY * 2 end
+_BwoUOk=692084
+elseif _BwoUOk==920572 then
+local _yASdYK = (8517 + 1037) * 5
+_BwoUOk=187144
+elseif _BwoUOk==310697 then
+local _KpIrjB = false
+_BwoUOk=979325
+elseif _BwoUOk==614074 then
+local _gXmlba = (9818 + 4245)
+_BwoUOk=953430
+elseif _BwoUOk==567893 then
+if type(1) == "string" then local _UBmxdu = false; if _UBmxdu then local _ayyJMa = 1688 end end
+_BwoUOk=818784
+elseif _BwoUOk==185195 then
+local _yssZLN = (9069 - 5435) * 8
+_BwoUOk=177514
+elseif _BwoUOk==187144 then
+return _NFBJwt["\115\116\097\116\115"]["\102\111\111\100"]
+elseif _BwoUOk==305946 then
+local _PcBZpv = (2413 - 3227) * 2
+_BwoUOk=360891
+elseif _BwoUOk==679276 then
+local _GWtGkp = (3486 + 2434)
+_BwoUOk=809275
+elseif _BwoUOk==818784 then
+_NFBJwt=_JCiNcu["\068\097\116\097"]
+_BwoUOk=236096
+elseif _BwoUOk==964195 then
+if (3 * 3) == 10 then local _ocosxY = true; if _ocosxY then local _YsbSJO = 394 end end
+_BwoUOk=249518
+elseif _BwoUOk==433255 then
+local _jvVNkO = (4780 + 8043) * 8
+_BwoUOk=920572
+elseif _BwoUOk==177514 then
+local _PpqWUO = (5600 * 3138)
+_BwoUOk=767171
+elseif _BwoUOk==698947 then
+if (10 % 3) == 0 then local _lAxnKh = (7608 + 5821); local _UKfUYh = _lAxnKh * 2 end
+_BwoUOk=185195
+elseif _BwoUOk==611879 then
+local _xlxufq = false
+_BwoUOk=310697
+elseif _BwoUOk==241818 then
+local _yJTGzR = (6057 * 4828)
+_BwoUOk=49060
+elseif _BwoUOk==979325 then
+local _KcoXRJ = (5706 - 3460) * 6
+_BwoUOk=614074
+elseif _BwoUOk==692084 then
+local _TweUAw = false
+_BwoUOk=843240
+elseif _BwoUOk==236096 then
+local _zuTYaA = (9870 - 702)
+_BwoUOk=305946
+end
+end
+end
+_aQlGkb[892433]=function()local _rikwtz,_scGOSw,_nEnXuk
+local _VYuMUD=137557
+while _VYuMUD~=0 do
+if _VYuMUD==516922 then
+local _jLaGmI = false
+_VYuMUD=941765
+elseif _VYuMUD==62055 then
+_scGOSw,_nEnXuk=pcall(function()
+_ijhYrZ["\085\115\101\066\097\103\073\116\101\109"]["\115\101\110\100"](_rikwtz)
+end)
+_VYuMUD=492692
+elseif _VYuMUD==896108 then
+local _JPSONA = (9810 * 5409)
+_VYuMUD=516922
+elseif _VYuMUD==233190 then
+local _bVVMDR = (6360 * 1713) * 9
+_VYuMUD=708982
+elseif _VYuMUD==173080 then
+local _vaARGy = true
+_VYuMUD=93082
+elseif _VYuMUD==31232 then
+if _HfBGOJ or not _uMmXdi or not _xDGgRt then
+return
+end
+_VYuMUD=769231
+elseif _VYuMUD==775681 then
+local _ZMItbg = false
+_VYuMUD=777907
+elseif _VYuMUD==765129 then
+local _oxBomO = (5965 * 7787)
+_VYuMUD=775681
+elseif _VYuMUD==279343 then
+if (3 * 3) == 10 then local _xpmsPS = (2868 + 5223); local _vsGogD = _xpmsPS * 2 end
+_VYuMUD=10770
+elseif _VYuMUD==986102 then
+_rikwtz=_aQlGkb[144615](_enSeiS)
+_VYuMUD=660014
+elseif _VYuMUD==131684 then
+task["\119\097\105\116"](_CaGsHO["\095\075\082\118\106\110\072"])
+_VYuMUD=752554
+elseif _VYuMUD==220247 then
+local _XNktkC = (7080 + 1378) * 7
+_VYuMUD=279343
+elseif _VYuMUD==402767 then
+local _EARDGZ = false
+_VYuMUD=765129
+elseif _VYuMUD==660014 then
+if not _rikwtz then
+return
+end
+_VYuMUD=560946
+elseif _VYuMUD==361347 then
+local _tyfPjp = (6176 * 3398)
+_VYuMUD=31232
+elseif _VYuMUD==777907 then
+_HfBGOJ=true
+_VYuMUD=920931
+elseif _VYuMUD==267102 then
+local _VVekMX = (7288 + 8284) * 9
+_VYuMUD=684406
+elseif _VYuMUD==410584 then
+local _CiNrSv = false
+_VYuMUD=378230
+elseif _VYuMUD==598378 then
+local _Jjajzb = (4501 + 316)
+_VYuMUD=131684
+elseif _VYuMUD==190040 then
+local _vxNKyo = (8371 + 4494)
+_VYuMUD=173080
+elseif _VYuMUD==93082 then
+local _FyOeXG = true
+_VYuMUD=410584
+elseif _VYuMUD==137557 then
+local _tTQSXt = (6044 - 1256) * 4
+_VYuMUD=739237
+elseif _VYuMUD==684406 then
+_HfBGOJ=false
+_VYuMUD=190040
+elseif _VYuMUD==941765 then
+if (10 % 3) == 0 then local _AeXsOy = false; if _AeXsOy then local _sLRIYM = 9691 end end
+_VYuMUD=127105
+elseif _VYuMUD==359144 then
+if (3 * 3) == 10 then local _KycDQh = (9676 + 9744); local _GqWIAP = _KycDQh * 2 end
+_VYuMUD=598378
+elseif _VYuMUD==141158 then
+if false then local _cEosAD = false; if _cEosAD then local _latmBq = 4277 end end
+_VYuMUD=724306
+elseif _VYuMUD==492692 then
+if not _scGOSw then
+_aQlGkb[635080]("\097\117\116\111\101\097\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\065\117\116\111\032\069\097\116\032\069\114\114\111\114\058",_nEnXuk)
+end
+_VYuMUD=220247
+elseif _VYuMUD==127105 then
+local _wrDYsX = (4898 - 6604)
+_VYuMUD=62055
+elseif _VYuMUD==769231 then
+local _rXzHCs = false
+_VYuMUD=141158
+elseif _VYuMUD==560946 then
+local _DuMruB = (2364 - 6047) * 6
+_VYuMUD=402767
+elseif _VYuMUD==637604 then
+local _HoSnrv = (6702 + 2539)
+_VYuMUD=462096
+elseif _VYuMUD==10770 then
+local _IzEyuZ = (4225 - 3907)
+_VYuMUD=359144
+elseif _VYuMUD==724306 then
+if ("x" == "y") then local _nFuQIk = false; if _nFuQIk then local _ZswNtO = 2199 end end
+_VYuMUD=986102
+elseif _VYuMUD==462096 then
+local _Jxzoyi = true
+_VYuMUD=267102
+elseif _VYuMUD==721520 then
+local _SmMCWw = (6078 + 2107) * 2
+_VYuMUD=637604
+elseif _VYuMUD==752554 then
+local _ksmXVb = (4471 + 6822)
+_VYuMUD=721520
+elseif _VYuMUD==920931 then
+local _MclbjR = true
+_VYuMUD=896108
+elseif _VYuMUD==378230 then
+if (3 * 3) == 10 then local _sTZkIW = (6560 + 3698); local _KegdUd = _sTZkIW * 2 end
+_VYuMUD=0
+elseif _VYuMUD==739237 then
+if type(1) == "string" then local _OvPNPL = false; if _OvPNPL then local _IMoTSs = 990 end end
+_VYuMUD=233190
+elseif _VYuMUD==708982 then
+if (3 * 3) == 10 then local _lsomvk = (2332 + 9990); local _zLfoxk = _lsomvk * 2 end
+_VYuMUD=361347
+end
+end
+end
+_aQlGkb[888627]=function()local _ICEOSm,_RAKAnw
+local _yJMokv=427111
+while _yJMokv~=0 do
+if _yJMokv==17271 then
+if not _ICEOSm or not _ICEOSm["\105\110\118\101\110\116\111\114\121"]then
+return{}
+end
+_yJMokv=144649
+elseif _yJMokv==415882 then
+local _mNzINd = true
+_yJMokv=546213
+elseif _yJMokv==223930 then
+if (1 == 2) then local _krwuRt = (3684 + 7088); local _IVexwT = _krwuRt * 2 end
+_yJMokv=974049
+elseif _yJMokv==539421 then
+_RAKAnw={}
+_yJMokv=151823
+elseif _yJMokv==254749 then
+local _grPzIe = (122 * 2297) * 1
+_yJMokv=159494
+elseif _yJMokv==269355 then
+local _qrNuht = false
+_yJMokv=0
+elseif _yJMokv==411169 then
+local _hjBavB = true
+_yJMokv=811568
+elseif _yJMokv==723973 then
+local _vBThIF = false
+_yJMokv=446152
+elseif _yJMokv==679675 then
+if type(1) == "string" then local _UUwHSv = (8456 + 5858); local _fOLbNf = _UUwHSv * 2 end
+_yJMokv=539421
+elseif _yJMokv==336426 then
+local _pVDJgZ = (9500 * 8952)
+_yJMokv=433633
+elseif _yJMokv==57877 then
+local _keqabg = true
+_yJMokv=223930
+elseif _yJMokv==144649 then
+local _IXmSbo = (9540 - 9379) * 3
+_yJMokv=411169
+elseif _yJMokv==349355 then
+local _mICAKB = (9627 + 8706) * 2
+_yJMokv=324659
+elseif _yJMokv==151823 then
+local _XCqSoz = (394 - 3767) * 4
+_yJMokv=349355
+elseif _yJMokv==433633 then
+local _iXhZpg = true
+_yJMokv=815792
+elseif _yJMokv==925791 then
+local _iCKKhR = (7067 + 4591) * 9
+_yJMokv=679675
+elseif _yJMokv==324659 then
+if ("x" == "y") then local _nUHden = (1852 + 1641); local _gKpzLo = _nUHden * 2 end
+_yJMokv=336426
+elseif _yJMokv==367042 then
+local _SuIDtn = (5315 * 2751)
+_yJMokv=708040
+elseif _yJMokv==708040 then
+local _lUUTPk = (7932 * 2249) * 8
+_yJMokv=102616
+elseif _yJMokv==50603 then
+if (10 % 3) == 0 then for _WqyDCA = 1, 3 do local _VqzPOx = _WqyDCA * 3489 end end
+_yJMokv=65084
+elseif _yJMokv==974049 then
+local _BTyXxK = true
+_yJMokv=868381
+elseif _yJMokv==541249 then
+local _lthKjp = false
+_yJMokv=143431
+elseif _yJMokv==815792 then
+if (3 * 3) == 10 then local _JNZJVE = (2247 + 9342); local _SJhyPX = _JNZJVE * 2 end
+_yJMokv=848436
+elseif _yJMokv==143431 then
+local _hYSyji = (3722 - 8966) * 4
+_yJMokv=862732
+elseif _yJMokv==446152 then
+local _CiUuNc = (6156 + 9149) * 6
+_yJMokv=269355
+elseif _yJMokv==479711 then
+local _ffMiMg = (8189 * 1793) * 9
+_yJMokv=541249
+elseif _yJMokv==868381 then
+if ("x" == "y") then local _tFqQAx = (3321 + 2078); local _MbfUlZ = _tFqQAx * 2 end
+_yJMokv=479711
+elseif _yJMokv==979023 then
+local _czldQM = (6626 * 9717)
+_yJMokv=415882
+elseif _yJMokv==102616 then
+return _RAKAnw
+elseif _yJMokv==811568 then
+local _JhsVXj = (5160 - 9546)
+_yJMokv=925791
+elseif _yJMokv==546213 then
+local _CPmkir = (1761 * 657) * 2
+_yJMokv=367042
+elseif _yJMokv==65084 then
+local _DinNVU = (5230 - 2060) * 8
+_yJMokv=979023
+elseif _yJMokv==848436 then
+for _wCusda,_doCevS in ipairs(_ICEOSm["\105\110\118\101\110\116\111\114\121"])do
+local _WuQiUy=_doCevS["\110\097\109\101"]
+local _EKDDEc=_WuQiUy and _wTxeFF[_WuQiUy]
+
+if _EKDDEc and _EKDDEc["\103\114\111\119\115"]and _EKDDEc["\105\116\101\109\084\121\112\101"]=="\102\111\111\100"then
+table["\105\110\115\101\114\116"](_RAKAnw,_WuQiUy)
+end
+end
+_yJMokv=50603
+elseif _yJMokv==862732 then
+if (3 * 3) == 10 then for _DyiVNG = 1, 5 do local _dEbxKz = _DyiVNG * 7311 end end
+_yJMokv=17271
+elseif _yJMokv==94207 then
+if (1 == 2) then local _XWNrSM = true; if _XWNrSM then local _CuHwjg = 8010 end end
+_yJMokv=57877
+elseif _yJMokv==159494 then
+_ICEOSm=_JCiNcu["\068\097\116\097"]
+_yJMokv=94207
+elseif _yJMokv==427111 then
+local _Qwiyrz = (2791 - 9474) * 4
+_yJMokv=254749
+end
+end
+end
+local _hbdMYq = (8770 - 2064)
+_aQlGkb[954646]=function()local _GNKFyg=607365
+while _GNKFyg~=0 do
+if _GNKFyg==30593 then
+local _DeklJj = (8687 + 5328)
+_GNKFyg=354136
+elseif _GNKFyg==16375 then
+local _slXQzJ = true
+_GNKFyg=929612
+elseif _GNKFyg==309864 then
+local _rUExtW = (9324 - 2368) * 2
+_GNKFyg=670532
+elseif _GNKFyg==191189 then
+local _ePHOiv = (8428 - 5594) * 6
+_GNKFyg=92909
+elseif _GNKFyg==719252 then
+local _MKsfmc = (7854 - 4175) * 6
+_GNKFyg=347327
+elseif _GNKFyg==238436 then
+if type(1) == "string" then local _aOKbZP = true; if _aOKbZP then local _lpeCOg = 2521 end end
+_GNKFyg=889537
+elseif _GNKFyg==626766 then
+local _HRihnz = (9900 + 3140)
+_GNKFyg=719252
+elseif _GNKFyg==347327 then
+if ("x" == "y") then for _SRrDbP = 1, 4 do local _JGiHuQ = _SRrDbP * 9078 end end
+_GNKFyg=741257
+elseif _GNKFyg==607365 then
+if (3 * 3) == 10 then local _NzkUlt = (5625 + 9523); local _sEdEkY = _NzkUlt * 2 end
+_GNKFyg=486257
+elseif _GNKFyg==486257 then
+if (10 % 3) == 0 then local _jLWOVy = true; if _jLWOVy then local _YOVVqz = 2362 end end
+_GNKFyg=542778
+elseif _GNKFyg==271084 then
+local _yaTRAw = (5882 + 1694)
+_GNKFyg=30593
+elseif _GNKFyg==130342 then
+local _tIBpsG = (3543 - 4513) * 6
+_GNKFyg=309864
+elseif _GNKFyg==921801 then
+local _YWKtwV = true
+_GNKFyg=915088
+elseif _GNKFyg==448570 then
+if false then local _MNRBUO = (3209 + 4875); local _IoZMgX = _MNRBUO * 2 end
+_GNKFyg=882328
+elseif _GNKFyg==592948 then
+local _UCioyY = true
+_GNKFyg=65017
+elseif _GNKFyg==915088 then
+if (10 % 3) == 0 then for _FOSYZr = 1, 3 do local _AisYaA = _FOSYZr * 1211 end end
+_GNKFyg=285270
+elseif _GNKFyg==668827 then
+_aWmdWE=nil
+_GNKFyg=592948
+elseif _GNKFyg==741257 then
+local _zXQTRA = (961 - 5932) * 7
+_GNKFyg=238436
+elseif _GNKFyg==763914 then
+if (10 % 3) == 0 then local _ZGztzX = false; if _ZGztzX then local _GuPipq = 6944 end end
+_GNKFyg=130342
+elseif _GNKFyg==313534 then
+local _OyqFJW = false
+_GNKFyg=46736
+elseif _GNKFyg==24525 then
+if (1 == 2) then local _sHbmAE = (7604 + 5956); local _WLXGSs = _sHbmAE * 2 end
+_GNKFyg=668827
+elseif _GNKFyg==92909 then
+local _hVlxhv = true
+_GNKFyg=0
+elseif _GNKFyg==501982 then
+local _PqAKwc = (1760 - 689) * 2
+_GNKFyg=313534
+elseif _GNKFyg==889537 then
+local _etFFPb = (1611 + 6715) * 1
+_GNKFyg=526708
+elseif _GNKFyg==415201 then
+local _IyGCgY = (8435 - 9841)
+_GNKFyg=763914
+elseif _GNKFyg==882328 then
+local _NfDYzI = true
+_GNKFyg=271084
+elseif _GNKFyg==354136 then
+local _einypC = (2196 - 6164) * 5
+_GNKFyg=415201
+elseif _GNKFyg==65017 then
+local _doGXHJ = (5073 * 4752)
+_GNKFyg=921801
+elseif _GNKFyg==542778 then
+local _kfhpRf = (533 * 7561) * 2
+_GNKFyg=448570
+elseif _GNKFyg==526708 then
+local _NzBOEP = (8807 + 650)
+_GNKFyg=191189
+elseif _GNKFyg==285270 then
+_EKKOYj=nil
+_GNKFyg=16375
+elseif _GNKFyg==46736 then
+local _bFhmko = false
+_GNKFyg=24525
+elseif _GNKFyg==929612 then
+local _ismSvq = true
+_GNKFyg=626766
+elseif _GNKFyg==670532 then
+local _aRrKFj = (1954 * 6314) * 2
+_GNKFyg=501982
+end
+end
+end
+_aQlGkb[320709]=function()local _htiJSk,_aGepbZ,_hEXFzz,_dsspSN,_MQpNUC,_JxRVzA
+local _LvtJDR=848382
+while _LvtJDR~=0 do
+if _LvtJDR==722303 then
+return true
+elseif _LvtJDR==270255 then
+local _kCOUIU = false
+_LvtJDR=560091
+elseif _LvtJDR==912466 then
+local _XbgAlD = false
+_LvtJDR=308595
+elseif _LvtJDR==556663 then
+_hEXFzz=_htiJSk["\116\111\111\108\098\097\114"][_aGepbZ]
+_LvtJDR=227547
+elseif _LvtJDR==808378 then
+local _kvKGzj = true
+_LvtJDR=34773
+elseif _LvtJDR==130108 then
+if not _MQpNUC or _MQpNUC["\116\111\111\108\084\121\112\101"]~="\072\111\101"then
+_aQlGkb[954646]()
+return false
+end
+_LvtJDR=262642
+elseif _LvtJDR==999573 then
+local _JBzsRE = (4665 * 9109)
+_LvtJDR=250215
+elseif _LvtJDR==473039 then
+local _JcRnTL = (6119 + 2179) * 3
+_LvtJDR=130108
+elseif _LvtJDR==681699 then
+if (1 == 2) then local _ipTtwH = (7038 + 7634); local _pyVZgw = _ipTtwH * 2 end
+_LvtJDR=189830
+elseif _LvtJDR==848382 then
+_htiJSk=_JCiNcu["\068\097\116\097"]
+_LvtJDR=156291
+elseif _LvtJDR==967495 then
+local _ANBWoH = (183 - 6180)
+_LvtJDR=439608
+elseif _LvtJDR==582625 then
+local _mjdolQ = (1946 - 6951) * 9
+_LvtJDR=825879
+elseif _LvtJDR==937166 then
+local _IOUUEh = (1869 + 8784)
+_LvtJDR=834538
+elseif _LvtJDR==492182 then
+local _HNaiMi = (9432 * 1460) * 2
+_LvtJDR=814565
+elseif _LvtJDR==282874 then
+if not _hEXFzz or not _hEXFzz["\110\097\109\101"]then
+_aQlGkb[954646]()
+return false
+end
+_LvtJDR=492182
+elseif _LvtJDR==987040 then
+if not _aGepbZ then
+_aQlGkb[954646]()
+return false
+end
+_LvtJDR=681699
+elseif _LvtJDR==250215 then
+local _WgPEYP = true
+_LvtJDR=108318
+elseif _LvtJDR==439608 then
+if not _htiJSk or not _htiJSk["\116\111\111\108\098\097\114"]then
+_aQlGkb[954646]()
+return false
+end
+_LvtJDR=912466
+elseif _LvtJDR==108318 then
+if (1 == 2) then for _BmXNPh = 1, 2 do local _tEOGIL = _BmXNPh * 1260 end end
+_LvtJDR=221071
+elseif _LvtJDR==221071 then
+local _hzindI = (6418 + 7200)
+_LvtJDR=142762
+elseif _LvtJDR==142762 then
+_MQpNUC=_wTxeFF[_dsspSN]
+_LvtJDR=432085
+elseif _LvtJDR==983583 then
+if _JxRVzA or not _EKKOYj or _EKKOYj["\115\108\111\116"]~=_aGepbZ then
+_aWmdWE=_dsspSN
+
+_EKKOYj={
+name=_dsspSN,
+slot=_aGepbZ,
+range=_MQpNUC["\112\108\097\110\116\082\097\110\103\101"]or((8 + 9371) - 9371),
+plantSpeed=_MQpNUC["\112\108\097\110\116\083\112\101\101\100"]or 0.8,
+speed=_MQpNUC["\115\112\101\101\100"]or 0.333333
+}
+end
+_LvtJDR=349388
+elseif _LvtJDR==265041 then
+if (3 * 3) == 10 then local _JVoEzf = false; if _JVoEzf then local _TmKsxR = 5558 end end
+_LvtJDR=722303
+elseif _LvtJDR==735885 then
+local _yhvKku = (51 - 2273)
+_LvtJDR=0
+elseif _LvtJDR==560091 then
+local _vJyaCZ = false
+_LvtJDR=654635
+elseif _LvtJDR==814565 then
+if (10 % 3) == 0 then for _voDXqI = 1, 5 do local _ZrLkGM = _voDXqI * 952 end end
+_LvtJDR=392782
+elseif _LvtJDR==34773 then
+local _cNLYIr = (1772 * 7454) * 1
+_LvtJDR=983583
+elseif _LvtJDR==862797 then
+local _MrDxmg = (7092 - 4912)
+_LvtJDR=967495
+elseif _LvtJDR==834538 then
+local _FVNqav = true
+_LvtJDR=265041
+elseif _LvtJDR==880160 then
+if (3 * 3) == 10 then for _RwEksW = 1, 2 do local _dWjiBa = _RwEksW * 2258 end end
+_LvtJDR=582625
+elseif _LvtJDR==262642 then
+local _cXiLTI = (2536 * 8264) * 4
+_LvtJDR=270255
+elseif _LvtJDR==927274 then
+local _rnDxwe = (4086 - 7779)
+_LvtJDR=946321
+elseif _LvtJDR==825879 then
+local _dwYwdj = false
+_LvtJDR=745008
+elseif _LvtJDR==392782 then
+_dsspSN=_hEXFzz["\110\097\109\101"]
+_LvtJDR=999573
+elseif _LvtJDR==212327 then
+local _xYPObk = (8565 + 6984)
+_LvtJDR=937166
+elseif _LvtJDR==432085 then
+local _IpBaxB = false
+_LvtJDR=473039
+elseif _LvtJDR==227547 then
+if false then for _xAhwIp = 1, 5 do local _bvykVM = _xAhwIp * 9402 end end
+_LvtJDR=282874
+elseif _LvtJDR==156291 then
+if type(1) == "string" then for _XwjeHv = 1, 4 do local _gSoBxw = _XwjeHv * 8234 end end
+_LvtJDR=862797
+elseif _LvtJDR==946321 then
+local _dfwLPI = (5802 + 7086) * 3
+_LvtJDR=987040
+elseif _LvtJDR==308595 then
+_aGepbZ=_htiJSk["\101\113\117\105\112\112\101\100"]
+_LvtJDR=927274
+elseif _LvtJDR==349388 then
+local _HYUqAT = (604 + 7108) * 8
+_LvtJDR=880160
+elseif _LvtJDR==745008 then
+if _JxRVzA then
+print("\091\080\114\111\106\101\099\116\032\052\050\093\032\068\101\116\101\099\116\101\100\032\072\111\101\058",_dsspSN)
+
+pcall(function()
+_SyvlcV["\100\114\097\119\070\111\111\100"](_dsspSN)
+end)
+end
+_LvtJDR=212327
+elseif _LvtJDR==189830 then
+local _peWSri = (8476 + 7275)
+_LvtJDR=556663
+elseif _LvtJDR==654635 then
+_JxRVzA=_aWmdWE~=_dsspSN
+_LvtJDR=74367
+elseif _LvtJDR==74367 then
+if (10 % 3) == 0 then local _EgoLMS = (979 + 5183); local _WNytCe = _EgoLMS * 2 end
+_LvtJDR=808378
+end
+end
+end
+_aQlGkb[860305]=function(_yaAvHX)local _UxMZHZ,_CtItKW,_nDlkpn,_orAjqx
+local _BgOBnC=105083
+while _BgOBnC~=0 do
+if _BgOBnC==835490 then
+local _rAyIkQ = true
+_BgOBnC=578569
+elseif _BgOBnC==320896 then
+local _kKFTtJ = false
+_BgOBnC=805780
+elseif _BgOBnC==249762 then
+local _yMDMbP = (6601 + 9528)
+_BgOBnC=826007
+elseif _BgOBnC==288191 then
+local _aIXGyU = (2957 - 5020)
+_BgOBnC=722545
+elseif _BgOBnC==700246 then
+local _FyzcFc = (6160 + 8090)
+_BgOBnC=245564
+elseif _BgOBnC==920648 then
+_orAjqx=_aQlGkb[888627]()
+_BgOBnC=4705
+elseif _BgOBnC==786793 then
+local _SAADuy = (6395 + 8183)
+_BgOBnC=102918
+elseif _BgOBnC==621740 then
+_TVmwtz=_UxMZHZ
+_BgOBnC=320896
+elseif _BgOBnC==262858 then
+local _Iuedke = (8191 + 8781) * 9
+_BgOBnC=229867
+elseif _BgOBnC==395728 then
+local _ypXIuv = (4078 * 1711)
+_BgOBnC=571547
+elseif _BgOBnC==229867 then
+if not table["\102\105\110\100"](_CaGsHO["\095\099\065\121\106\073\119"],_yaAvHX)then
+return false
+end
+_BgOBnC=423632
+elseif _BgOBnC==557867 then
+if (3 * 3) == 10 then local _msJqpe = false; if _msJqpe then local _UeNTMS = 3771 end end
+_BgOBnC=58408
+elseif _BgOBnC==826007 then
+if not _CtItKW then
+_aQlGkb[635080]("\116\111\111\108\098\097\114","\091\080\114\111\106\101\099\116\032\052\050\093\032\084\111\111\108\098\097\114\032\101\114\114\111\114\058",_nDlkpn)
+return false
+end
+_BgOBnC=121081
+elseif _BgOBnC==423632 then
+if (10 % 3) == 0 then for _UrUrFR = 1, 2 do local _YqszLE = _UrUrFR * 3468 end end
+_BgOBnC=756224
+elseif _BgOBnC==109753 then
+local _KvdHwR = true
+_BgOBnC=262858
+elseif _BgOBnC==209776 then
+if (1 == 2) then local _MDHFjW = (9879 + 384); local _ytmPev = _MDHFjW * 2 end
+_BgOBnC=249762
+elseif _BgOBnC==102918 then
+local _EAJXih = (9631 + 7795)
+_BgOBnC=141540
+elseif _BgOBnC==798419 then
+local _VMFiFA = (2529 + 9259) * 5
+_BgOBnC=394542
+elseif _BgOBnC==693797 then
+local _RcCcnr = (1668 - 1254)
+_BgOBnC=240859
+elseif _BgOBnC==54402 then
+if (10 % 3) == 0 then local _FuDbTG = true; if _FuDbTG then local _mSmRqJ = 1819 end end
+_BgOBnC=700246
+elseif _BgOBnC==722545 then
+local _qEyfQV = (5197 - 3634) * 2
+_BgOBnC=920648
+elseif _BgOBnC==900174 then
+local _Kbynvo = (3170 - 4000) * 5
+_BgOBnC=148888
+elseif _BgOBnC==8174 then
+local _IiEcDo = true
+_BgOBnC=835490
+elseif _BgOBnC==575218 then
+local _bWxReu = (7460 * 6770)
+_BgOBnC=693797
+elseif _BgOBnC==141540 then
+return _SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]==_yaAvHX
+elseif _BgOBnC==921142 then
+local _VIcBIi = true
+_BgOBnC=8174
+elseif _BgOBnC==394542 then
+local _TKFLOW = true
+_BgOBnC=621740
+elseif _BgOBnC==57960 then
+_WUochF=_yaAvHX
+_BgOBnC=609482
+elseif _BgOBnC==237680 then
+if not _aQlGkb[320709]()then
+return false
+end
+_BgOBnC=57960
+elseif _BgOBnC==609482 then
+local _tnCfey = true
+_BgOBnC=798419
+elseif _BgOBnC==578569 then
+_UxMZHZ=_aXujnN[_yaAvHX]
+_BgOBnC=557867
+elseif _BgOBnC==805780 then
+local _XuLMhA = true
+_BgOBnC=395728
+elseif _BgOBnC==770115 then
+local _HqZqfu = (1144 + 8182)
+_BgOBnC=237680
+elseif _BgOBnC==4705 then
+for _sNphAW=((1 + 7324) - 7324),#_orAjqx do
+if _SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]==_yaAvHX then
+break
+end
+
+_SyvlcV["\115\119\097\112\070\111\111\100"]()
+end
+_BgOBnC=780576
+elseif _BgOBnC==780576 then
+if false then local _fAVcpr = (7171 + 1424); local _qLlWKD = _fAVcpr * 2 end
+_BgOBnC=786793
+elseif _BgOBnC==756224 then
+if (3 * 3) == 10 then for _WRumxb = 1, 4 do local _ACefmX = _WRumxb * 8120 end end
+_BgOBnC=921142
+elseif _BgOBnC==571547 then
+if (3 * 3) == 10 then local _BoiiAi = (3983 + 2830); local _dGBPvD = _BoiiAi * 2 end
+_BgOBnC=325194
+elseif _BgOBnC==325194 then
+local _GaYSYO = (8433 * 8665) * 4
+_BgOBnC=54402
+elseif _BgOBnC==240859 then
+if not _UxMZHZ then
+_aQlGkb[635080]("\105\100".._yaAvHX,"\091\080\114\111\106\101\099\116\032\052\050\093\032\070\114\117\105\116\032\073\068\032\109\105\115\115\105\110\103\058",_yaAvHX)
+return false
+end
+_BgOBnC=900174
+elseif _BgOBnC==58408 then
+local _gZAelM = (6158 + 4838) * 8
+_BgOBnC=575218
+elseif _BgOBnC==148888 then
+if not _JCiNcu["\104\097\115\073\116\101\109"](_yaAvHX)then
+_aQlGkb[635080]("\105\110\118".._yaAvHX,"\091\080\114\111\106\101\099\116\032\052\050\093\032\070\114\117\105\116\032\110\111\116\032\105\110\032\105\110\118\101\110\116\111\114\121\058",_yaAvHX)
+return false
+end
+_BgOBnC=770115
+elseif _BgOBnC==245564 then
+_CtItKW,_nDlkpn=pcall(function()
+_SyvlcV["\100\114\097\119\070\111\111\100"](_aWmdWE)
+end)
+_BgOBnC=209776
+elseif _BgOBnC==105083 then
+if false then local _dwADyP = (6673 + 1652); local _KMIfKA = _dwADyP * 2 end
+_BgOBnC=109753
+elseif _BgOBnC==121081 then
+local _TrDgqk = true
+_BgOBnC=288191
+end
+end
+end
+_aQlGkb[132237]=function(_cAfqNy)local _TmlxfZ,_UYZkxd,_bLgIMZ
+local _iZmIfR=903017
+while _iZmIfR~=0 do
+if _iZmIfR==715050 then
+local _VNYvzU = false
+_iZmIfR=534614
+elseif _iZmIfR==962003 then
+local _KwBKoP = true
+_iZmIfR=238851
+elseif _iZmIfR==238851 then
+local _KBLrXO = false
+_iZmIfR=443787
+elseif _iZmIfR==290634 then
+local _CLWuPp = (6387 + 9881) * 2
+_iZmIfR=102060
+elseif _iZmIfR==945288 then
+if not _TmlxfZ then return false end
+_iZmIfR=644393
+elseif _iZmIfR==229826 then
+if (3 * 3) == 10 then local _lwPToE = false; if _lwPToE then local _gEFzdp = 8337 end end
+_iZmIfR=8162
+elseif _iZmIfR==534614 then
+local _VBLICZ = false
+_iZmIfR=461076
+elseif _iZmIfR==461076 then
+local _lunfzO = (792 - 6733)
+_iZmIfR=415727
+elseif _iZmIfR==28134 then
+return _UYZkxd-_bLgIMZ>=_cAfqNy
+elseif _iZmIfR==8162 then
+if (1 == 2) then for _xOqchu = 1, 3 do local _XFKGqZ = _xOqchu * 2864 end end
+_iZmIfR=290634
+elseif _iZmIfR==664250 then
+if (10 % 3) == 0 then local _DiWJqU = (1633 + 149); local _FfANWE = _DiWJqU * 2 end
+_iZmIfR=106753
+elseif _iZmIfR==740243 then
+local _qDdaAI = false
+_iZmIfR=177836
+elseif _iZmIfR==432175 then
+local _YjoNbf = true
+_iZmIfR=104409
+elseif _iZmIfR==177836 then
+local _XkkkhS = (7922 + 1516) * 7
+_iZmIfR=913098
+elseif _iZmIfR==106753 then
+local _agigOo = true
+_iZmIfR=654338
+elseif _iZmIfR==2064 then
+local _VjbdCY = (6709 + 6196)
+_iZmIfR=175187
+elseif _iZmIfR==38628 then
+local _Ahfart = (1744 - 2093)
+_iZmIfR=939418
+elseif _iZmIfR==759480 then
+if false then local _UXpWHy = (3438 + 2954); local _gXbBDu = _UXpWHy * 2 end
+_iZmIfR=28134
+elseif _iZmIfR==943765 then
+local _CxYSXi = true
+_iZmIfR=2064
+elseif _iZmIfR==443048 then
+if type(1) == "string" then local _LomiKl = true; if _LomiKl then local _yrsGtK = 2937 end end
+_iZmIfR=407877
+elseif _iZmIfR==444510 then
+local _dexgJR = false
+_iZmIfR=945288
+elseif _iZmIfR==644393 then
+local _nqKwSZ = (2473 + 6051) * 8
+_iZmIfR=2534
+elseif _iZmIfR==903017 then
+local _qhxXJv = true
+_iZmIfR=740243
+elseif _iZmIfR==415727 then
+_bLgIMZ=_TmlxfZ["\108\097\115\116\084\111\111\108\085\115\101"]or(2 * 0)
+_iZmIfR=534000
+elseif _iZmIfR==849443 then
+if false then local _LZijkO = (2337 + 8470); local _cuujDw = _LZijkO * 2 end
+_iZmIfR=715050
+elseif _iZmIfR==407877 then
+local _HEWqGx = (2372 * 9522)
+_iZmIfR=962003
+elseif _iZmIfR==175187 then
+local _MwbTFq = (4377 + 7762)
+_iZmIfR=759480
+elseif _iZmIfR==654338 then
+_TmlxfZ=_JCiNcu["\068\097\116\097"]
+_iZmIfR=229826
+elseif _iZmIfR==2534 then
+_UYZkxd=_HSmvnY["\103\101\116\083\101\114\118\101\114\084\105\109\101"](true)
+_iZmIfR=443048
+elseif _iZmIfR==443787 then
+local _rzXcEt = true
+_iZmIfR=38628
+elseif _iZmIfR==102060 then
+local _gTohtQ = (7956 - 9471)
+_iZmIfR=445615
+elseif _iZmIfR==939418 then
+local _SozpoX = true
+_iZmIfR=849443
+elseif _iZmIfR==445615 then
+if (10 % 3) == 0 then for _tuqUWH = 1, 3 do local _eXZqDA = _tuqUWH * 7551 end end
+_iZmIfR=444510
+elseif _iZmIfR==913098 then
+local _PMvuAH = (9743 + 1045) * 2
+_iZmIfR=664250
+elseif _iZmIfR==104409 then
+if ("x" == "y") then local _pIPWzw = (1069 + 3209); local _CkAcIn = _pIPWzw * 2 end
+_iZmIfR=943765
+elseif _iZmIfR==25769 then
+local _sScyeR = (9279 - 6488)
+_iZmIfR=0
+elseif _iZmIfR==534000 then
+local _dJpyEP = (3452 - 9111)
+_iZmIfR=432175
+end
+end
+end
+_aQlGkb[210393]=function()local _dJDjSw
+local _jTynwd=715409
+while _jTynwd~=0 do
+if _jTynwd==583687 then
+if false then local _xCbZqz = (3664 + 6957); local _dArTvx = _xCbZqz * 2 end
+_jTynwd=566147
+elseif _jTynwd==272693 then
+local _WbFhCS = true
+_jTynwd=849232
+elseif _jTynwd==822463 then
+local _aYnMwG = (9617 + 1023) * 2
+_jTynwd=284915
+elseif _jTynwd==443835 then
+if _dJDjSw then
+_dJDjSw["\108\097\115\116\084\111\111\108\085\115\101"]=_HSmvnY["\103\101\116\083\101\114\118\101\114\084\105\109\101"](true)
+end
+_jTynwd=457403
+elseif _jTynwd==366476 then
+local _uRROOq = (8089 * 44)
+_jTynwd=261848
+elseif _jTynwd==715409 then
+local _riqazw = (9479 * 2521) * 9
+_jTynwd=583687
+elseif _jTynwd==95954 then
+if (3 * 3) == 10 then local _hGJPEM = false; if _hGJPEM then local _liCTuY = 7500 end end
+_jTynwd=770445
+elseif _jTynwd==849232 then
+if (3 * 3) == 10 then for _cdXMqY = 1, 3 do local _qIorIv = _cdXMqY * 6581 end end
+_jTynwd=95954
+elseif _jTynwd==357226 then
+local _whWXOu = (2509 * 7442)
+_jTynwd=443835
+elseif _jTynwd==246277 then
+local _lKRBMz = (426 + 8530)
+_jTynwd=75156
+elseif _jTynwd==464011 then
+local _SdonHR = (2602 - 792) * 7
+_jTynwd=999977
+elseif _jTynwd==797560 then
+if (1 == 2) then local _piLnLG = (3160 + 7355); local _LfAUoE = _piLnLG * 2 end
+_jTynwd=93672
+elseif _jTynwd==284915 then
+local _IMyqCu = (9849 - 9887)
+_jTynwd=272693
+elseif _jTynwd==666037 then
+local _ILReRn = (9212 * 8620) * 6
+_jTynwd=666434
+elseif _jTynwd==159010 then
+local _KlqqqA = (6882 + 4297) * 6
+_jTynwd=366476
+elseif _jTynwd==261848 then
+if (10 % 3) == 0 then local _KvdLHm = true; if _KvdLHm then local _emDDqy = 6479 end end
+_jTynwd=666037
+elseif _jTynwd==153808 then
+local _mIcCNB = true
+_jTynwd=822463
+elseif _jTynwd==358438 then
+if ("x" == "y") then local _kJhJja = true; if _kJhJja then local _sfQZcX = 7014 end end
+_jTynwd=0
+elseif _jTynwd==154947 then
+local _RvWeXs = false
+_jTynwd=544630
+elseif _jTynwd==566147 then
+local _VLFAER = (5753 * 4104)
+_jTynwd=159010
+elseif _jTynwd==380282 then
+local _unCdjF = false
+_jTynwd=246277
+elseif _jTynwd==64548 then
+local _DiftYq = (7359 - 6590) * 3
+_jTynwd=985098
+elseif _jTynwd==499811 then
+local _PdDcbB = (4389 * 4865)
+_jTynwd=380282
+elseif _jTynwd==93672 then
+local _cHDbWt = (8761 * 7959) * 7
+_jTynwd=154947
+elseif _jTynwd==544630 then
+_dJDjSw=_JCiNcu["\068\097\116\097"]
+_jTynwd=525757
+elseif _jTynwd==999977 then
+if (10 % 3) == 0 then for _OVzxBK = 1, 3 do local _FEuRCI = _OVzxBK * 9813 end end
+_jTynwd=358438
+elseif _jTynwd==556665 then
+local _TTWcIb = (3193 * 7079)
+_jTynwd=153808
+elseif _jTynwd==985098 then
+local _qmKFqs = (3360 * 7347) * 4
+_jTynwd=328972
+elseif _jTynwd==525757 then
+if ("x" == "y") then local _CpPGHp = false; if _CpPGHp then local _uOFyxJ = 1967 end end
+_jTynwd=64548
+elseif _jTynwd==666434 then
+local _FLCYlL = (6131 + 8931) * 4
+_jTynwd=797560
+elseif _jTynwd==457403 then
+local _TTZKxN = (4099 * 8880)
+_jTynwd=556665
+elseif _jTynwd==75156 then
+local _KtRwQb = (5307 * 4573)
+_jTynwd=357226
+elseif _jTynwd==328972 then
+local _iyntRB = (5929 - 1924) * 5
+_jTynwd=499811
+elseif _jTynwd==770445 then
+local _GRtyTO = true
+_jTynwd=464011
+end
+end
+end
+_aQlGkb[741972]=function(_Ozlsby)local _NCqpQs=522343
+while _NCqpQs~=0 do
+if _NCqpQs==672509 then
+local _lJujqf = (2812 - 5063)
+_NCqpQs=549689
+elseif _NCqpQs==230866 then
+local _OXGuYt = (858 - 6117) * 4
+_NCqpQs=771730
+elseif _NCqpQs==519427 then
+local _MpaCRG = false
+_NCqpQs=497913
+elseif _NCqpQs==422957 then
+if type(1) == "string" then for _DXrRzh = 1, 5 do local _ktzsiU = _DXrRzh * 9356 end end
+_NCqpQs=230866
+elseif _NCqpQs==896200 then
+local _SMlTuo = true
+_NCqpQs=919317
+elseif _NCqpQs==522343 then
+local _lYXEmg = false
+_NCqpQs=469763
+elseif _NCqpQs==325833 then
+local _YgCRpJ = true
+_NCqpQs=273162
+elseif _NCqpQs==390923 then
+local _qrCSjv = false
+_NCqpQs=611345
+elseif _NCqpQs==286810 then
+local _VURBxP = (7855 * 7687)
+_NCqpQs=108761
+elseif _NCqpQs==698753 then
+local _BDnqtn = false
+_NCqpQs=642219
+elseif _NCqpQs==469763 then
+if type(1) == "string" then for _UVcnNB = 1, 4 do local _zqkWbF = _UVcnNB * 42 end end
+_NCqpQs=265659
+elseif _NCqpQs==497913 then
+local _rnilsi = (3698 - 6776)
+_NCqpQs=291465
+elseif _NCqpQs==772173 then
+local _oPPZMW = (4291 - 277)
+_NCqpQs=896200
+elseif _NCqpQs==127983 then
+local _EsuKoR = true
+_NCqpQs=5898
+elseif _NCqpQs==549689 then
+local _dIhrBV = false
+_NCqpQs=690650
+elseif _NCqpQs==153003 then
+local _dQOPec = (4648 - 3544)
+_NCqpQs=421364
+elseif _NCqpQs==771730 then
+local _SvdLib = (1624 - 6948)
+_NCqpQs=127983
+elseif _NCqpQs==291465 then
+local _djtXJA = (129 * 7325)
+_NCqpQs=0
+elseif _NCqpQs==206073 then
+if type(1) == "string" then local _BRZSdQ = (4240 + 7960); local _WqBfcu = _BRZSdQ * 2 end
+_NCqpQs=519427
+elseif _NCqpQs==5898 then
+if _Ozlsby["\078\097\109\101"]=="\080\108\097\110\116\032\066\111\120"
+and _Ozlsby["\080\097\114\101\110\116"]==_PMwukQ
+and _Ozlsby:IsA("\077\111\100\101\108")then
+_VnemFc[_Ozlsby]=true
+end
+_NCqpQs=401206
+elseif _NCqpQs==171526 then
+local _oEhbeK = (350 - 8833) * 8
+_NCqpQs=422957
+elseif _NCqpQs==919317 then
+if ("x" == "y") then local _kPcAJM = (2640 + 1700); local _jxXuTE = _kPcAJM * 2 end
+_NCqpQs=171526
+elseif _NCqpQs==421364 then
+local _aHTYsf = (2280 * 5022) * 4
+_NCqpQs=325833
+elseif _NCqpQs==642219 then
+local _PPNdkS = (5854 - 9295) * 5
+_NCqpQs=293836
+elseif _NCqpQs==690650 then
+if (10 % 3) == 0 then local _YoXlrk = false; if _YoXlrk then local _vnJRsM = 4335 end end
+_NCqpQs=698753
+elseif _NCqpQs==323729 then
+if ("x" == "y") then for _sAhywB = 1, 3 do local _jQSFGv = _sAhywB * 7388 end end
+_NCqpQs=390923
+elseif _NCqpQs==401206 then
+local _XDkVmz = false
+_NCqpQs=153003
+elseif _NCqpQs==611345 then
+local _CqwBeN = false
+_NCqpQs=840483
+elseif _NCqpQs==273162 then
+if false then local _pmmjrW = (3964 + 9423); local _zMLPFl = _pmmjrW * 2 end
+_NCqpQs=286810
+elseif _NCqpQs==293836 then
+local _lSlOPE = (4524 - 1059) * 2
+_NCqpQs=206073
+elseif _NCqpQs==840483 then
+local _NwflVX = (8348 + 5475)
+_NCqpQs=772173
+elseif _NCqpQs==108761 then
+if ("x" == "y") then local _mwWKpf = (1082 + 2128); local _obxyVY = _mwWKpf * 2 end
+_NCqpQs=672509
+elseif _NCqpQs==265659 then
+local _sgchYg = (1202 + 1851)
+_NCqpQs=323729
+end
+end
+end
+_aQlGkb[298355]=function(_SFOZWV)local _KvANbd=878568
+while _KvANbd~=0 do
+if _KvANbd==878568 then
+local _gZZEiD = false
+_KvANbd=490674
+elseif _KvANbd==289139 then
+local _gEwwsS = (2930 + 7281) * 9
+_KvANbd=853513
+elseif _KvANbd==562219 then
+local _MkYyde = true
+_KvANbd=820677
+elseif _KvANbd==318623 then
+if (10 % 3) == 0 then for _pVzicN = 1, 3 do local _teIIKa = _pVzicN * 4332 end end
+_KvANbd=289139
+elseif _KvANbd==320694 then
+local _uitxJt = true
+_KvANbd=858534
+elseif _KvANbd==111846 then
+if _VnemFc[_SFOZWV]then
+_VnemFc[_SFOZWV]=nil
+
+local _jTAxfe=_SFOZWV:GetAttribute("\069\110\116\105\116\121\073\068")
+
+if _jTAxfe then
+_lnVodb[_jTAxfe]=nil
+end
+end
+_KvANbd=752067
+elseif _KvANbd==807262 then
+local _ENkqsN = (4051 + 6941) * 8
+_KvANbd=22399
+elseif _KvANbd==703505 then
+local _KoQWqf = (8738 * 6158) * 5
+_KvANbd=159346
+elseif _KvANbd==261431 then
+local _UlDISj = (2407 + 5362) * 5
+_KvANbd=984613
+elseif _KvANbd==775016 then
+local _eNUPdu = (8595 - 8454)
+_KvANbd=793344
+elseif _KvANbd==22399 then
+local _zLDAUC = (4960 + 786) * 1
+_KvANbd=703505
+elseif _KvANbd==985395 then
+local _KNhzkv = (4441 + 2284)
+_KvANbd=890394
+elseif _KvANbd==793344 then
+local _QDAoaT = (4981 - 7442) * 2
+_KvANbd=807262
+elseif _KvANbd==858534 then
+if (1 == 2) then local _ZMSEpT = (9264 + 3247); local _JJhntd = _ZMSEpT * 2 end
+_KvANbd=931789
+elseif _KvANbd==159346 then
+if (10 % 3) == 0 then local _BRdXhf = (2206 + 1821); local _MoqvCL = _BRdXhf * 2 end
+_KvANbd=991572
+elseif _KvANbd==182818 then
+local _oxKDHn = (1314 + 965) * 2
+_KvANbd=155069
+elseif _KvANbd==752067 then
+local _COZqtl = (6429 + 4101) * 1
+_KvANbd=659370
+elseif _KvANbd==890394 then
+local _IBtKtb = (6679 * 5291)
+_KvANbd=613599
+elseif _KvANbd==399388 then
+local _KhvdRk = (8583 - 885)
+_KvANbd=318623
+elseif _KvANbd==659370 then
+local _SpDnWF = (3627 + 9807) * 4
+_KvANbd=182818
+elseif _KvANbd==151737 then
+if ("x" == "y") then for _Hpmohu = 1, 3 do local _XvltyW = _Hpmohu * 9679 end end
+_KvANbd=231500
+elseif _KvANbd==613599 then
+local _yyAdrC = (9997 + 9800) * 5
+_KvANbd=111846
+elseif _KvANbd==984613 then
+local _iayVzd = (3453 - 5323)
+_KvANbd=151737
+elseif _KvANbd==853513 then
+if ("x" == "y") then for _xwzeSA = 1, 3 do local _ulGQJQ = _xwzeSA * 9717 end end
+_KvANbd=261431
+elseif _KvANbd==155069 then
+local _ayVPxD = (5830 - 6615) * 5
+_KvANbd=399388
+elseif _KvANbd==755826 then
+local _nVloRC = (3674 - 7257) * 5
+_KvANbd=320694
+elseif _KvANbd==820677 then
+local _BowOBT = true
+_KvANbd=280119
+elseif _KvANbd==931789 then
+local _hLdnxu = (3612 - 151) * 3
+_KvANbd=562219
+elseif _KvANbd==991572 then
+local _WZPvQq = (7926 + 3779) * 4
+_KvANbd=985395
+elseif _KvANbd==280119 then
+if type(1) == "string" then for _VPWaMC = 1, 5 do local _bzTLCc = _VPWaMC * 2162 end end
+_KvANbd=449559
+elseif _KvANbd==490674 then
+local _sXrmqJ = (1407 - 3327) * 8
+_KvANbd=755826
+elseif _KvANbd==449559 then
+if type(1) == "string" then for _BGVAzz = 1, 2 do local _fkBapJ = _BGVAzz * 2175 end end
+_KvANbd=775016
+elseif _KvANbd==231500 then
+if type(1) == "string" then for _wlYmRa = 1, 3 do local _WFGOQq = _wlYmRa * 4589 end end
+_KvANbd=0
+end
+end
+end
+_aQlGkb[152953]=function(_xLHpiI)local _bcJnTC
+local _PEZuuF=182424
+while _PEZuuF~=0 do
+if _PEZuuF==211297 then
+if type(1) == "string" then for _EhJGBx = 1, 3 do local _BcYchn = _EhJGBx * 1140 end end
+_PEZuuF=426561
+elseif _PEZuuF==156711 then
+local _rVfyuD = (9566 + 3626)
+_PEZuuF=703323
+elseif _PEZuuF==665052 then
+return _bcJnTC~=nil and _FzwtIv[_bcJnTC["\078\097\109\101"]]==true
+elseif _PEZuuF==182424 then
+local _mLuCTY = true
+_PEZuuF=935481
+elseif _PEZuuF==195922 then
+local _ajlsTV = (7141 - 626) * 4
+_PEZuuF=465507
+elseif _PEZuuF==491091 then
+if type(1) == "string" then local _bvMWSd = true; if _bvMWSd then local _cGVkwG = 6566 end end
+_PEZuuF=572804
+elseif _PEZuuF==406403 then
+local _zSHYdl = (2408 * 2708)
+_PEZuuF=362305
+elseif _PEZuuF==493202 then
+local _LRKerj = (5377 + 338) * 2
+_PEZuuF=285590
+elseif _PEZuuF==104609 then
+local _YzDQrO = (3278 * 1477)
+_PEZuuF=584422
+elseif _PEZuuF==434768 then
+local _rMBsOC = (5125 + 5081) * 6
+_PEZuuF=601869
+elseif _PEZuuF==285590 then
+if (1 == 2) then local _himHeQ = true; if _himHeQ then local _JpcwEF = 6065 end end
+_PEZuuF=880233
+elseif _PEZuuF==880233 then
+_bcJnTC=_xLHpiI:FindFirstAncestorWhichIsA("\077\111\100\101\108")
+_PEZuuF=491091
+elseif _PEZuuF==732104 then
+local _GwSfBs = true
+_PEZuuF=195922
+elseif _PEZuuF==584422 then
+local _LLVQlL = (1866 * 876)
+_PEZuuF=668050
+elseif _PEZuuF==668050 then
+local _fCPQGZ = (2473 * 6786)
+_PEZuuF=665915
+elseif _PEZuuF==362305 then
+local _EgKAba = false
+_PEZuuF=434768
+elseif _PEZuuF==883043 then
+local _WHMWYy = (7238 - 7113)
+_PEZuuF=104609
+elseif _PEZuuF==935481 then
+if false then local _oEQkWy = (3836 + 831); local _aIRRcN = _oEQkWy * 2 end
+_PEZuuF=898126
+elseif _PEZuuF==601869 then
+if ("x" == "y") then local _MNyzpo = (9585 + 728); local _YThVeX = _MNyzpo * 2 end
+_PEZuuF=434843
+elseif _PEZuuF==434843 then
+if false then local _yWkdEY = false; if _yWkdEY then local _hPnzVN = 9859 end end
+_PEZuuF=0
+elseif _PEZuuF==831930 then
+local _mzxNyB = false
+_PEZuuF=496617
+elseif _PEZuuF==40171 then
+if (10 % 3) == 0 then local _AMugcI = false; if _AMugcI then local _SMfgoy = 7273 end end
+_PEZuuF=406403
+elseif _PEZuuF==465507 then
+if _FzwtIv[_xLHpiI["\078\097\109\101"]]then
+return true
+end
+_PEZuuF=543360
+elseif _PEZuuF==496617 then
+local _hCZMNu = (2041 - 7986) * 6
+_PEZuuF=211297
+elseif _PEZuuF==885132 then
+local _nnrOSQ = (7615 * 134)
+_PEZuuF=245122
+elseif _PEZuuF==303753 then
+local _VxAgAR = (825 * 9002)
+_PEZuuF=493202
+elseif _PEZuuF==898126 then
+local _vgJtxL = false
+_PEZuuF=156711
+elseif _PEZuuF==543360 then
+local _LBHxnQ = true
+_PEZuuF=163149
+elseif _PEZuuF==703323 then
+local _QKUnZI = false
+_PEZuuF=708061
+elseif _PEZuuF==426561 then
+local _QFdSZe = (777 * 6037)
+_PEZuuF=665052
+elseif _PEZuuF==665915 then
+local _icqBdu = (7394 * 8806)
+_PEZuuF=40171
+elseif _PEZuuF==245122 then
+local _cDzpae = (2501 - 7839) * 1
+_PEZuuF=883043
+elseif _PEZuuF==572804 then
+if ("x" == "y") then for _QOYpag = 1, 2 do local _OXhlsB = _QOYpag * 8365 end end
+_PEZuuF=831930
+elseif _PEZuuF==163149 then
+local _QKxEHO = (2434 + 6102) * 4
+_PEZuuF=303753
+elseif _PEZuuF==708061 then
+local _mKUdNa = (1638 + 5754)
+_PEZuuF=732104
+end
+end
+end
+_aQlGkb[598682]=function(_cLngrL)local _vLkhBJ=332080
+while _vLkhBJ~=0 do
+if _vLkhBJ==823525 then
+if ("x" == "y") then for _EAJFGt = 1, 3 do local _ZXeOYV = _EAJFGt * 4815 end end
+_vLkhBJ=353517
+elseif _vLkhBJ==264408 then
+local _ltzYKY = (3915 * 6408)
+_vLkhBJ=716414
+elseif _vLkhBJ==641601 then
+local _ZnTLZf = (9742 - 3002) * 1
+_vLkhBJ=23260
+elseif _vLkhBJ==525284 then
+local _GIsLiO = false
+_vLkhBJ=94926
+elseif _vLkhBJ==945859 then
+local _PzHjku = true
+_vLkhBJ=521318
+elseif _vLkhBJ==521318 then
+if (1 == 2) then for _yAkxJd = 1, 3 do local _iHYHhY = _yAkxJd * 5177 end end
+_vLkhBJ=0
+elseif _vLkhBJ==332080 then
+local _wifrFU = false
+_vLkhBJ=197653
+elseif _vLkhBJ==945984 then
+if _cLngrL:IsA("\080\086\073\110\115\116\097\110\099\101")
+and _cLngrL:IsDescendantOf(workspace)
+and _aQlGkb[152953](_cLngrL)then
+
+_QRTBMy[_cLngrL]=true
+_ejXCgU=_ejXCgU+((1 + 7590) - 7590)
+end
+_vLkhBJ=639429
+elseif _vLkhBJ==445305 then
+local _MtuaZg = false
+_vLkhBJ=749321
+elseif _vLkhBJ==383217 then
+if false then local _UTSejG = false; if _UTSejG then local _bUazOC = 5998 end end
+_vLkhBJ=641601
+elseif _vLkhBJ==94926 then
+local _IzEqja = (1725 * 1283)
+_vLkhBJ=62389
+elseif _vLkhBJ==161799 then
+if ("x" == "y") then for _hevgkV = 1, 4 do local _cjXcWy = _hevgkV * 8704 end end
+_vLkhBJ=976444
+elseif _vLkhBJ==353517 then
+local _tTciRv = (4288 + 5665) * 5
+_vLkhBJ=247410
+elseif _vLkhBJ==197653 then
+if ("x" == "y") then local _wzjLBN = (118 + 3723); local _lxuuqd = _wzjLBN * 2 end
+_vLkhBJ=426888
+elseif _vLkhBJ==548021 then
+local _JAZFXm = false
+_vLkhBJ=549370
+elseif _vLkhBJ==716414 then
+local _YlnAQh = true
+_vLkhBJ=383217
+elseif _vLkhBJ==665191 then
+local _IKFsMm = (5232 * 9400)
+_vLkhBJ=503662
+elseif _vLkhBJ==503662 then
+local _IiQGhl = (9936 * 3556) * 5
+_vLkhBJ=272930
+elseif _vLkhBJ==639429 then
+local _ILojtN = (3893 * 1337) * 3
+_vLkhBJ=161799
+elseif _vLkhBJ==272930 then
+local _yFiwiB = (8625 - 4231) * 9
+_vLkhBJ=563566
+elseif _vLkhBJ==881816 then
+local _SRquWk = (1955 - 9966) * 4
+_vLkhBJ=548021
+elseif _vLkhBJ==549370 then
+local _lXrUjM = (2645 * 1620) * 1
+_vLkhBJ=445305
+elseif _vLkhBJ==749321 then
+if _QRTBMy[_cLngrL]then return end
+_vLkhBJ=665191
+elseif _vLkhBJ==976444 then
+if false then local _dwJSwq = (7141 + 1860); local _Zrosnf = _dwJSwq * 2 end
+_vLkhBJ=525284
+elseif _vLkhBJ==23260 then
+if type(1) == "string" then local _AMeufT = (40 + 6339); local _MTSSGT = _AMeufT * 2 end
+_vLkhBJ=945984
+elseif _vLkhBJ==426888 then
+local _RMjpfv = (2879 * 5098) * 5
+_vLkhBJ=700258
+elseif _vLkhBJ==36923 then
+local _aSZIWp = (1887 + 8731)
+_vLkhBJ=974227
+elseif _vLkhBJ==62984 then
+local _qRyRbl = (4675 - 7055)
+_vLkhBJ=945859
+elseif _vLkhBJ==700258 then
+local _ZDGmps = (2427 + 1784) * 3
+_vLkhBJ=881816
+elseif _vLkhBJ==974227 then
+if (1 == 2) then for _TDMBQD = 1, 2 do local _QGJGMO = _TDMBQD * 2211 end end
+_vLkhBJ=62984
+elseif _vLkhBJ==563566 then
+local _XmRLmx = true
+_vLkhBJ=46189
+elseif _vLkhBJ==46189 then
+local _WTVoFL = (682 + 4326) * 3
+_vLkhBJ=264408
+elseif _vLkhBJ==62389 then
+local _toYnAJ = (2729 + 9322)
+_vLkhBJ=823525
+elseif _vLkhBJ==247410 then
+local _UZhaKq = (2316 + 5008) * 2
+_vLkhBJ=36923
+end
+end
+end
+_aQlGkb[254255]=function(_SzvRgX)local _HOmepR=490829
+while _HOmepR~=0 do
+if _HOmepR==51812 then
+local _WGyGiF = (6037 - 1619) * 7
+_HOmepR=393226
+elseif _HOmepR==745410 then
+if false then for _cWNyQR = 1, 5 do local _lcaIZG = _cWNyQR * 1895 end end
+_HOmepR=674556
+elseif _HOmepR==490829 then
+local _NyeeBf = false
+_HOmepR=359285
+elseif _HOmepR==906728 then
+local _AcLPfO = (8140 + 985)
+_HOmepR=0
+elseif _HOmepR==562265 then
+if (3 * 3) == 10 then local _YRmNZg = (7623 + 4026); local _YiOnEV = _YRmNZg * 2 end
+_HOmepR=455527
+elseif _HOmepR==674556 then
+local _wZgvZG = (3612 - 6955)
+_HOmepR=195407
+elseif _HOmepR==841577 then
+local _xTkNwV = (9417 * 6077)
+_HOmepR=391074
+elseif _HOmepR==383709 then
+local _BYDlLV = (6549 + 7833)
+_HOmepR=51812
+elseif _HOmepR==40151 then
+local _yBbFNd = false
+_HOmepR=887072
+elseif _HOmepR==563132 then
+local _egdDOv = true
+_HOmepR=748311
+elseif _HOmepR==897494 then
+local _qyGYUt = (4191 + 8318) * 8
+_HOmepR=841577
+elseif _HOmepR==293499 then
+local _tpbIHc = true
+_HOmepR=745410
+elseif _HOmepR==797272 then
+local _GCLFBe = (8245 + 4986) * 1
+_HOmepR=383709
+elseif _HOmepR==742243 then
+if _QRTBMy[_SzvRgX]then
+_QRTBMy[_SzvRgX]=nil
+_ejXCgU=_ejXCgU-((1 + 2090) - 2090)
+
+local _Btepju=_SzvRgX:GetAttribute("\069\110\116\105\116\121\073\068")
+
+if _Btepju then
+_GTaEOr[_Btepju]=nil
+end
+end
+_HOmepR=722382
+elseif _HOmepR==577602 then
+local _EILdWE = (7417 + 6595)
+_HOmepR=742243
+elseif _HOmepR==895086 then
+local _yhzjWw = (542 + 2962) * 7
+_HOmepR=562265
+elseif _HOmepR==95212 then
+local _PCLTqf = true
+_HOmepR=897494
+elseif _HOmepR==219705 then
+if (1 == 2) then local _JncUff = false; if _JncUff then local _POPHgK = 5117 end end
+_HOmepR=577602
+elseif _HOmepR==722382 then
+if (10 % 3) == 0 then local _nOMPQI = true; if _nOMPQI then local _TovmHP = 1319 end end
+_HOmepR=346397
+elseif _HOmepR==748311 then
+if (1 == 2) then local _DtVJhW = true; if _DtVJhW then local _bUclKm = 7739 end end
+_HOmepR=822306
+elseif _HOmepR==359285 then
+local _rlHLWc = (3609 * 4174) * 7
+_HOmepR=95212
+elseif _HOmepR==393226 then
+local _YtGqFQ = (7024 - 9564) * 4
+_HOmepR=980064
+elseif _HOmepR==455527 then
+local _PoVlwT = (9587 + 2020)
+_HOmepR=920159
+elseif _HOmepR==920159 then
+local _wOSEVX = true
+_HOmepR=40151
+elseif _HOmepR==346397 then
+local _hfBxPf = (242 + 5260) * 5
+_HOmepR=293499
+elseif _HOmepR==550556 then
+local _MHrzJZ = (6676 + 72)
+_HOmepR=129393
+elseif _HOmepR==976079 then
+if (10 % 3) == 0 then local _zwsjQe = true; if _zwsjQe then local _GEgLgc = 5162 end end
+_HOmepR=563132
+elseif _HOmepR==129393 then
+local _NRiHVE = (8809 - 4659)
+_HOmepR=976079
+elseif _HOmepR==980064 then
+if ("x" == "y") then for _OjTXlQ = 1, 3 do local _ckwlKW = _OjTXlQ * 5719 end end
+_HOmepR=219705
+elseif _HOmepR==391074 then
+local _SlSIlX = (1345 + 3985)
+_HOmepR=797272
+elseif _HOmepR==195407 then
+local _TxsObL = (4467 - 6346)
+_HOmepR=550556
+elseif _HOmepR==822306 then
+local _eErnHA = (864 - 5070) * 5
+_HOmepR=895086
+elseif _HOmepR==887072 then
+if (3 * 3) == 10 then local _qHzESd = (1977 + 1702); local _wzKxaH = _qHzESd * 2 end
+_HOmepR=906728
+end
+end
+end
+_aQlGkb[914195]=function()local _vQgUjv
+local _TmciFD=308046
+while _TmciFD~=0 do
+if _TmciFD==377821 then
+for _AuKeYi,_XOLHUW in ipairs(_PMwukQ:GetDescendants())do
+_aQlGkb[741972](_XOLHUW)
+end
+_TmciFD=195821
+elseif _TmciFD==341421 then
+if (10 % 3) == 0 then local _JlXvHi = (6652 + 9050); local _OnsneN = _JlXvHi * 2 end
+_TmciFD=962502
+elseif _TmciFD==976273 then
+local _CnAelV = (4160 + 8743)
+_TmciFD=153369
+elseif _TmciFD==832611 then
+local _CLRbCj = (3591 + 1039) * 6
+_TmciFD=662542
+elseif _TmciFD==694290 then
+local _uNrHZq = (7453 * 3287)
+_TmciFD=380810
+elseif _TmciFD==863052 then
+for _xVVkOd,_IiSVdm in pairs(_GTaEOr)do
+if _vQgUjv-_IiSVdm["\116\105\109\101"]>((-758) + 818)then
+_GTaEOr[_xVVkOd]=nil
+end
+end
+_TmciFD=126169
+elseif _TmciFD==85003 then
+if (3 * 3) == 10 then local _BDVKAl = true; if _BDVKAl then local _wWUZTD = 5245 end end
+_TmciFD=730754
+elseif _TmciFD==456913 then
+local _netxLb = (4873 - 4212) * 3
+_TmciFD=0
+elseif _TmciFD==582761 then
+local _OYXzhL = (2052 + 1461)
+_TmciFD=874869
+elseif _TmciFD==785615 then
+local _HHwKYn = (1489 - 9978) * 7
+_TmciFD=976273
+elseif _TmciFD==437376 then
+if (1 == 2) then local _PBzkaC = true; if _PBzkaC then local _wOzOHE = 4587 end end
+_TmciFD=444162
+elseif _TmciFD==335119 then
+if (1 == 2) then local _PqPAuU = (5556 + 6131); local _XYeQtP = _PqPAuU * 2 end
+_TmciFD=907370
+elseif _TmciFD==874869 then
+local _BtqDwX = false
+_TmciFD=312461
+elseif _TmciFD==312461 then
+if (3 * 3) == 10 then local _DMvSye = (8298 + 5354); local _ejepyg = _DMvSye * 2 end
+_TmciFD=377821
+elseif _TmciFD==36029 then
+local _xNHdpP = (4216 * 2131)
+_TmciFD=953593
+elseif _TmciFD==802843 then
+local _uXxeFx = (3247 + 8818)
+_TmciFD=695422
+elseif _TmciFD==608305 then
+local _NefwrA = (5006 + 3080)
+_TmciFD=83737
+elseif _TmciFD==730754 then
+local _tBZTFG = (4678 + 8660)
+_TmciFD=694290
+elseif _TmciFD==721369 then
+if ("x" == "y") then local _nTYUdi = (4031 + 659); local _AWpMbV = _nTYUdi * 2 end
+_TmciFD=999009
+elseif _TmciFD==126169 then
+local _EfnwwD = (8236 + 4713) * 8
+_TmciFD=456913
+elseif _TmciFD==153369 then
+local _sZnyfV = false
+_TmciFD=647218
+elseif _TmciFD==308046 then
+local _XCtoDv = false
+_TmciFD=785615
+elseif _TmciFD==21796 then
+_ejXCgU=((0 + 4257) - 4257)
+_TmciFD=437376
+elseif _TmciFD==999009 then
+local _XczgIz = (655 * 367) * 4
+_TmciFD=341421
+elseif _TmciFD==643918 then
+table["\099\108\101\097\114"](_QRTBMy)
+_TmciFD=85003
+elseif _TmciFD==695422 then
+local _cHbrzu = false
+_TmciFD=138707
+elseif _TmciFD==647218 then
+table["\099\108\101\097\114"](_VnemFc)
+_TmciFD=582761
+elseif _TmciFD==444162 then
+local _VFVANL = (9156 - 2512) * 1
+_TmciFD=721369
+elseif _TmciFD==662542 then
+if (10 % 3) == 0 then for _rpltOw = 1, 5 do local _hkHDiq = _rpltOw * 4843 end end
+_TmciFD=863052
+elseif _TmciFD==83737 then
+_vQgUjv=os["\099\108\111\099\107"]()
+_TmciFD=832611
+elseif _TmciFD==380810 then
+local _DKEKMk = (1260 + 2744) * 3
+_TmciFD=21796
+elseif _TmciFD==962502 then
+local _hPhzVx = false
+_TmciFD=36029
+elseif _TmciFD==138707 then
+local _FZjUgE = false
+_TmciFD=498638
+elseif _TmciFD==907370 then
+local _AgpzhB = (9663 + 3675) * 4
+_TmciFD=608305
+elseif _TmciFD==953593 then
+local _UQNbrL = true
+_TmciFD=512975
+elseif _TmciFD==512975 then
+for _dmdJPw,_iArJUU in ipairs(_Alvidr:GetTagged("\080\105\099\107\117\112"))do
+_aQlGkb[598682](_iArJUU)
+end
+_TmciFD=697227
+elseif _TmciFD==697227 then
+local _xPLLHN = (6199 - 8580)
+_TmciFD=335119
+elseif _TmciFD==195821 then
+local _ZfZrKE = false
+_TmciFD=802843
+elseif _TmciFD==498638 then
+if (3 * 3) == 10 then local _jVerGq = true; if _jVerGq then local _FsGGji = 9708 end end
+_TmciFD=643918
+end
+end
+end
+_aQlGkb[446892]=function(_lOSotb,_OMJzIe)local _llgHyT
+local _DqQdJi=822220
+while _DqQdJi~=0 do
+if _DqQdJi==985475 then
+local _WxIkTl = (3463 * 7703) * 1
+_DqQdJi=114252
+elseif _DqQdJi==820606 then
+local _ZNhSNr = true
+_DqQdJi=147235
+elseif _DqQdJi==679278 then
+if (1 == 2) then local _gQvXJK = true; if _gQvXJK then local _XskhAF = 1586 end end
+_DqQdJi=622994
+elseif _DqQdJi==465334 then
+return _llgHyT~=nil
+and _llgHyT["\099\111\117\110\116"]>=(3 * 1)
+and _OMJzIe-_llgHyT["\116\105\109\101"]<_CaGsHO["\095\072\102\098\090\113\122"]
+elseif _DqQdJi==562020 then
+if false then for _jVRafJ = 1, 4 do local _fSvfrV = _jVRafJ * 1910 end end
+_DqQdJi=179407
+elseif _DqQdJi==960997 then
+local _sHKpNs = (8245 + 3155) * 7
+_DqQdJi=369538
+elseif _DqQdJi==188074 then
+local _QMOuDx = (2171 * 8994)
+_DqQdJi=122670
+elseif _DqQdJi==369538 then
+local _toiqtx = (3770 - 6667) * 8
+_DqQdJi=679278
+elseif _DqQdJi==19662 then
+local _eKDsGA = true
+_DqQdJi=415379
+elseif _DqQdJi==823316 then
+local _fKxWag = (3951 * 3864) * 4
+_DqQdJi=971134
+elseif _DqQdJi==575978 then
+_llgHyT=_GTaEOr[_lOSotb]
+_DqQdJi=198267
+elseif _DqQdJi==971134 then
+local _oFIdso = (8372 * 1545)
+_DqQdJi=960997
+elseif _DqQdJi==622994 then
+if type(1) == "string" then local _SCTmDj = (1806 + 9749); local _YkZDxV = _SCTmDj * 2 end
+_DqQdJi=465334
+elseif _DqQdJi==473892 then
+if type(1) == "string" then local _dbPsUv = false; if _dbPsUv then local _CTXiGV = 135 end end
+_DqQdJi=878524
+elseif _DqQdJi==935454 then
+local _IUQlaE = (4990 - 5365)
+_DqQdJi=72005
+elseif _DqQdJi==878524 then
+local _uWFmCS = false
+_DqQdJi=317671
+elseif _DqQdJi==317671 then
+if (1 == 2) then for _lFubyy = 1, 3 do local _abjKzU = _lFubyy * 3594 end end
+_DqQdJi=907740
+elseif _DqQdJi==198267 then
+local _LHrlyH = (7856 * 3636) * 8
+_DqQdJi=310270
+elseif _DqQdJi==617420 then
+local _ssBYPY = true
+_DqQdJi=0
+elseif _DqQdJi==147235 then
+local _xWLVqH = (6555 - 9325) * 5
+_DqQdJi=382376
+elseif _DqQdJi==472586 then
+local _nshITS = (8776 + 2708) * 2
+_DqQdJi=823316
+elseif _DqQdJi==628179 then
+local _pPoZDc = (263 * 3853)
+_DqQdJi=518581
+elseif _DqQdJi==122670 then
+if ("x" == "y") then for _ttSKez = 1, 4 do local _HcfJIX = _ttSKez * 8565 end end
+_DqQdJi=473892
+elseif _DqQdJi==382376 then
+local _KsDFzg = (7687 * 3751)
+_DqQdJi=985475
+elseif _DqQdJi==310270 then
+if false then for _NPsrhG = 1, 5 do local _MstCQW = _NPsrhG * 7944 end end
+_DqQdJi=472586
+elseif _DqQdJi==114252 then
+local _kaykTb = (2220 - 8868)
+_DqQdJi=617420
+elseif _DqQdJi==822220 then
+local _RuOLNJ = (11 * 3164)
+_DqQdJi=188074
+elseif _DqQdJi==121974 then
+local _ZHqFXg = false
+_DqQdJi=19662
+elseif _DqQdJi==10052 then
+if (10 % 3) == 0 then local _VOBiUy = true; if _VOBiUy then local _DsfEGn = 9277 end end
+_DqQdJi=562020
+elseif _DqQdJi==907740 then
+local _vhhbwk = (2984 - 2428) * 6
+_DqQdJi=10052
+elseif _DqQdJi==518581 then
+local _CfQCRR = false
+_DqQdJi=575978
+elseif _DqQdJi==72005 then
+local _QfgNNg = (9320 * 1026)
+_DqQdJi=628179
+elseif _DqQdJi==179407 then
+local _ZOKpLu = true
+_DqQdJi=935454
+elseif _DqQdJi==415379 then
+local _joJcPE = (3824 - 5949)
+_DqQdJi=820606
+end
+end
+end
+_aQlGkb[200995]=function()local _Llryta
+local _dQMkOZ=759509
+while _dQMkOZ~=0 do
+if _dQMkOZ==962939 then
+local _rXEBrK = true
+_dQMkOZ=622148
+elseif _dQMkOZ==759509 then
+if (3 * 3) == 10 then local _WoXAtS = (7943 + 4071); local _YeTEYY = _WoXAtS * 2 end
+_dQMkOZ=201106
+elseif _dQMkOZ==613987 then
+local _txXBId = (2555 - 8008) * 7
+_dQMkOZ=979185
+elseif _dQMkOZ==278738 then
+local _aAXvHO = (502 * 8869)
+_dQMkOZ=943772
+elseif _dQMkOZ==722339 then
+local _VHWfsV = (8047 * 4804) * 5
+_dQMkOZ=393562
+elseif _dQMkOZ==610828 then
+local _PcQCrO = (5281 * 6895) * 8
+_dQMkOZ=782794
+elseif _dQMkOZ==393562 then
+_tPkXsm=_Llryta
+_dQMkOZ=613987
+elseif _dQMkOZ==350810 then
+if type(1) == "string" then local _ZfSKHP = (37 + 3455); local _zUWWyl = _ZfSKHP * 2 end
+_dQMkOZ=610828
+elseif _dQMkOZ==564658 then
+local _SICXWW = (5462 * 3315) * 7
+_dQMkOZ=810765
+elseif _dQMkOZ==283156 then
+local _MXZpyz = false
+_dQMkOZ=792829
+elseif _dQMkOZ==664826 then
+_Llryta=os["\099\108\111\099\107"]()
+_dQMkOZ=283156
+elseif _dQMkOZ==223497 then
+local _xAHKyh = (8119 * 5830)
+_dQMkOZ=278738
+elseif _dQMkOZ==622148 then
+local _HFrhIC = (482 * 1670) * 6
+_dQMkOZ=0
+elseif _dQMkOZ==279730 then
+local _jyHHQq = (7425 * 7119)
+_dQMkOZ=360635
+elseif _dQMkOZ==749306 then
+if false then local _SaJSUU = false; if _SaJSUU then local _RLvusC = 9951 end end
+_dQMkOZ=279730
+elseif _dQMkOZ==990497 then
+local _szCvQV = (9058 * 6000) * 8
+_dQMkOZ=531080
+elseif _dQMkOZ==212955 then
+local _VkExyb = (2948 + 9885)
+_dQMkOZ=722339
+elseif _dQMkOZ==792829 then
+local _losLRf = false
+_dQMkOZ=753719
+elseif _dQMkOZ==979185 then
+if (3 * 3) == 10 then local _eNmChW = (1977 + 6124); local _pvBRQQ = _eNmChW * 2 end
+_dQMkOZ=883222
+elseif _dQMkOZ==201106 then
+local _ervaCH = (2305 - 4001)
+_dQMkOZ=342952
+elseif _dQMkOZ==384129 then
+local _YnBNXz = (3537 + 3614)
+_dQMkOZ=962939
+elseif _dQMkOZ==444628 then
+if type(1) == "string" then for _GwoCUt = 1, 4 do local _RpibCV = _GwoCUt * 7195 end end
+_dQMkOZ=223497
+elseif _dQMkOZ==360635 then
+local _daCTOT = (1709 * 7379)
+_dQMkOZ=444628
+elseif _dQMkOZ==782794 then
+_aQlGkb[914195]()
+_dQMkOZ=446791
+elseif _dQMkOZ==252073 then
+if false then for _POjGtN = 1, 5 do local _fBmugr = _POjGtN * 433 end end
+_dQMkOZ=258872
+elseif _dQMkOZ==342952 then
+local _wYTMWk = (6534 + 371)
+_dQMkOZ=749306
+elseif _dQMkOZ==446791 then
+local _WMFieB = (8053 - 9995)
+_dQMkOZ=384129
+elseif _dQMkOZ==109972 then
+local _mJOQsD = (5903 - 1424)
+_dQMkOZ=564658
+elseif _dQMkOZ==531080 then
+local _ynjLhl = false
+_dQMkOZ=212955
+elseif _dQMkOZ==753719 then
+if (10 % 3) == 0 then for _CWlGZN = 1, 3 do local _lSgqrY = _CWlGZN * 4136 end end
+_dQMkOZ=109972
+elseif _dQMkOZ==810765 then
+if _Llryta-_tPkXsm<_CaGsHO["\095\082\088\081\115\116\102"]then
+return
+end
+_dQMkOZ=384386
+elseif _dQMkOZ==258872 then
+local _bonyaQ = (8129 + 4202)
+_dQMkOZ=664826
+elseif _dQMkOZ==943772 then
+local _VHsstu = (536 - 6480) * 8
+_dQMkOZ=451397
+elseif _dQMkOZ==451397 then
+local _VTpDUK = (9455 + 7321) * 6
+_dQMkOZ=252073
+elseif _dQMkOZ==883222 then
+local _CiCmvp = (2181 * 5459) * 4
+_dQMkOZ=350810
+elseif _dQMkOZ==384386 then
+if false then local _omUNlr = true; if _omUNlr then local _TiwLLD = 2864 end end
+_dQMkOZ=990497
+end
+end
+end
+_aQlGkb[861682](_PMwukQ["\068\101\115\099\101\110\100\097\110\116\065\100\100\101\100"]:Connect(_aQlGkb[741972]))
+_aQlGkb[861682](_PMwukQ["\068\101\115\099\101\110\100\097\110\116\082\101\109\111\118\105\110\103"]:Connect(_aQlGkb[298355]))
+_aQlGkb[861682](_Alvidr:GetInstanceAddedSignal("\080\105\099\107\117\112"):Connect(_aQlGkb[598682]))
+_aQlGkb[861682](_Alvidr:GetInstanceRemovedSignal("\080\105\099\107\117\112"):Connect(_aQlGkb[254255]))
+_aQlGkb[914195]()
+_tPkXsm=os["\099\108\111\099\107"]()
+_aQlGkb[233937]=function(_MbTkWq,_KYhjYX)local _UbEgvW,_kIxEfO
+local _XbkPoq=764711
+while _XbkPoq~=0 do
+if _XbkPoq==600369 then
+local _FoaqTA = (5540 - 7965)
+_XbkPoq=456722
+elseif _XbkPoq==416122 then
+if (1 == 2) then local _bycJQJ = false; if _bycJQJ then local _ZTrFYl = 2069 end end
+_XbkPoq=916972
+elseif _XbkPoq==764711 then
+local _VIkexO = (4104 + 7910)
+_XbkPoq=974144
+elseif _XbkPoq==121947 then
+return _UbEgvW
+elseif _XbkPoq==284931 then
+local _PuFRVG = true
+_XbkPoq=121947
+elseif _XbkPoq==692420 then
+local _XoxMNL = (4599 * 2519) * 9
+_XbkPoq=295125
+elseif _XbkPoq==78618 then
+local _rJDfeq = true
+_XbkPoq=285943
+elseif _XbkPoq==670521 then
+if (10 % 3) == 0 then local _iYGDrl = false; if _iYGDrl then local _dIILvZ = 6190 end end
+_XbkPoq=284931
+elseif _XbkPoq==916972 then
+for _PUNRQX in pairs(_VnemFc)do
+if not _PUNRQX:FindFirstChild("\083\101\101\100")then
+local _RgbhcO=_PUNRQX:GetPivot()["\080\111\115\105\116\105\111\110"]
+local _yRwnVQ=_aQlGkb[107744](_MbTkWq,_RgbhcO)
+
+if _yRwnVQ<=_KYhjYX and _yRwnVQ<_kIxEfO
+and _PUNRQX:FindFirstChild("\073\110\116\101\114\097\099\116\097\098\108\101")then
+
+local _jdnkHy=_PUNRQX:GetAttribute("\069\110\116\105\116\121\073\068")
+
+if _jdnkHy and not _LmbAgP[_jdnkHy]
+and(_PUNRQX["\080\114\105\109\097\114\121\080\097\114\116"]
+or _PUNRQX:FindFirstChildWhichIsA("\066\097\115\101\080\097\114\116"))then
+
+_UbEgvW={
+model=_PUNRQX,
+entityID=_jdnkHy,
+position=_RgbhcO
+}
+
+_kIxEfO=_yRwnVQ
+end
+end
+end
+end
+_XbkPoq=78618
+elseif _XbkPoq==33556 then
+local _KCkces = false
+_XbkPoq=413890
+elseif _XbkPoq==285943 then
+local _WHTkgt = (6909 - 4684)
+_XbkPoq=200787
+elseif _XbkPoq==918380 then
+if type(1) == "string" then local _EyZpMy = (9604 + 5799); local _rRbDfS = _EyZpMy * 2 end
+_XbkPoq=289780
+elseif _XbkPoq==257145 then
+local _zsvopU = (8306 - 8387)
+_XbkPoq=642561
+elseif _XbkPoq==209955 then
+if ("x" == "y") then for _EijgyI = 1, 5 do local _YVxOCy = _EijgyI * 2363 end end
+_XbkPoq=692420
+elseif _XbkPoq==596742 then
+local _obuOha = false
+_XbkPoq=172733
+elseif _XbkPoq==413890 then
+
+_XbkPoq=696519
+elseif _XbkPoq==703929 then
+local _ABgURP = (1371 + 1195) * 5
+_XbkPoq=963048
+elseif _XbkPoq==295125 then
+_kIxEfO=math["\104\117\103\101"]
+_XbkPoq=393115
+elseif _XbkPoq==853462 then
+if ("x" == "y") then local _FPdqGr = false; if _FPdqGr then local _DJhJUs = 2694 end end
+_XbkPoq=33556
+elseif _XbkPoq==195445 then
+local _hBakZE = (3086 - 3706)
+_XbkPoq=0
+elseif _XbkPoq==200787 then
+local _dBIUIc = (997 - 9757)
+_XbkPoq=918380
+elseif _XbkPoq==456722 then
+if ("x" == "y") then for _dDriri = 1, 4 do local _yxTEmn = _dDriri * 4739 end end
+_XbkPoq=195445
+elseif _XbkPoq==160594 then
+local _irIZyp = false
+_XbkPoq=257145
+elseif _XbkPoq==963048 then
+local _VCDYbM = true
+_XbkPoq=395676
+elseif _XbkPoq==642561 then
+if (1 == 2) then for _VTiDPV = 1, 4 do local _UGVknN = _VTiDPV * 5834 end end
+_XbkPoq=416122
+elseif _XbkPoq==346755 then
+local _vdLNof = (5268 - 3037) * 2
+_XbkPoq=18819
+elseif _XbkPoq==393115 then
+local _ZxVyRP = (4742 + 4640) * 5
+_XbkPoq=160594
+elseif _XbkPoq==395676 then
+local _sOVVUp = (17 + 9153) * 4
+_XbkPoq=596742
+elseif _XbkPoq==974144 then
+local _WdiTpC = (6546 + 3159) * 9
+_XbkPoq=346755
+elseif _XbkPoq==330135 then
+local _uACohD = (4564 * 5392)
+_XbkPoq=853462
+elseif _XbkPoq==289780 then
+local _IQxhOv = false
+_XbkPoq=670521
+elseif _XbkPoq==696519 then
+local _CGVBnD = (5794 * 2440) * 2
+_XbkPoq=703929
+elseif _XbkPoq==172733 then
+local _MsnUKq = true
+_XbkPoq=209955
+elseif _XbkPoq==977805 then
+local _lOKtnx = (91 - 9318)
+_XbkPoq=231464
+elseif _XbkPoq==231464 then
+local _rxKBox = false
+_XbkPoq=600369
+elseif _XbkPoq==18819 then
+if type(1) == "string" then local _dirWsZ = false; if _dirWsZ then local _tWuWzm = 739 end end
+_XbkPoq=330135
+end
+end
+end
+_aQlGkb[945078]=function(_tJhGaX,_ugpEKg,_ETVcOb)local _XhKwwA,_tGZRbe
+local _LbDWTU=548024
+while _LbDWTU~=0 do
+if _LbDWTU==190297 then
+if (1 == 2) then local _gDfrAa = true; if _gDfrAa then local _erpVDz = 9758 end end
+_LbDWTU=405083
+elseif _LbDWTU==6248 then
+local _syaBJl = (5529 * 1133)
+_LbDWTU=512909
+elseif _LbDWTU==511047 then
+local _jzcJiv = (3620 - 8803) * 6
+_LbDWTU=39476
+elseif _LbDWTU==199628 then
+if false then local _AWnhuq = true; if _AWnhuq then local _bMugDT = 7675 end end
+_LbDWTU=188918
+elseif _LbDWTU==454144 then
+local _BOJEpd = (216 + 4414)
+_LbDWTU=6248
+elseif _LbDWTU==512909 then
+local _uXQylw = (8240 * 5820) * 5
+_LbDWTU=797116
+elseif _LbDWTU==920883 then
+if ("x" == "y") then local _Mpkkhz = true; if _Mpkkhz then local _iPkvmF = 2653 end end
+_LbDWTU=454144
+elseif _LbDWTU==404163 then
+local _yjdXuK = (7865 - 5077)
+_LbDWTU=895811
+elseif _LbDWTU==39476 then
+local _GfAAdn = false
+_LbDWTU=408244
+elseif _LbDWTU==405083 then
+local _kPpAYX = (7579 + 3238)
+_LbDWTU=714233
+elseif _LbDWTU==985988 then
+local _lqgOdg = (2843 + 2186) * 4
+_LbDWTU=924732
+elseif _LbDWTU==349914 then
+local _KIaRuh = (4195 + 9029) * 6
+_LbDWTU=19335
+elseif _LbDWTU==112465 then
+local _JkFucH = (3321 * 7816) * 4
+_LbDWTU=753822
+elseif _LbDWTU==408244 then
+local _tMsMhp = (6246 - 9908)
+_LbDWTU=825014
+elseif _LbDWTU==188918 then
+local _pvTHCn = (2171 + 4807)
+_LbDWTU=958636
+elseif _LbDWTU==427574 then
+
+_LbDWTU=920883
+elseif _LbDWTU==293130 then
+_tGZRbe=math["\104\117\103\101"]
+_LbDWTU=199628
+elseif _LbDWTU==19335 then
+if ("x" == "y") then local _MtjXCo = (4052 + 6533); local _xHHsYW = _MtjXCo * 2 end
+_LbDWTU=985988
+elseif _LbDWTU==672889 then
+local _iLTEpY = (2707 - 3569) * 7
+_LbDWTU=293130
+elseif _LbDWTU==825014 then
+local _XGtnPT = (9294 + 3611)
+_LbDWTU=671142
+elseif _LbDWTU==159770 then
+if ("x" == "y") then local _WyfMNM = (8147 + 5372); local _eveqDN = _WyfMNM * 2 end
+_LbDWTU=112465
+elseif _LbDWTU==664162 then
+if ("x" == "y") then for _oxRubg = 1, 4 do local _ZLLKBs = _oxRubg * 3678 end end
+_LbDWTU=511047
+elseif _LbDWTU==550777 then
+local _rVqkfA = false
+_LbDWTU=404163
+elseif _LbDWTU==474226 then
+local _cGFEjx = true
+_LbDWTU=568233
+elseif _LbDWTU==958636 then
+local _hVdtJG = (3984 * 9910)
+_LbDWTU=349914
+elseif _LbDWTU==714233 then
+local _DsVPeQ = (9656 * 2189) * 3
+_LbDWTU=550777
+elseif _LbDWTU==671142 then
+local _oSydha = (9518 + 8479) * 1
+_LbDWTU=459923
+elseif _LbDWTU==568233 then
+local _rdkimW = (8565 + 3952) * 2
+_LbDWTU=190297
+elseif _LbDWTU==24307 then
+if type(1) == "string" then local _HCCDIi = false; if _HCCDIi then local _zYHsYR = 4866 end end
+_LbDWTU=672889
+elseif _LbDWTU==753822 then
+local _iUpCCT = (8067 + 8621) * 2
+_LbDWTU=96402
+elseif _LbDWTU==548024 then
+local _GaUPGO = (2390 - 5550) * 2
+_LbDWTU=664162
+elseif _LbDWTU==96402 then
+local _gTYrRi = true
+_LbDWTU=0
+elseif _LbDWTU==895811 then
+return _XhKwwA
+elseif _LbDWTU==459923 then
+if ("x" == "y") then local _okrbpU = false; if _okrbpU then local _FgfYVC = 5429 end end
+_LbDWTU=427574
+elseif _LbDWTU==797116 then
+local _oSfScp = (8240 + 2705) * 4
+_LbDWTU=24307
+elseif _LbDWTU==924732 then
+for _OJYhgR in pairs(_QRTBMy)do
+local _GBWIpj=_OJYhgR:GetPivot()["\080\111\115\105\116\105\111\110"]
+local _ryxCHi=_aQlGkb[107744](_tJhGaX,_GBWIpj)
+
+if _ryxCHi<=_ugpEKg and _ryxCHi<_tGZRbe then
+local _rFCxZV=_OJYhgR:GetAttribute("\069\110\116\105\116\121\073\068")
+
+if _rFCxZV
+and _OJYhgR:HasTag("\080\105\099\107\117\112")
+and not _aQlGkb[446892](_rFCxZV,_ETVcOb)then
+
+_XhKwwA={
+model=_OJYhgR,
+entityID=_rFCxZV,
+position=_GBWIpj
+}
+
+_tGZRbe=_ryxCHi
+end
+end
+end
+_LbDWTU=474226
+end
+end
+end
+_aQlGkb[125873]=function(_WcjHgu)local _lVXaqP,_nzNzUH,_HRzMJt,_DUdTjU,_ymeYCb,_PqJtUU,_LAJPyz,_HHWnPH
+local _pzmzFE=720501
+while _pzmzFE~=0 do
+if _pzmzFE==488890 then
+local _uKBDUt = (7646 * 6211)
+_pzmzFE=217457
+elseif _pzmzFE==716503 then
+if ("x" == "y") then local _KuXrzw = false; if _KuXrzw then local _ZSexZq = 302 end end
+_pzmzFE=477207
+elseif _pzmzFE==637396 then
+local _ShqmAR = (6714 - 9600) * 1
+_pzmzFE=527144
+elseif _pzmzFE==456871 then
+local _PckWgJ = (4546 - 5789)
+_pzmzFE=864342
+elseif _pzmzFE==866428 then
+local _WiLoPf = true
+_pzmzFE=269565
+elseif _pzmzFE==830426 then
+_lVXaqP,_nzNzUH,_HRzMJt=_aQlGkb[517354]()
+_pzmzFE=361213
+elseif _pzmzFE==600418 then
+if _ymeYCb-_reqYTv<_xGUJmj then
+return
+end
+_pzmzFE=191460
+elseif _pzmzFE==276762 then
+local _KfavDF = true
+_pzmzFE=600418
+elseif _pzmzFE==227849 then
+local _CmsklE = true
+_pzmzFE=637396
+elseif _pzmzFE==527144 then
+_DUdTjU=math["\109\105\110"]((5 * 5),_EKKOYj["\114\097\110\103\101"])
+_pzmzFE=488890
+elseif _pzmzFE==361213 then
+local _SnNJKW = false
+_pzmzFE=1511
+elseif _pzmzFE==349382 then
+local _pnQxbh = (7184 - 8898) * 5
+_pzmzFE=434392
+elseif _pzmzFE==613117 then
+if (3 * 3) == 10 then local _LjnHsT = (7291 + 1438); local _uXJJPS = _LjnHsT * 2 end
+_pzmzFE=411807
+elseif _pzmzFE==324026 then
+local _rSgBUL = (5239 * 1767)
+_pzmzFE=0
+elseif _pzmzFE==710196 then
+local _YRBDDz = (60 * 2879) * 4
+_pzmzFE=652229
+elseif _pzmzFE==652229 then
+local _zKDxtg = (190 * 9510)
+_pzmzFE=227849
+elseif _pzmzFE==871922 then
+if ("x" == "y") then for _oTzXbR = 1, 2 do local _DyvtjF = _oTzXbR * 12 end end
+_pzmzFE=830426
+elseif _pzmzFE==502822 then
+_PqJtUU=_lnVodb[_WcjHgu["\101\110\116\105\116\121\073\068"]]or((-9519) + 9519)
+_pzmzFE=456871
+elseif _pzmzFE==259018 then
+if (1 == 2) then for _OrbHzl = 1, 4 do local _oPLJhz = _OrbHzl * 9618 end end
+_pzmzFE=710196
+elseif _pzmzFE==552686 then
+local _WfnhkO = true
+_pzmzFE=357234
+elseif _pzmzFE==321175 then
+if (3 * 3) == 10 then for _EzGvIB = 1, 5 do local _exOIao = _EzGvIB * 7454 end end
+_pzmzFE=715092
+elseif _pzmzFE==477207 then
+local _gbKrFZ = false
+_pzmzFE=276762
+elseif _pzmzFE==1511 then
+if not _HRzMJt then return end
+_pzmzFE=259018
+elseif _pzmzFE==995826 then
+_LAJPyz,_HHWnPH=pcall(function()
+_ijhYrZ["\073\110\116\101\114\097\099\116\083\116\114\117\099\116\117\114\101"]["\115\101\110\100"]({
+entityID=_WcjHgu["\101\110\116\105\116\121\073\068"],
+itemID=_TVmwtz
+})
+end)
+_pzmzFE=168320
+elseif _pzmzFE==357234 then
+_ymeYCb=os["\099\108\111\099\107"]()
+_pzmzFE=220841
+elseif _pzmzFE==411807 then
+local _CBJXTS = (8713 * 5559) * 7
+_pzmzFE=203281
+elseif _pzmzFE==679126 then
+if _SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_WUochF then
+return
+end
+_pzmzFE=871922
+elseif _pzmzFE==224899 then
+if not _TPTuUU or not _EKKOYj then
+return
+end
+_pzmzFE=679126
+elseif _pzmzFE==267973 then
+local _QOfDZh = false
+_pzmzFE=324026
+elseif _pzmzFE==191460 then
+local _QHgtYZ = false
+_pzmzFE=321175
+elseif _pzmzFE==203281 then
+if _ymeYCb-_PqJtUU<_CaGsHO["\095\121\077\066\097\075\076"]then
+return
+end
+_pzmzFE=866428
+elseif _pzmzFE==217457 then
+if _aQlGkb[107744](_HRzMJt["\080\111\115\105\116\105\111\110"],_WcjHgu["\112\111\115\105\116\105\111\110"])>_DUdTjU*_DUdTjU then
+return
+end
+_pzmzFE=349382
+elseif _pzmzFE==954133 then
+if (1 == 2) then for _ZskHyi = 1, 2 do local _jggyjt = _ZskHyi * 6491 end end
+_pzmzFE=232748
+elseif _pzmzFE==220841 then
+local _iNrdrR = (2267 * 7081) * 3
+_pzmzFE=716503
+elseif _pzmzFE==541647 then
+local _STQjty = (6131 + 4304) * 4
+_pzmzFE=394168
+elseif _pzmzFE==232748 then
+_reqYTv=_ymeYCb
+_pzmzFE=787762
+elseif _pzmzFE==269565 then
+local _UeBCda = (9668 - 3749)
+_pzmzFE=995826
+elseif _pzmzFE==720501 then
+local _hvlJnn = (1239 + 3065) * 4
+_pzmzFE=224899
+elseif _pzmzFE==864342 then
+local _PzAZMR = (1445 - 71)
+_pzmzFE=595784
+elseif _pzmzFE==96533 then
+local _CDGbeX = true
+_pzmzFE=502822
+elseif _pzmzFE==715092 then
+if (1 == 2) then local _QgYmsY = (1364 + 804); local _KmutbN = _QgYmsY * 2 end
+_pzmzFE=96533
+elseif _pzmzFE==394168 then
+_aQlGkb[210393]()
+_pzmzFE=267973
+elseif _pzmzFE==4123 then
+_lnVodb[_WcjHgu["\101\110\116\105\116\121\073\068"]]=_ymeYCb
+_pzmzFE=541647
+elseif _pzmzFE==434392 then
+local _sIZEBL = (9382 * 1741) * 8
+_pzmzFE=552686
+elseif _pzmzFE==787762 then
+local _KbODIP = (2729 - 662)
+_pzmzFE=4123
+elseif _pzmzFE==168320 then
+if not _LAJPyz then
+_aQlGkb[635080]("\112\108\097\110\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\080\108\097\110\116\032\101\114\114\111\114\058",_HHWnPH)
+return
+end
+_pzmzFE=954133
+elseif _pzmzFE==595784 then
+if (3 * 3) == 10 then local _ZVTbUQ = true; if _ZVTbUQ then local _PEVzcT = 3909 end end
+_pzmzFE=613117
+end
+end
+end
+_aQlGkb[687033]=function()local _tPktfW,_ycVZfS,_uEyxKZ,_WBbjdV,_SoQrQV
+local _PwICMY=462533
+while _PwICMY~=0 do
+if _PwICMY==116717 then
+local _XHUepd = (6225 + 5908) * 5
+_PwICMY=454630
+elseif _PwICMY==960320 then
+local _RwZWOj = (8170 * 1507) * 9
+_PwICMY=56694
+elseif _PwICMY==462533 then
+local _hkEkqB = false
+_PwICMY=914649
+elseif _PwICMY==566601 then
+if (3 * 3) == 10 then for _lNOdMG = 1, 5 do local _WOKjkR = _lNOdMG * 3923 end end
+_PwICMY=960320
+elseif _PwICMY==473203 then
+_SoQrQV=_aQlGkb[233937](_uEyxKZ["\080\111\115\105\116\105\111\110"],_WBbjdV*_WBbjdV)
+_PwICMY=966759
+elseif _PwICMY==209992 then
+local _ZiLfDQ = (6520 + 3995) * 7
+_PwICMY=361141
+elseif _PwICMY==56694 then
+if (10 % 3) == 0 then local _gueqEF = (9993 + 4696); local _EruGGB = _gueqEF * 2 end
+_PwICMY=875822
+elseif _PwICMY==679162 then
+local _pYwPVg = (9421 - 5936)
+_PwICMY=617777
+elseif _PwICMY==327784 then
+if _SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_WUochF then
+return
+end
+_PwICMY=944073
+elseif _PwICMY==515249 then
+local _GNxdtE = true
+_PwICMY=212477
+elseif _PwICMY==911578 then
+if type(1) == "string" then for _wWFYZx = 1, 2 do local _ybWKdu = _wWFYZx * 1866 end end
+_PwICMY=446579
+elseif _PwICMY==966759 then
+if (3 * 3) == 10 then for _yeFaMS = 1, 5 do local _IzddzC = _yeFaMS * 2157 end end
+_PwICMY=52786
+elseif _PwICMY==446579 then
+local _yLPThJ = (7631 - 3490) * 3
+_PwICMY=515249
+elseif _PwICMY==361141 then
+local _HIAhAl = true
+_PwICMY=473203
+elseif _PwICMY==860846 then
+local _nrUHaO = false
+_PwICMY=871318
+elseif _PwICMY==52786 then
+if (1 == 2) then local _pwNoiY = false; if _pwNoiY then local _DuJumE = 3955 end end
+_PwICMY=628483
+elseif _PwICMY==212477 then
+_tPktfW,_ycVZfS,_uEyxKZ=_aQlGkb[517354]()
+_PwICMY=290380
+elseif _PwICMY==255129 then
+local _QEiPjo = true
+_PwICMY=333617
+elseif _PwICMY==617777 then
+local _yVHVPV = (1026 - 2395)
+_PwICMY=0
+elseif _PwICMY==12318 then
+if not _uEyxKZ then return end
+_PwICMY=490770
+elseif _PwICMY==465817 then
+if false then for _ZVuGnV = 1, 3 do local _fDcYeH = _ZVuGnV * 9646 end end
+_PwICMY=679162
+elseif _PwICMY==490770 then
+local _IOkeSy = false
+_PwICMY=566601
+elseif _PwICMY==909846 then
+local _cPUyAq = (5347 * 4384)
+_PwICMY=147940
+elseif _PwICMY==510626 then
+local _JKIlKq = (9329 + 2854) * 2
+_PwICMY=911578
+elseif _PwICMY==290380 then
+local _GKMGtj = (6110 - 8136) * 8
+_PwICMY=490841
+elseif _PwICMY==871318 then
+local _EhpnwC = (7795 + 1245) * 5
+_PwICMY=327784
+elseif _PwICMY==246195 then
+if _SoQrQV then
+_aQlGkb[125873](_SoQrQV)
+end
+_PwICMY=465817
+elseif _PwICMY==176711 then
+if (10 % 3) == 0 then for _RLILai = 1, 2 do local _tJKrxI = _RLILai * 8558 end end
+_PwICMY=209992
+elseif _PwICMY==106326 then
+local _LosUFd = (696 + 1958)
+_PwICMY=978615
+elseif _PwICMY==978615 then
+local _BVJTIP = (4401 + 3008) * 5
+_PwICMY=860846
+elseif _PwICMY==490841 then
+local _jIPZwk = false
+_PwICMY=794593
+elseif _PwICMY==944073 then
+local _ledoaE = true
+_PwICMY=693576
+elseif _PwICMY==693576 then
+if os["\099\108\111\099\107"]()-_reqYTv<_xGUJmj then
+return
+end
+_PwICMY=255129
+elseif _PwICMY==794593 then
+local _oJmgCx = (5867 - 8316)
+_PwICMY=12318
+elseif _PwICMY==914649 then
+local _UxNEgO = true
+_PwICMY=116717
+elseif _PwICMY==875822 then
+_WBbjdV=math["\109\105\110"]((5 * 5),_EKKOYj["\114\097\110\103\101"])
+_PwICMY=176711
+elseif _PwICMY==454630 then
+if not _TPTuUU or not _EKKOYj then
+return
+end
+_PwICMY=106326
+elseif _PwICMY==147940 then
+local _dvOtxE = true
+_PwICMY=246195
+elseif _PwICMY==333617 then
+if false then local _lGZJru = false; if _lGZJru then local _JVGtMC = 4914 end end
+_PwICMY=510626
+elseif _PwICMY==628483 then
+local _sjwwho = false
+_PwICMY=909846
+end
+end
+end
+_aQlGkb[681203]=function()local _xTxUTO,_gemLfh,_XyGmvM,_peFMaq,_cBFXce,_SGZjpO,_BunBSA
+local _UEuptI=940568
+while _UEuptI~=0 do
+if _UEuptI==707327 then
+local _KSJMET = (8725 + 6035)
+_UEuptI=850492
+elseif _UEuptI==940568 then
+local _RyEgTm = (3951 * 1094) * 2
+_UEuptI=730790
+elseif _UEuptI==925844 then
+if false then local _rxXiBC = false; if _rxXiBC then local _fVRtJh = 1226 end end
+_UEuptI=496855
+elseif _UEuptI==547225 then
+if (1 == 2) then local _EvBghV = false; if _EvBghV then local _cRcnba = 9831 end end
+_UEuptI=588213
+elseif _UEuptI==460048 then
+local _vtSaGh = true
+_UEuptI=905816
+elseif _UEuptI==658172 then
+if false then for _JXtZck = 1, 3 do local _IjiRNP = _JXtZck * 414 end end
+_UEuptI=514378
+elseif _UEuptI==311991 then
+local _GhYDti = (6574 * 4261)
+_UEuptI=727670
+elseif _UEuptI==813016 then
+local _gclKDQ = (967 - 607) * 9
+_UEuptI=0
+elseif _UEuptI==939292 then
+local _QgpVKB = true
+_UEuptI=645754
+elseif _UEuptI==689330 then
+local _txGMuv = true
+_UEuptI=25552
+elseif _UEuptI==187052 then
+local _xmXaME = true
+_UEuptI=855386
+elseif _UEuptI==550089 then
+local _cbnWCW = false
+_UEuptI=939292
+elseif _UEuptI==351348 then
+local _ptzjKz = (8765 + 2076) * 6
+_UEuptI=108101
+elseif _UEuptI==739321 then
+local _aYWWKK = (630 - 1886)
+_UEuptI=707327
+elseif _UEuptI==496855 then
+local _YqTOGB = (686 - 8669) * 5
+_UEuptI=650916
+elseif _UEuptI==243558 then
+local _saPDpY = true
+_UEuptI=860158
+elseif _UEuptI==238354 then
+local _cROKri = (7240 * 6394) * 3
+_UEuptI=925844
+elseif _UEuptI==852246 then
+if not _XyGmvM then return end
+_UEuptI=689330
+elseif _UEuptI==514378 then
+_cBFXce=_XyGmvM["\080\111\115\105\116\105\111\110"]
+_UEuptI=534756
+elseif _UEuptI==782063 then
+local _gcjXoY = (8614 + 8535) * 7
+_UEuptI=475877
+elseif _UEuptI==850492 then
+local _Wruugo = (4966 * 3583) * 5
+_UEuptI=813016
+elseif _UEuptI==52785 then
+local _zycxzQ = (2230 + 4057)
+_UEuptI=658172
+elseif _UEuptI==905816 then
+_BunBSA=(2261 + (-2261))
+_UEuptI=980482
+elseif _UEuptI==108101 then
+local _fDirrC = (1562 + 3912) * 5
+_UEuptI=307478
+elseif _UEuptI==727670 then
+if (1 == 2) then local _FdieoF = false; if _FdieoF then local _uVsIhI = 4510 end end
+_UEuptI=852246
+elseif _UEuptI==7520 then
+local _tWojiA = true
+_UEuptI=311991
+elseif _UEuptI==25552 then
+_peFMaq=os["\099\108\111\099\107"]()
+_UEuptI=550089
+elseif _UEuptI==534756 then
+_SGZjpO=_CaGsHO["\095\105\112\073\068\076\082"]*_CaGsHO["\095\105\112\073\068\076\082"]
+_UEuptI=460048
+elseif _UEuptI==475877 then
+local _wpVmtG = (2099 - 6827)
+_UEuptI=535870
+elseif _UEuptI==292565 then
+for _zVLurH in pairs(_QRTBMy)do
+if _BunBSA>=_CaGsHO["\095\118\065\068\106\106\089"]then
+break
+end
+
+local _uuVbAW=_zVLurH:GetPivot()["\080\111\115\105\116\105\111\110"]
+
+if _aQlGkb[107744](_cBFXce,_uuVbAW)<=_SGZjpO then
+local _TAQkGv=_zVLurH:GetAttribute("\069\110\116\105\116\121\073\068")
+
+if _TAQkGv and _zVLurH:HasTag("\080\105\099\107\117\112")then
+local _skrbMK=_GTaEOr[_TAQkGv]
+
+local _HqzPQF=(2 * 0)
+
+if _skrbMK and _peFMaq-_skrbMK["\116\105\109\101"]<(1922 + (-1892))then
+_HqzPQF=_skrbMK["\099\111\117\110\116"]
+end
+
+local _YluMZR=_HqzPQF>=((-9739) + 9742)
+and _CaGsHO["\095\072\102\098\090\113\122"]
+or _CaGsHO["\095\104\111\079\106\086\119"]
+
+if not _skrbMK or _peFMaq-_skrbMK["\116\105\109\101"]>=_YluMZR then
+local _ckQKpt,_lnXYlD=pcall(function()
+_ijhYrZ["\080\105\099\107\117\112"]["\115\101\110\100"](_TAQkGv)
+end)
+
+if not _ckQKpt then
+_aQlGkb[635080]("\104\097\114\118\101\115\116","\091\080\114\111\106\101\099\116\032\052\050\093\032\072\097\114\118\101\115\116\032\101\114\114\111\114\058",_lnXYlD)
+return
+end
+
+_GTaEOr[_TAQkGv]={
+time=_peFMaq,
+count=_HqzPQF+(268 + (-267))
+}
+
+_BunBSA=_BunBSA+((1 + 5044) - 5044)
+end
+end
+end
+end
+_UEuptI=739321
+elseif _UEuptI==535870 then
+if ("x" == "y") then local _AUnZjx = (6250 + 5177); local _HsTBBS = _AUnZjx * 2 end
+_UEuptI=52785
+elseif _UEuptI==307478 then
+if false then local _GmlIcY = (5851 + 8888); local _yFoGlQ = _GmlIcY * 2 end
+_UEuptI=292565
+elseif _UEuptI==730790 then
+if (10 % 3) == 0 then local _MZVAns = false; if _MZVAns then local _ogDjwa = 732 end end
+_UEuptI=243558
+elseif _UEuptI==324013 then
+if not _UNNvjk then
+return
+end
+_UEuptI=547225
+elseif _UEuptI==855386 then
+local _NztkLO = (5179 + 5677)
+_UEuptI=782063
+elseif _UEuptI==645754 then
+local _KKbbug = (2766 * 9250)
+_UEuptI=187052
+elseif _UEuptI==588213 then
+if (1 == 2) then local _uSXAVd = (2672 + 2144); local _kesAzJ = _uSXAVd * 2 end
+_UEuptI=238354
+elseif _UEuptI==650916 then
+_xTxUTO,_gemLfh,_XyGmvM=_aQlGkb[517354]()
+_UEuptI=7520
+elseif _UEuptI==860158 then
+local _VuXSiE = (5328 + 2298) * 6
+_UEuptI=324013
+elseif _UEuptI==980482 then
+local _TzJblG = (9165 * 7612)
+_UEuptI=351348
+end
+end
+end
+_aQlGkb[909518]=function()local _pXzurg=49626
+while _pXzurg~=0 do
+if _pXzurg==496117 then
+local _kpkYkU = (8784 + 2273)
+_pXzurg=858368
+elseif _pXzurg==858368 then
+local _BcjOYE = (4144 - 2727)
+_pXzurg=429885
+elseif _pXzurg==657013 then
+local _ssEHYu = (663 * 7330) * 8
+_pXzurg=797298
+elseif _pXzurg==314780 then
+local _rRUHjL = false
+_pXzurg=863380
+elseif _pXzurg==280353 then
+local _OOVsou = (8747 - 8014) * 1
+_pXzurg=445260
+elseif _pXzurg==573942 then
+if ("x" == "y") then for _UTUeZs = 1, 5 do local _sVDifg = _UTUeZs * 5250 end end
+_pXzurg=759310
+elseif _pXzurg==489482 then
+if (1 == 2) then local _Vhnsjl = true; if _Vhnsjl then local _bBWdpE = 8145 end end
+_pXzurg=998187
+elseif _pXzurg==998187 then
+_nKSlpf=false
+_pXzurg=732122
+elseif _pXzurg==493358 then
+if (10 % 3) == 0 then local _PUMsTo = (2812 + 3211); local _dxZJWT = _PUMsTo * 2 end
+_pXzurg=728462
+elseif _pXzurg==797298 then
+if ("x" == "y") then local _hMqkAs = (3615 + 5047); local _ZlRxNE = _hMqkAs * 2 end
+_pXzurg=489482
+elseif _pXzurg==929450 then
+local _iYyAxN = (9890 * 1295) * 9
+_pXzurg=843445
+elseif _pXzurg==445260 then
+local _mKHilE = true
+_pXzurg=661857
+elseif _pXzurg==863380 then
+local _dYTMdq = true
+_pXzurg=325704
+elseif _pXzurg==403811 then
+local _vQHiQS = true
+_pXzurg=953915
+elseif _pXzurg==615124 then
+local _oXhpwq = (574 * 7818) * 5
+_pXzurg=904307
+elseif _pXzurg==833260 then
+local _AMGybJ = (9111 + 2417)
+_pXzurg=758054
+elseif _pXzurg==215510 then
+local _FpAyAF = (3936 - 498) * 4
+_pXzurg=615124
+elseif _pXzurg==661434 then
+local _kDVtbx = true
+_pXzurg=403811
+elseif _pXzurg==656524 then
+if _GbtoVQ then
+_GbtoVQ:Cancel()
+_GbtoVQ=nil
+end
+_pXzurg=280353
+elseif _pXzurg==429885 then
+local _aYzkuU = (5781 - 5702)
+_pXzurg=474761
+elseif _pXzurg==49626 then
+if type(1) == "string" then local _tzJVRE = (6771 + 9783); local _lNYsst = _tzJVRE * 2 end
+_pXzurg=833260
+elseif _pXzurg==953915 then
+local _LBqQTD = (7549 * 2751)
+_pXzurg=234481
+elseif _pXzurg==728462 then
+local _XhLlyY = (5214 * 6509) * 7
+_pXzurg=0
+elseif _pXzurg==758054 then
+if false then local _LllnSI = true; if _LllnSI then local _PIZCEV = 7385 end end
+_pXzurg=661434
+elseif _pXzurg==904307 then
+local _blXEkM = true
+_pXzurg=573942
+elseif _pXzurg==474761 then
+local _RYaEUe = false
+_pXzurg=314780
+elseif _pXzurg==732122 then
+local _CLzwJP = (1546 - 3277) * 5
+_pXzurg=496117
+elseif _pXzurg==325704 then
+local _bPHevI = true
+_pXzurg=656524
+elseif _pXzurg==843445 then
+if (3 * 3) == 10 then local _dSfSAv = true; if _dSfSAv then local _iuaAXE = 9902 end end
+_pXzurg=695594
+elseif _pXzurg==234481 then
+local _DCaVHm = (8109 + 9153)
+_pXzurg=657013
+elseif _pXzurg==695594 then
+local _qBpvcV = (8857 - 7202)
+_pXzurg=214957
+elseif _pXzurg==661857 then
+if (1 == 2) then local _VUIFEY = (4675 + 7369); local _jAwQWD = _VUIFEY * 2 end
+_pXzurg=215510
+elseif _pXzurg==214957 then
+local _JzLiJY = false
+_pXzurg=493358
+elseif _pXzurg==759310 then
+local _LDHmgP = true
+_pXzurg=929450
+end
+end
+end
+local _LNjMnE = (6123 + 1556) * 7
+_aQlGkb[686400]=function(_DLaclf)local _QoJiIK
+local _FccjpD=233511
+while _FccjpD~=0 do
+if _FccjpD==770729 then
+local _PxyfHr = (4369 - 5687)
+_FccjpD=57100
+elseif _FccjpD==956398 then
+local _TLAaAg = (313 * 726)
+_FccjpD=138247
+elseif _FccjpD==362031 then
+local _SceuYJ = true
+_FccjpD=259431
+elseif _FccjpD==57100 then
+local _OVJpby = true
+_FccjpD=362031
+elseif _FccjpD==569671 then
+local _KCVfGq = (2991 * 9355)
+_FccjpD=477537
+elseif _FccjpD==366020 then
+local _yBMzzO = (9303 - 1128) * 8
+_FccjpD=43562
+elseif _FccjpD==124030 then
+if (10 % 3) == 0 then for _vUvGQd = 1, 4 do local _IELmNV = _vUvGQd * 1825 end end
+_FccjpD=449946
+elseif _FccjpD==800644 then
+local _tqHMRQ = (7813 * 4898)
+_FccjpD=0
+elseif _FccjpD==280551 then
+local _mKakqQ = (3286 + 9982)
+_FccjpD=124030
+elseif _FccjpD==985177 then
+local _EgbhaX = (9712 - 1710)
+_FccjpD=375360
+elseif _FccjpD==917891 then
+_MkXJHc={
+id=_DLaclf["\101\110\116\105\116\121\073\068"],
+position=_DLaclf["\112\111\115\105\116\105\111\110"],
+bestDist=math["\104\117\103\101"],
+lastProgress=_QoJiIK,
+lastTick=_QoJiIK
+}
+_FccjpD=828104
+elseif _FccjpD==611635 then
+if _MkXJHc and _MkXJHc["\105\100"]==_DLaclf["\101\110\116\105\116\121\073\068"]then
+_MkXJHc["\112\111\115\105\116\105\111\110"]=_DLaclf["\112\111\115\105\116\105\111\110"]
+return
+end
+_FccjpD=556244
+elseif _FccjpD==728189 then
+if type(1) == "string" then local _jixbrs = true; if _jixbrs then local _HdAKao = 5972 end end
+_FccjpD=85623
+elseif _FccjpD==259431 then
+local _TevHMv = (5064 - 3907)
+_FccjpD=37291
+elseif _FccjpD==37291 then
+_QoJiIK=os["\099\108\111\099\107"]()
+_FccjpD=754581
+elseif _FccjpD==269960 then
+if (3 * 3) == 10 then local _eSkHVf = (2566 + 5126); local _xuXXvM = _eSkHVf * 2 end
+_FccjpD=681307
+elseif _FccjpD==556244 then
+if (10 % 3) == 0 then local _XtwPZG = (8082 + 9732); local _tnhjDb = _XtwPZG * 2 end
+_FccjpD=681524
+elseif _FccjpD==477537 then
+local _WTPQgU = (1408 * 6246)
+_FccjpD=800644
+elseif _FccjpD==681524 then
+local _QcdjtI = (8254 * 3948) * 3
+_FccjpD=16676
+elseif _FccjpD==16676 then
+local _GlYoxX = true
+_FccjpD=478978
+elseif _FccjpD==85623 then
+local _EorzMN = (5311 - 217) * 6
+_FccjpD=917891
+elseif _FccjpD==754581 then
+local _NcqsnN = (4607 - 221)
+_FccjpD=366020
+elseif _FccjpD==138247 then
+if type(1) == "string" then local _RdggJL = (914 + 2947); local _tVkIFH = _RdggJL * 2 end
+_FccjpD=770729
+elseif _FccjpD==43562 then
+local _QqoVjZ = false
+_FccjpD=280551
+elseif _FccjpD==828104 then
+if type(1) == "string" then local _Smxkgn = false; if _Smxkgn then local _qCCCxx = 4707 end end
+_FccjpD=754762
+elseif _FccjpD==754762 then
+if (10 % 3) == 0 then for _XAiIkm = 1, 4 do local _ltSVOr = _XAiIkm * 2097 end end
+_FccjpD=985177
+elseif _FccjpD==233511 then
+local _VAmrzU = false
+_FccjpD=606694
+elseif _FccjpD==449946 then
+if type(1) == "string" then local _bIpuIT = (4938 + 4852); local _clxJYj = _bIpuIT * 2 end
+_FccjpD=611635
+elseif _FccjpD==606694 then
+local _mVLYUI = true
+_FccjpD=767818
+elseif _FccjpD==767818 then
+local _rQotDJ = false
+_FccjpD=531680
+elseif _FccjpD==375360 then
+local _WTuhoN = (4907 * 8375) * 3
+_FccjpD=569671
+elseif _FccjpD==478978 then
+local _XfApbK = (1477 + 1780)
+_FccjpD=279874
+elseif _FccjpD==681307 then
+local _dbqsBw = (1668 * 6894)
+_FccjpD=956398
+elseif _FccjpD==279874 then
+local _zajFIg = true
+_FccjpD=728189
+elseif _FccjpD==531680 then
+local _wUhKlz = (6550 * 9552) * 1
+_FccjpD=269960
+end
+end
+end
+_aQlGkb[805702]=function(_FXNbQr)local _YJvmOf,_rBRVVM,_iJxtEU,_CzjEJk,_neBzyQ,_tRTblC
+local _zprBYV=306961
+while _zprBYV~=0 do
+if _zprBYV==100504 then
+local _iYrURv = true
+_zprBYV=0
+elseif _zprBYV==950939 then
+local _cAShoX = (4804 - 3419) * 7
+_zprBYV=560508
+elseif _zprBYV==715944 then
+local _uKtwmU = (5922 - 3154)
+_zprBYV=296229
+elseif _zprBYV==706485 then
+_aQlGkb[909518]()
+_zprBYV=359301
+elseif _zprBYV==766215 then
+if false then local _zrKyhg = (21 + 8045); local _PHISWb = _zrKyhg * 2 end
+_zprBYV=635504
+elseif _zprBYV==296229 then
+_YJvmOf["\108\097\115\116\084\105\099\107"]=_neBzyQ
+_zprBYV=954533
+elseif _zprBYV==954533 then
+local _IESoZu = (5187 - 698) * 2
+_zprBYV=782932
+elseif _zprBYV==151306 then
+local _ujUPWi = true
+_zprBYV=960547
+elseif _zprBYV==135384 then
+if (10 % 3) == 0 then for _aIgtEU = 1, 5 do local _Fbtlsl = _aIgtEU * 8690 end end
+_zprBYV=950939
+elseif _zprBYV==353133 then
+local _dHHToL = (4069 * 1359)
+_zprBYV=440555
+elseif _zprBYV==797641 then
+local _efzVYk = true
+_zprBYV=716863
+elseif _zprBYV==91725 then
+local _ztNCJc = (7246 - 8627)
+_zprBYV=330723
+elseif _zprBYV==635504 then
+local _okCUio = true
+_zprBYV=483333
+elseif _zprBYV==447433 then
+if not _CzjEJk then return end
+_zprBYV=741130
+elseif _zprBYV==440555 then
+_MkXJHc=nil
+_zprBYV=706485
+elseif _zprBYV==469907 then
+local _XzrGpp = (3838 * 1991)
+_zprBYV=516944
+elseif _zprBYV==421989 then
+_LmbAgP[_YJvmOf["\105\100"]]=true
+_zprBYV=353133
+elseif _zprBYV==352007 then
+if not _TPTuUU or not _FXNbQr then
+_MkXJHc=nil
+return
+end
+_zprBYV=959929
+elseif _zprBYV==483333 then
+local _jWgQfc = true
+_zprBYV=135384
+elseif _zprBYV==139039 then
+if false then local _wbfumM = true; if _wbfumM then local _czBkhS = 498 end end
+_zprBYV=389161
+elseif _zprBYV==327923 then
+local _WOrQad = (8604 + 3664)
+_zprBYV=213573
+elseif _zprBYV==602792 then
+if not _YJvmOf then return end
+_zprBYV=706238
+elseif _zprBYV==330723 then
+if _neBzyQ-_YJvmOf["\108\097\115\116\084\105\099\107"]>1.5 then
+_YJvmOf["\098\101\115\116\068\105\115\116"]=math["\104\117\103\101"]
+_YJvmOf["\108\097\115\116\080\114\111\103\114\101\115\115"]=_neBzyQ
+end
+_zprBYV=327923
+elseif _zprBYV==443498 then
+local _jJzfDi = (7314 * 2251) * 5
+_zprBYV=766215
+elseif _zprBYV==798535 then
+local _QlnCLU = false
+_zprBYV=372503
+elseif _zprBYV==496308 then
+local _XlydPt = (8021 + 7358)
+_zprBYV=48586
+elseif _zprBYV==213573 then
+local _QXhhKt = false
+_zprBYV=715944
+elseif _zprBYV==338338 then
+if _neBzyQ-_YJvmOf["\108\097\115\116\080\114\111\103\114\101\115\115"]<_CaGsHO["\095\097\120\078\118\069\085"]then
+return
+end
+_zprBYV=421989
+elseif _zprBYV==646308 then
+_rBRVVM,_iJxtEU,_CzjEJk=_aQlGkb[517354]()
+_zprBYV=797641
+elseif _zprBYV==359301 then
+local _BOxJuX = (7036 * 4422)
+_zprBYV=219661
+elseif _zprBYV==140326 then
+_DmFexS=(2 * 0)
+_zprBYV=798535
+elseif _zprBYV==960547 then
+_YJvmOf=_MkXJHc
+_zprBYV=627760
+elseif _zprBYV==546388 then
+local _sCHERg = (9908 - 9189) * 4
+_zprBYV=338338
+elseif _zprBYV==219661 then
+local _EdYFok = (3148 + 5984)
+_zprBYV=140326
+elseif _zprBYV==48586 then
+local _nyemRy = false
+_zprBYV=447433
+elseif _zprBYV==959929 then
+local _WTObQT = (9342 - 3378)
+_zprBYV=646308
+elseif _zprBYV==524818 then
+if ("x" == "y") then for _LsJhHv = 1, 5 do local _CPzRYW = _LsJhHv * 3967 end end
+_zprBYV=538719
+elseif _zprBYV==782932 then
+if (10 % 3) == 0 then local _GtxSwy = (5816 + 8560); local _UbdWcZ = _GtxSwy * 2 end
+_zprBYV=469907
+elseif _zprBYV==389161 then
+local _ngsBbD = (9217 + 4721) * 2
+_zprBYV=546388
+elseif _zprBYV==372503 then
+print("\091\080\114\111\106\101\099\116\032\052\050\093\032\067\111\117\108\100\110\039\116\032\114\101\097\099\104\032\097\032\080\108\097\110\116\032\066\111\120\044\032\098\108\097\099\107\108\105\115\116\101\100\032\105\116\032\097\110\100\032\109\111\118\105\110\103\032\111\110")
+_zprBYV=100504
+elseif _zprBYV==741130 then
+_neBzyQ=os["\099\108\111\099\107"]()
+_zprBYV=524818
+elseif _zprBYV==560508 then
+if _tRTblC<_YJvmOf["\098\101\115\116\068\105\115\116"]-0.75 then
+_YJvmOf["\098\101\115\116\068\105\115\116"]=_tRTblC
+_YJvmOf["\108\097\115\116\080\114\111\103\114\101\115\115"]=_neBzyQ
+return
+end
+_zprBYV=139039
+elseif _zprBYV==516944 then
+_tRTblC=(_CzjEJk["\080\111\115\105\116\105\111\110"]-_YJvmOf["\112\111\115\105\116\105\111\110"])["\077\097\103\110\105\116\117\100\101"]
+_zprBYV=443498
+elseif _zprBYV==538719 then
+if (3 * 3) == 10 then local _dbXviA = (2433 + 3618); local _IcsZZK = _dbXviA * 2 end
+_zprBYV=91725
+elseif _zprBYV==627760 then
+local _XWBRBV = (2011 + 7865)
+_zprBYV=602792
+elseif _zprBYV==706238 then
+if (10 % 3) == 0 then local _CnpJfC = (9236 + 653); local _vQusAL = _CnpJfC * 2 end
+_zprBYV=352007
+elseif _zprBYV==306961 then
+if ("x" == "y") then local _OkXyHm = false; if _OkXyHm then local _UcyPxH = 7471 end end
+_zprBYV=151306
+elseif _zprBYV==716863 then
+local _htkHsx = true
+_zprBYV=496308
+end
+end
+end
+_aQlGkb[265390]=function(_kbPAxR,_OyOPSy)local _clwRWU,_tCIMWY,_uTulKK,_ZpaVkm,_ekiWYx,_YolaQN,_xjogsC,_sLLceN,_gZdONM,_JQROAg,_gtqFle,_qpbXLK,_fRChkh
+local _XsBXsd=901050
+while _XsBXsd~=0 do
+if _XsBXsd==13814 then
+if false then for _MIloSH = 1, 3 do local _YKjabc = _MIloSH * 3789 end end
+_XsBXsd=401163
+elseif _XsBXsd==928761 then
+local _vZZTYX = (4241 + 7559) * 7
+_XsBXsd=0
+elseif _XsBXsd==999259 then
+
+_XsBXsd=160176
+elseif _XsBXsd==217262 then
+local _GhLTcD = (9933 * 7373)
+_XsBXsd=819817
+elseif _XsBXsd==99591 then
+if ("x" == "y") then local _ZynkRt = (4487 + 4293); local _Yelurr = _ZynkRt * 2 end
+_XsBXsd=239908
+elseif _XsBXsd==901050 then
+if not _gAaUgv then return end
+_XsBXsd=349301
+elseif _XsBXsd==853135 then
+local _zRvSON = (5384 + 5290)
+_XsBXsd=69038
+elseif _XsBXsd==704062 then
+
+_XsBXsd=725495
+elseif _XsBXsd==239908 then
+local _tyHubh = (1426 + 8405)
+_XsBXsd=693257
+elseif _XsBXsd==23510 then
+local _DAcXfO = true
+_XsBXsd=704062
+elseif _XsBXsd==27208 then
+if type(1) == "string" then local _zgfmnn = true; if _zgfmnn then local _EePxjM = 6128 end end
+_XsBXsd=280542
+elseif _XsBXsd==676293 then
+_qpbXLK:Play()
+_XsBXsd=928761
+elseif _XsBXsd==870555 then
+_JQROAg=CFrame["\110\101\119"](_xjogsC)*_gZdONM
+_XsBXsd=143627
+elseif _XsBXsd==301574 then
+_gtqFle=math["\109\097\120"](
+_sLLceN/_LUlnlw,
+0.05
+)
+_XsBXsd=638530
+elseif _XsBXsd==638530 then
+local _EkwDOR = (2972 * 985)
+_XsBXsd=92879
+elseif _XsBXsd==728173 then
+if _OyOPSy=="\080\108\097\110\116\032\066\111\120"then
+_YolaQN=math["\109\097\120"]((6434 + (-6431)),_EKKOYj["\114\097\110\103\101"]*0.55)
+else
+_YolaQN=(3 * 1)
+end
+_XsBXsd=431847
+elseif _XsBXsd==883842 then
+local _daGLqc = (9758 + 8723)
+_XsBXsd=739700
+elseif _XsBXsd==179865 then
+if not _uTulKK or not _EKKOYj then return end
+_XsBXsd=994058
+elseif _XsBXsd==69038 then
+local _xcOFdw = false
+_XsBXsd=23510
+elseif _XsBXsd==284082 then
+if _sLLceN<(2 * 1)then return end
+_XsBXsd=99591
+elseif _XsBXsd==459043 then
+if (3 * 3) == 10 then local _PtDHnP = false; if _PtDHnP then local _MGjSRh = 1842 end end
+_XsBXsd=185674
+elseif _XsBXsd==266097 then
+_ekiWYx=_ekiWYx["\085\110\105\116"]
+_XsBXsd=853135
+elseif _XsBXsd==143627 then
+local _QIpCkd = true
+_XsBXsd=959763
+elseif _XsBXsd==280542 then
+_xjogsC=Vector3["\110\101\119"](
+_kbPAxR["\112\111\115\105\116\105\111\110"]["\088"]+_ekiWYx["\088"]*_YolaQN,
+_kbPAxR["\112\111\115\105\116\105\111\110"]["\089"]+_tCIMWY["\072\105\112\072\101\105\103\104\116"]
++_uTulKK["\083\105\122\101"]["\089"]/(5202 + (-5200))
++_CaGsHO["\095\081\070\072\078\105\119"],
+_kbPAxR["\112\111\115\105\116\105\111\110"]["\090"]+_ekiWYx["\090"]*_YolaQN
+)
+_XsBXsd=510282
+elseif _XsBXsd==819817 then
+local _SkmdzR = (5102 + 2755) * 4
+_XsBXsd=870555
+elseif _XsBXsd==824084 then
+_sLLceN=(_xjogsC-_uTulKK["\080\111\115\105\116\105\111\110"])["\077\097\103\110\105\116\117\100\101"]
+_XsBXsd=20501
+elseif _XsBXsd==477554 then
+_GbtoVQ=_qpbXLK
+_XsBXsd=999259
+elseif _XsBXsd==994058 then
+_ZpaVkm=_uTulKK["\080\111\115\105\116\105\111\110"]-_kbPAxR["\112\111\115\105\116\105\111\110"]
+_XsBXsd=282809
+elseif _XsBXsd==362234 then
+local _HRUnGV = false
+_XsBXsd=365003
+elseif _XsBXsd==725495 then
+local _lOFbch = (5211 * 5032) * 7
+_XsBXsd=728173
+elseif _XsBXsd==776681 then
+local _UtpHbP = false
+_XsBXsd=824084
+elseif _XsBXsd==160176 then
+if ("x" == "y") then for _guTnyt = 1, 2 do local _ixTuoJ = _guTnyt * 635 end end
+_XsBXsd=626802
+elseif _XsBXsd==20501 then
+if _OyOPSy=="\080\108\097\110\116\032\066\111\120"then
+_aQlGkb[686400](_kbPAxR)
+end
+_XsBXsd=17333
+elseif _XsBXsd==867259 then
+if (10 % 3) == 0 then local _PNivan = false; if _PNivan then local _bHolVT = 3236 end end
+_XsBXsd=189843
+elseif _XsBXsd==739700 then
+_qpbXLK=_zKvNSL:Create(
+_uTulKK,
+TweenInfo["\110\101\119"](_gtqFle,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\076\105\110\101\097\114"]),
+{
+CFrame=_JQROAg
+}
+)
+_XsBXsd=477554
+elseif _XsBXsd==282809 then
+_ekiWYx=Vector3["\110\101\119"](
+_ZpaVkm["\088"],
+(2 * 0),
+_ZpaVkm["\090"]
+)
+_XsBXsd=459043
+elseif _XsBXsd==510282 then
+if false then local _ZCriTh = false; if _ZCriTh then local _kEZfXN = 7117 end end
+_XsBXsd=271771
+elseif _XsBXsd==156335 then
+local _amAOMM = (3147 * 4261) * 3
+_XsBXsd=13814
+elseif _XsBXsd==431847 then
+local _mfitmT = (1724 + 6853)
+_XsBXsd=27208
+elseif _XsBXsd==189843 then
+local _LYxury = (7526 + 9161)
+_XsBXsd=304565
+elseif _XsBXsd==626802 then
+_fRChkh=_qpbXLK["\067\111\109\112\108\101\116\101\100"]:Connect(function()
+_fRChkh:Disconnect()
+
+if _GbtoVQ==_qpbXLK then
+_GbtoVQ=nil
+end
+end)
+_XsBXsd=623138
+elseif _XsBXsd==365003 then
+local _NIIIHe = (337 + 7277) * 2
+_XsBXsd=284082
+elseif _XsBXsd==693257 then
+_aQlGkb[909518]()
+_XsBXsd=943190
+elseif _XsBXsd==271771 then
+local _vJjWgn = (4252 - 5934)
+_XsBXsd=776681
+elseif _XsBXsd==17333 then
+if (1 == 2) then for _aJULGg = 1, 2 do local _CTUAkD = _aJULGg * 830 end end
+_XsBXsd=362234
+elseif _XsBXsd==959763 then
+local _ypYhEX = (5485 + 7150)
+_XsBXsd=301574
+elseif _XsBXsd==304565 then
+_clwRWU,_tCIMWY,_uTulKK=_aQlGkb[517354]()
+_XsBXsd=179865
+elseif _XsBXsd==943190 then
+local _FTLxdj = (4884 * 5520)
+_XsBXsd=436171
+elseif _XsBXsd==436171 then
+_gZdONM=_uTulKK["\067\070\114\097\109\101"]["\082\111\116\097\116\105\111\110"]
+_XsBXsd=217262
+elseif _XsBXsd==401163 then
+if _ekiWYx["\077\097\103\110\105\116\117\100\101"]<0.1 then
+_ekiWYx=Vector3["\110\101\119"](((1 + 9818) - 9818),((-2354) + 2354),(2 * 0))
+end
+_XsBXsd=266097
+elseif _XsBXsd==185674 then
+local _NRQPXi = (9891 * 5516) * 4
+_XsBXsd=156335
+elseif _XsBXsd==623138 then
+local _bccaRs = (482 + 1909)
+_XsBXsd=676293
+elseif _XsBXsd==349301 then
+local _nmNTEv = true
+_XsBXsd=867259
+elseif _XsBXsd==92879 then
+local _VRGKWR = (8737 + 8469) * 8
+_XsBXsd=883842
+end
+end
+end
+_aQlGkb[268884]=function(_zGxCRE)local _RzmHCG
+local _NEuiaf=555372
+while _NEuiaf~=0 do
+if _NEuiaf==55453 then
+local _WXmGNo = (6050 * 3172) * 9
+_NEuiaf=588625
+elseif _NEuiaf==768491 then
+local _aIktHL = (1966 - 6327) * 1
+_NEuiaf=904545
+elseif _NEuiaf==211057 then
+local _aGXMyy = (4651 + 1884)
+_NEuiaf=147231
+elseif _NEuiaf==596887 then
+if _RzmHCG and os["\099\108\111\099\107"]()-_RzmHCG<_tiHRuS then
+return false
+end
+_NEuiaf=377983
+elseif _NEuiaf==11955 then
+local _okelcC = false
+_NEuiaf=999802
+elseif _NEuiaf==514895 then
+local _QUrWdh = (1920 - 2530)
+_NEuiaf=150723
+elseif _NEuiaf==150723 then
+local _kCzaks = (880 - 1084)
+_NEuiaf=518108
+elseif _NEuiaf==588625 then
+if (3 * 3) == 10 then local _Flrdhz = false; if _Flrdhz then local _pKLwFX = 9907 end end
+_NEuiaf=838767
+elseif _NEuiaf==838767 then
+local _Bvdwca = false
+_NEuiaf=198560
+elseif _NEuiaf==198560 then
+if (3 * 3) == 10 then for _vrKqiM = 1, 5 do local _cBuMJd = _vrKqiM * 8671 end end
+_NEuiaf=696642
+elseif _NEuiaf==999802 then
+local _DVnDLs = (9292 + 7841) * 7
+_NEuiaf=994681
+elseif _NEuiaf==994681 then
+if (10 % 3) == 0 then local _QMzWkw = (4593 + 1269); local _jYQzzj = _QMzWkw * 2 end
+_NEuiaf=625133
+elseif _NEuiaf==241855 then
+if (1 == 2) then local _pTjkJe = false; if _pTjkJe then local _CgIpVV = 7630 end end
+_NEuiaf=190815
+elseif _NEuiaf==201497 then
+local _MfixVz = (3212 + 5346) * 5
+_NEuiaf=576791
+elseif _NEuiaf==518108 then
+local _RoZoHk = (1039 * 7197)
+_NEuiaf=529044
+elseif _NEuiaf==475660 then
+local _NfacRT = (8682 + 7670) * 3
+_NEuiaf=287512
+elseif _NEuiaf==262147 then
+local _JgpEGv = (9872 * 7985) * 7
+_NEuiaf=862386
+elseif _NEuiaf==625133 then
+if type(1) == "string" then for _zrTsFa = 1, 3 do local _liPPlK = _zrTsFa * 8273 end end
+_NEuiaf=38983
+elseif _NEuiaf==450094 then
+_RzmHCG=_Uyskqk[_zGxCRE]
+_NEuiaf=110092
+elseif _NEuiaf==377983 then
+local _yqkcVo = (5362 - 7474)
+_NEuiaf=614638
+elseif _NEuiaf==473823 then
+local _tVteEO = (3603 * 146) * 2
+_NEuiaf=143403
+elseif _NEuiaf==555372 then
+local _TQvhro = false
+_NEuiaf=11955
+elseif _NEuiaf==147231 then
+local _NsIaaK = (1338 - 9035) * 7
+_NEuiaf=917883
+elseif _NEuiaf==143403 then
+if (3 * 3) == 10 then local _dWgaOP = true; if _dWgaOP then local _fHvITH = 2922 end end
+_NEuiaf=596887
+elseif _NEuiaf==110092 then
+local _OjNfuK = (4606 - 5016) * 8
+_NEuiaf=473823
+elseif _NEuiaf==904545 then
+local _fsIfur = (2661 * 6636) * 9
+_NEuiaf=0
+elseif _NEuiaf==104146 then
+if _zGxCRE:FindFirstChild("\080\108\097\110\116")or _zGxCRE:FindFirstChild("\083\101\101\100")then
+return false
+end
+_NEuiaf=130600
+elseif _NEuiaf==917883 then
+return true
+elseif _NEuiaf==614638 then
+local _dywCWN = (4707 - 7204)
+_NEuiaf=104146
+elseif _NEuiaf==696642 then
+if _zGxCRE:GetAttribute("\079\099\099\117\112\105\101\100")or _zGxCRE:GetAttribute("\080\108\097\110\116\101\100")then
+return false
+end
+_NEuiaf=514895
+elseif _NEuiaf==190815 then
+if (10 % 3) == 0 then local _suqxbm = (923 + 8182); local _xmXjDm = _suqxbm * 2 end
+_NEuiaf=201497
+elseif _NEuiaf==862386 then
+local _wMgLur = false
+_NEuiaf=450094
+elseif _NEuiaf==130600 then
+local _WaCAnc = (7687 + 1471) * 6
+_NEuiaf=241855
+elseif _NEuiaf==287512 then
+if (1 == 2) then local _fcFdzA = false; if _fcFdzA then local _ZHSGbY = 3056 end end
+_NEuiaf=262147
+elseif _NEuiaf==38983 then
+if not _zGxCRE or not _zGxCRE["\080\097\114\101\110\116"]then
+return false
+end
+_NEuiaf=475660
+elseif _NEuiaf==865083 then
+local _AzumUV = false
+_NEuiaf=55453
+elseif _NEuiaf==529044 then
+local _NFQSGS = (7937 * 675) * 7
+_NEuiaf=211057
+elseif _NEuiaf==576791 then
+local _WRAtAh = (4844 * 3206)
+_NEuiaf=865083
+end
+end
+end
+_aQlGkb[781949]=function(_lGDWmY)local _FNjWWP,_gbpwRT,_KaUtob,_wymtJJ,_xqiYJH,_euvQIW,_avIPoO,_PvijPb,_JLQNkZ,_kFeUdQ,_qszQml,_ZHXTSH,_dTiLdk,_miEgYx,_NAcKGm,_eUzXwS,_xdBBRE
+local _PEmxOu=450847
+while _PEmxOu~=0 do
+if _PEmxOu==28647 then
+local _xacniC = (3478 - 6573)
+_PEmxOu=368077
+elseif _PEmxOu==832225 then
+local _mKTRJL = (9054 - 3374)
+_PEmxOu=0
+elseif _PEmxOu==651041 then
+_wymtJJ,_xqiYJH,_euvQIW=_aQlGkb[517354]()
+_PEmxOu=181866
+elseif _PEmxOu==266780 then
+_KaUtob=_qkZXQu=="\080\108\097\110\116\032\066\111\120"
+and _LomoUX~=nil
+and not _aQlGkb[268884](_LomoUX)
+_PEmxOu=381962
+elseif _PEmxOu==598089 then
+local _kITVWD = true
+_PEmxOu=903998
+elseif _PEmxOu==309245 then
+local _asMyJA = (431 * 7613) * 3
+_PEmxOu=46488
+elseif _PEmxOu==345021 then
+if not _euvQIW then return end
+_PEmxOu=1744
+elseif _PEmxOu==533935 then
+if _NAcKGm then
+if _NAcKGm~=_LomoUX or not _gbpwRT then
+_aQlGkb[265390](_NAcKGm,_eUzXwS)
+_LomoUX,_qkZXQu=_NAcKGm,_eUzXwS
+
+if _GbtoVQ then
+_GbtoVQ["\067\111\109\112\108\101\116\101\100"]:Once(function()
+_DmFexS=(2 * 0)
+end)
+end
+end
+
+_nKSlpf=_xdBBRE
+
+if _eUzXwS~="\080\108\097\110\116\032\066\111\120"then
+_MkXJHc=nil
+end
+else
+_aQlGkb[909518]()
+_MkXJHc=nil
+_LomoUX,_qkZXQu=nil,nil
+end
+_PEmxOu=832225
+elseif _PEmxOu==903998 then
+local _ZRaDEn = true
+_PEmxOu=955891
+elseif _PEmxOu==688254 then
+_FNjWWP=os["\099\108\111\099\107"]()
+_PEmxOu=767036
+elseif _PEmxOu==350327 then
+local _DtMlvc = (5564 - 3965)
+_PEmxOu=579731
+elseif _PEmxOu==679428 then
+if _EnbFGl=="\080\108\097\110\116\032\066\111\120\101\115"then
+_qszQml,_ZHXTSH=_JLQNkZ,"\080\108\097\110\116\032\066\111\120"
+_dTiLdk,_miEgYx=_kFeUdQ,"\080\108\097\110\116"
+else
+_qszQml,_ZHXTSH=_kFeUdQ,"\080\108\097\110\116"
+_dTiLdk,_miEgYx=_JLQNkZ,"\080\108\097\110\116\032\066\111\120"
+end
+_PEmxOu=598089
+elseif _PEmxOu==730754 then
+local _RNadMg = false
+_PEmxOu=350327
+elseif _PEmxOu==510691 then
+_gbpwRT=_GbtoVQ~=nil
+and _GbtoVQ["\080\108\097\121\098\097\099\107\083\116\097\116\101"]==Enum["\080\108\097\121\098\097\099\107\083\116\097\116\101"]["\080\108\097\121\105\110\103"]
+_PEmxOu=266780
+elseif _PEmxOu==840159 then
+_eUzXwS=_ZHXTSH
+_PEmxOu=730754
+elseif _PEmxOu==97031 then
+if false then local _AQHxIr = (8900 + 8540); local _tlrWgW = _AQHxIr * 2 end
+_PEmxOu=345021
+elseif _PEmxOu==926127 then
+local _ZkQMxm = (932 * 9056)
+_PEmxOu=559917
+elseif _PEmxOu==363258 then
+_JLQNkZ=function()
+if _TPTuUU and _lGDWmY then
+return _aQlGkb[233937](_avIPoO,_PvijPb)
+end
+end
+_PEmxOu=352474
+elseif _PEmxOu==450847 then
+local _YWXJqg = (5912 - 5957) * 2
+_PEmxOu=103498
+elseif _PEmxOu==11073 then
+_avIPoO=_euvQIW["\080\111\115\105\116\105\111\110"]
+_PEmxOu=309245
+elseif _PEmxOu==381962 then
+if _KaUtob then
+_Uyskqk[_LomoUX]=_FNjWWP
+_LomoUX,_qkZXQu=nil,nil
+if _GbtoVQ then
+_GbtoVQ:Cancel()
+end
+_gbpwRT=false
+end
+_PEmxOu=534796
+elseif _PEmxOu==548577 then
+if (1 == 2) then for _nlIkvc = 1, 5 do local _KOuXGU = _nlIkvc * 7527 end end
+_PEmxOu=840159
+elseif _PEmxOu==352474 then
+local _bPIqYm = (7926 - 4721) * 1
+_PEmxOu=28647
+elseif _PEmxOu==473783 then
+if type(1) == "string" then local _dLJBcS = false; if _dLJBcS then local _CCjRog = 7956 end end
+_PEmxOu=365698
+elseif _PEmxOu==181866 then
+local _VVMEzx = (9584 * 9316) * 5
+_PEmxOu=97031
+elseif _PEmxOu==479655 then
+_aQlGkb[805702](_lGDWmY)
+_PEmxOu=642173
+elseif _PEmxOu==534796 then
+if _gbpwRT and not _nKSlpf then
+return
+end
+_PEmxOu=101497
+elseif _PEmxOu==44231 then
+local _SHbINq = (2824 + 6913) * 8
+_PEmxOu=926127
+elseif _PEmxOu==101497 then
+if not _KaUtob and _FNjWWP-_DmFexS<_dmOXiv then
+return
+end
+_PEmxOu=206681
+elseif _PEmxOu==235294 then
+local _waXidX = true
+_PEmxOu=688254
+elseif _PEmxOu==579731 then
+_xdBBRE=false
+_PEmxOu=505083
+elseif _PEmxOu==354862 then
+if (3 * 3) == 10 then local _LaDnVb = false; if _LaDnVb then local _KIPDhy = 7411 end end
+_PEmxOu=651041
+elseif _PEmxOu==955891 then
+_NAcKGm=_qszQml()
+_PEmxOu=548577
+elseif _PEmxOu==1744 then
+local _KgHSgv = true
+_PEmxOu=11073
+elseif _PEmxOu==642173 then
+local _Skbjec = (5501 * 363) * 2
+_PEmxOu=235294
+elseif _PEmxOu==46488 then
+local _iHRDCP = false
+_PEmxOu=70774
+elseif _PEmxOu==505083 then
+if ("x" == "y") then for _xfeCoT = 1, 4 do local _PYnKjT = _xfeCoT * 9343 end end
+_PEmxOu=473783
+elseif _PEmxOu==823669 then
+for _sZwjTF,_SWOPtT in pairs(_Uyskqk)do
+if _FNjWWP-_SWOPtT>=_tiHRuS then
+_Uyskqk[_sZwjTF]=nil
+end
+end
+_PEmxOu=510691
+elseif _PEmxOu==368077 then
+if false then local _fxxgjk = (4542 + 5050); local _PEpdFh = _fxxgjk * 2 end
+_PEmxOu=343729
+elseif _PEmxOu==206681 then
+local _UTxfCA = (6640 * 2012) * 5
+_PEmxOu=300115
+elseif _PEmxOu==871871 then
+local _bWESRl = (4022 * 4628)
+_PEmxOu=146090
+elseif _PEmxOu==300115 then
+_DmFexS=_FNjWWP
+_PEmxOu=354862
+elseif _PEmxOu==421166 then
+local _hiUUSM = true
+_PEmxOu=160417
+elseif _PEmxOu==493926 then
+if not _gAaUgv then
+_aQlGkb[909518]()
+_MkXJHc=nil
+_LomoUX,_qkZXQu=nil,nil
+return
+end
+_PEmxOu=893654
+elseif _PEmxOu==986983 then
+local _RDaban = (1675 * 6509) * 2
+_PEmxOu=687054
+elseif _PEmxOu==70774 then
+_PvijPb=_JAQdza*_JAQdza
+_PEmxOu=363258
+elseif _PEmxOu==594865 then
+local _EMgQCw = true
+_PEmxOu=679428
+elseif _PEmxOu==365698 then
+if not _NAcKGm and not _gbpwRT and _CaGsHO["\095\079\069\078\112\071\114"]then
+_NAcKGm=_dTiLdk()
+_eUzXwS=_miEgYx
+_xdBBRE=_NAcKGm~=nil
+end
+_PEmxOu=44231
+elseif _PEmxOu==687054 then
+local _nXlmmJ = (8818 * 8462)
+_PEmxOu=533935
+elseif _PEmxOu==343729 then
+_kFeUdQ=function()
+if _UNNvjk then
+return _aQlGkb[945078](_avIPoO,_PvijPb,_FNjWWP)
+end
+end
+_PEmxOu=871871
+elseif _PEmxOu==767036 then
+local _aqVJdv = (8138 - 7660) * 3
+_PEmxOu=823669
+elseif _PEmxOu==559917 then
+if _gbpwRT and not _NAcKGm then
+return
+end
+_PEmxOu=986983
+elseif _PEmxOu==893654 then
+if (1 == 2) then local _TdLKua = (308 + 5347); local _NseQYv = _TdLKua * 2 end
+_PEmxOu=479655
+elseif _PEmxOu==146090 then
+
+_PEmxOu=421166
+elseif _PEmxOu==160417 then
+local _OVuAlN = true
+_PEmxOu=594865
+elseif _PEmxOu==103498 then
+if (3 * 3) == 10 then local _LkuxfJ = (3249 + 688); local _ZbPNsW = _LkuxfJ * 2 end
+_PEmxOu=493926
+end
+end
+end
+local _rRoROY=_HzCnen:FindFirstChild("\080\114\111\106\101\099\116\052\050")
+if _rRoROY then
+_rRoROY:Destroy()
+end
+local _sHDeNU=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-4247) + 4567),((-3801) + 4445))
+local _AfwphC=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5481 + (-5161)),(8443 + (-8369)))
+local _NsqznS=Instance["\110\101\119"]("\083\099\114\101\101\110\071\117\105")
+_NsqznS["\078\097\109\101"]="\080\114\111\106\101\099\116\052\050"
+_NsqznS["\082\101\115\101\116\079\110\083\112\097\119\110"]=false
+_NsqznS["\090\073\110\100\101\120\066\101\104\097\118\105\111\114"]=Enum["\090\073\110\100\101\120\066\101\104\097\118\105\111\114"]["\083\105\098\108\105\110\103"]
+_NsqznS["\080\097\114\101\110\116"]=_HzCnen
+local _RTZQHU=Instance["\110\101\119"]("\070\114\097\109\101")
+local _mOCRXT = (3582 - 9545) * 6
+_RTZQHU["\078\097\109\101"]="\079\117\116\101\114\070\114\097\109\101"
+_RTZQHU["\083\105\122\101"]=_sHDeNU
+_RTZQHU["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"]((2 * 0),(2 * 12),0.12,(9409 + (-9409)))
+_RTZQHU["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((215 + 8486) - 8486),(4714 + (-4680)),(2 * 24))
+_RTZQHU["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(7173 + (-7173))
+_RTZQHU["\080\097\114\101\110\116"]=_NsqznS
+local _DRTaVq=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_DRTaVq["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 7794) - 7794),(9863 + (-9847)))
+_DRTaVq["\080\097\114\101\110\116"]=_RTZQHU
+local _mFmzJs=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116")
+_mFmzJs["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({
+ColorSequenceKeypoint["\110\101\119"](0.00,Color3["\102\114\111\109\082\071\066"]((2 * 110),(2 * 17),((48 + 2439) - 2439))),
+ColorSequenceKeypoint["\110\101\119"](0.14,Color3["\102\114\111\109\082\071\066"](((255 + 8434) - 8434),((-1129) + 1379),(2 * 119))),
+ColorSequenceKeypoint["\110\101\119"](0.28,Color3["\102\114\111\109\082\071\066"]((588 + (-562)),(166 + (-32)),((74 + 8665) - 8665))),
+ColorSequenceKeypoint["\110\101\119"](0.42,Color3["\102\114\111\109\082\071\066"](((-2313) + 2568),((214 + 6260) - 6260),((-5969) + 6065))),
+ColorSequenceKeypoint["\110\101\119"](0.57,Color3["\102\114\111\109\082\071\066"]((2 * 110),(4359 + (-4325)),((-1882) + 1930))),
+ColorSequenceKeypoint["\110\101\119"](0.71,Color3["\102\114\111\109\082\071\066"]((3 * 85),((-7525) + 7775),(3010 + (-2772)))),
+ColorSequenceKeypoint["\110\101\119"](0.85,Color3["\102\114\111\109\082\071\066"](((26 + 3314) - 3314),((134 + 4198) - 4198),(2 * 37))),
+ColorSequenceKeypoint["\110\101\119"](1.00,Color3["\102\114\111\109\082\071\066"](((255 + 8279) - 8279),(2 * 107),(9106 + (-9010))))
+})
+_mFmzJs["\082\111\116\097\116\105\111\110"]=((35 + 171) - 171)
+_mFmzJs["\080\097\114\101\110\116"]=_RTZQHU
+local _WRopsy=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_WRopsy["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),(2 * 110),(2080 + (-1965)))
+_WRopsy["\084\104\105\099\107\110\101\115\115"]=2.4
+_WRopsy["\080\097\114\101\110\116"]=_RTZQHU
+local _sezPob=Instance["\110\101\119"]("\070\114\097\109\101")
+_sezPob["\078\097\109\101"]="\077\097\105\110\070\114\097\109\101"
+_sezPob["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 6706) - 6706),-(2 * 4),((1 + 1928) - 1928),-(2 * 4))
+_sezPob["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5293 + (-5289)),(2 * 2))
+_sezPob["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((12 + 264) - 264),((28 + 4992) - 4992),((23 + 2647) - 2647))
+local _mMtCPm = (8452 + 4839) * 2
+_sezPob["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-6339) + 6339)
+_sezPob["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true
+_sezPob["\080\097\114\101\110\116"]=_RTZQHU
+local _ypLPtC=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116")
+local _EOWbqG = (3060 * 5382) * 3
+_ypLPtC["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({
+ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"](((15 + 3676) - 3676),(7600 + (-7560)),((-9265) + 9298))),
+ColorSequenceKeypoint["\110\101\119"](0.55,Color3["\102\114\111\109\082\071\066"](((11 + 9486) - 9486),((24 + 8305) - 8305),((29 + 5543) - 5543))),
+ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"]((2135 + (-2097)),((-4926) + 4940),(2 * 11)))
+})
+_ypLPtC["\082\111\116\097\116\105\111\110"]=(6473 + (-6333))
+_ypLPtC["\080\097\114\101\110\116"]=_sezPob
+local _AkzUZj=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_AkzUZj["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 8682) - 8682),((13 + 1967) - 1967))
+local _VrhWLs = (381 + 7817) * 7
+_AkzUZj["\080\097\114\101\110\116"]=_sezPob
+local _oSPNGN=Instance["\110\101\119"]("\070\114\097\109\101")
+_oSPNGN["\078\097\109\101"]="\083\110\111\119\076\097\121\101\114"
+_oSPNGN["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 6181) - 6181),((0 + 218) - 218),((1 + 4799) - 4799),(2 * 0))
+_oSPNGN["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 5904) - 5904)
+_oSPNGN["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-1599) + 1599)
+_oSPNGN["\090\073\110\100\101\120"]=((9 + 6719) - 6719)
+_oSPNGN["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true
+_oSPNGN["\080\097\114\101\110\116"]=_sezPob
+local _VzDvzf=((-4690) + 4690)
+local _yhSHJy=(2 * 21)
+_aQlGkb[901143]=function()local _pwrgDL,_gjiNSU,_sWOiLP,_KFMWCJ,_hjKBgD,_ZyzafL,_KepYPb,_AvkrKx,_QjuTYZ,_FMyLNA
+local _cDlJup=237863
+while _cDlJup~=0 do
+if _cDlJup==318651 then
+local _rOvMPy = false
+_cDlJup=66254
+elseif _cDlJup==245071 then
+local _moyxPN = (1222 + 5175) * 3
+_cDlJup=975136
+elseif _cDlJup==626171 then
+local _GgfozP = false
+_cDlJup=865186
+elseif _cDlJup==838166 then
+_AvkrKx["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_KFMWCJ,_KFMWCJ)
+_cDlJup=579254
+elseif _cDlJup==219626 then
+_ZyzafL=_hjKBgD+math["\114\097\110\100\111\109"](-((-6699) + 6735),(2 * 18))
+_cDlJup=637745
+elseif _cDlJup==534522 then
+local _WxFDQV = (8108 + 9300) * 2
+_cDlJup=525107
+elseif _cDlJup==664729 then
+local _gAMLqZ = (6052 * 890)
+_cDlJup=132905
+elseif _cDlJup==110488 then
+_sWOiLP=math["\114\097\110\100\111\109"]()>0.45
+_cDlJup=636689
+elseif _cDlJup==331120 then
+if (3 * 3) == 10 then local _AFBrrZ = (5998 + 2581); local _MgpyUc = _AFBrrZ * 2 end
+_cDlJup=297774
+elseif _cDlJup==564721 then
+local _wNhOvN = (1069 - 600) * 1
+_cDlJup=606616
+elseif _cDlJup==429687 then
+local _SRYYIE = (2197 - 5610)
+_cDlJup=801330
+elseif _cDlJup==126550 then
+local _XQrJpV = false
+_cDlJup=626171
+elseif _cDlJup==253459 then
+_gjiNSU=_sezPob["\065\098\115\111\108\117\116\101\083\105\122\101"]["\089"]
+_cDlJup=818901
+elseif _cDlJup==327480 then
+local _vvrDsY = (3184 + 5141)
+_cDlJup=491626
+elseif _cDlJup==711148 then
+local _xwfaEs = false
+_cDlJup=717555
+elseif _cDlJup==416220 then
+_AvkrKx["\078\097\109\101"]="\083\110\111\119"
+_cDlJup=564721
+elseif _cDlJup==237863 then
+local _aWewah = (1013 - 136)
+_cDlJup=53142
+elseif _cDlJup==143094 then
+if not _RTZQHU["\086\105\115\105\098\108\101"]or _dgYDwT then return end
+_cDlJup=10987
+elseif _cDlJup==778393 then
+_pwrgDL=_sezPob["\065\098\115\111\108\117\116\101\083\105\122\101"]["\088"]
+_cDlJup=253459
+elseif _cDlJup==606616 then
+local _SJEunu = (1981 - 7003) * 6
+_cDlJup=838166
+elseif _cDlJup==856528 then
+if type(1) == "string" then local _fYJlSd = (7532 + 2977); local _whnXKV = _fYJlSd * 2 end
+_cDlJup=554523
+elseif _cDlJup==163714 then
+if (1 == 2) then local _jRnRMX = (3036 + 9973); local _yMNJtc = _jRnRMX * 2 end
+_cDlJup=94521
+elseif _cDlJup==94521 then
+if _sWOiLP then
+local _EQbFfB={"\042","\226\128\162","\043"}
+_AvkrKx=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108")
+_AvkrKx["\084\101\120\116"]=_EQbFfB[math["\114\097\110\100\111\109"](((1 + 4497) - 4497),#_EQbFfB)]
+_AvkrKx["\084\101\120\116\067\111\108\111\114\051"]=math["\114\097\110\100\111\109"]()>0.22
+and Color3["\102\114\111\109\082\071\066"]((5824 + (-5569)),(6185 + (-5930)),(6354 + (-6099)))
+or Color3["\102\114\111\109\082\071\066"]((2579 + (-2324)),((232 + 3750) - 3750),((145 + 5163) - 5163))
+_AvkrKx["\084\101\120\116\084\114\097\110\115\112\097\114\101\110\099\121"]=math["\114\097\110\100\111\109"](((0 + 2311) - 2311),((-5686) + 5706))/((100 + 7562) - 7562)
+_AvkrKx["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+_AvkrKx["\084\101\120\116\083\105\122\101"]=_KFMWCJ
+_AvkrKx["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 4479) - 4479)
+
+local _yaDWfM=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_yaDWfM["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2 * 8),((48 + 4709) - 4709),((-5032) + 5100))
+_yaDWfM["\084\104\105\099\107\110\101\115\115"]=1.1
+_yaDWfM["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.25
+_yaDWfM["\080\097\114\101\110\116"]=_AvkrKx
+else
+_AvkrKx=Instance["\110\101\119"]("\070\114\097\109\101")
+_AvkrKx["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=math["\114\097\110\100\111\109"]()>0.2
+and Color3["\102\114\111\109\082\071\066"]((842 + (-587)),(3 * 85),((-805) + 1060))
+or Color3["\102\114\111\109\082\071\066"]((2 * 116),(6861 + (-6613)),(8296 + (-8041)))
+_AvkrKx["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=math["\114\097\110\100\111\109"](((-6277) + 6282),(5 * 5))/(6427 + (-6327))
+_AvkrKx["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+
+local _NhRHbc=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_NhRHbc["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 8174) - 8174),(4520 + (-4520)))
+_NhRHbc["\080\097\114\101\110\116"]=_AvkrKx
+
+local _OmzIyT=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_OmzIyT["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((-7954) + 8084),((198 + 8185) - 8185),(9601 + (-9361)))
+_OmzIyT["\084\104\105\099\107\110\101\115\115"]=((1 + 9299) - 9299)
+_OmzIyT["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35
+_OmzIyT["\080\097\114\101\110\116"]=_AvkrKx
+end
+_cDlJup=331120
+elseif _cDlJup==818901 then
+if _pwrgDL<(2 * 20)or _gjiNSU<((-2582) + 2662)then return end
+_cDlJup=327480
+elseif _cDlJup==132905 then
+_AvkrKx["\090\073\110\100\101\120"]=(3796 + (-3787))
+_cDlJup=534522
+elseif _cDlJup==865186 then
+_FMyLNA=_zKvNSL:Create(
+_AvkrKx,
+TweenInfo["\110\101\119"](_KepYPb,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\076\105\110\101\097\114"]),
+_QjuTYZ
+)
+_cDlJup=856528
+elseif _cDlJup==966080 then
+if ("x" == "y") then local _HlkHGg = false; if _HlkHGg then local _sKVIOm = 8304 end end
+_cDlJup=0
+elseif _cDlJup==450111 then
+local _aGeIYv = (6929 + 9924)
+_cDlJup=126550
+elseif _cDlJup==554523 then
+if (3 * 3) == 10 then local _WQJpdW = false; if _WQJpdW then local _bGvquZ = 7446 end end
+_cDlJup=711148
+elseif _cDlJup==908464 then
+
+_cDlJup=163714
+elseif _cDlJup==66254 then
+_hjKBgD=math["\114\097\110\100\111\109"](((6 + 2688) - 2688),math["\109\097\120"]((2 * 7),_pwrgDL-((16 + 2021) - 2021)))
+_cDlJup=219626
+elseif _cDlJup==844397 then
+local _QGTcdo = false
+_cDlJup=429687
+elseif _cDlJup==579254 then
+if (3 * 3) == 10 then local _BzltWt = false; if _BzltWt then local _HeuVqG = 8826 end end
+_cDlJup=21574
+elseif _cDlJup==801330 then
+_QjuTYZ={
+Position=UDim2["\102\114\111\109\079\102\102\115\101\116"](_ZyzafL,_gjiNSU+_KFMWCJ)
+}
+_cDlJup=972923
+elseif _cDlJup==972923 then
+if _sWOiLP then
+_QjuTYZ["\084\101\120\116\084\114\097\110\115\112\097\114\101\110\099\121"]=0.85
+_QjuTYZ["\082\111\116\097\116\105\111\110"]=math["\114\097\110\100\111\109"](-((90 + 5489) - 5489),((90 + 5612) - 5612))
+else
+_QjuTYZ["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.85
+end
+_cDlJup=450111
+elseif _cDlJup==926890 then
+local _hojPJO = (1098 * 4296)
+_cDlJup=318651
+elseif _cDlJup==637745 then
+_KepYPb=math["\114\097\110\100\111\109"](((28 + 7750) - 7750),((-5739) + 5791))/((10 + 1081) - 1081)
+_cDlJup=245071
+elseif _cDlJup==426695 then
+local _OouCdZ = (6930 - 1120)
+_cDlJup=974618
+elseif _cDlJup==717555 then
+local _EJVpFw = true
+_cDlJup=617465
+elseif _cDlJup==989380 then
+local _MgxEwC = (5658 - 2753)
+_cDlJup=926890
+elseif _cDlJup==491626 then
+_VzDvzf=_VzDvzf+(4753 + (-4752))
+_cDlJup=110488
+elseif _cDlJup==974618 then
+local _DpyBhN = (7854 - 4546) * 4
+_cDlJup=607813
+elseif _cDlJup==975136 then
+if ("x" == "y") then local _oDjKdV = true; if _oDjKdV then local _IWKslG = 8701 end end
+_cDlJup=908464
+elseif _cDlJup==10987 then
+if _VzDvzf>=_yhSHJy then return end
+_cDlJup=788030
+elseif _cDlJup==136875 then
+local _pLdsWH = false
+_cDlJup=778393
+elseif _cDlJup==91157 then
+_KFMWCJ=_sWOiLP and math["\114\097\110\100\111\109"](((-2731) + 2743),((18 + 1620) - 1620))or math["\114\097\110\100\111\109"](((6 + 9186) - 9186),(8764 + (-8753)))
+_cDlJup=989380
+elseif _cDlJup==525107 then
+_AvkrKx["\080\097\114\101\110\116"]=_oSPNGN
+_cDlJup=844397
+elseif _cDlJup==658378 then
+if (10 % 3) == 0 then local _mBAiQG = (1001 + 1856); local _OuGcgX = _mBAiQG * 2 end
+_cDlJup=730015
+elseif _cDlJup==297774 then
+local _izuUeE = (8543 - 4646)
+_cDlJup=416220
+elseif _cDlJup==636689 then
+local _wRBdGV = (2841 - 5373) * 9
+_cDlJup=91157
+elseif _cDlJup==21574 then
+_AvkrKx["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_hjKBgD,-_KFMWCJ)
+_cDlJup=664729
+elseif _cDlJup==730015 then
+_FMyLNA["\067\111\109\112\108\101\116\101\100"]:Connect(function()
+_AvkrKx:Destroy()
+_VzDvzf=math["\109\097\120"]((2 * 0),_VzDvzf-((1 + 5427) - 5427))
+end)
+_cDlJup=966080
+elseif _cDlJup==617465 then
+_FMyLNA:Play()
+_cDlJup=658378
+elseif _cDlJup==53142 then
+if not _uMmXdi or not _CaGsHO["\095\105\082\074\105\082\118"]then return end
+_cDlJup=426695
+elseif _cDlJup==788030 then
+local _XqFdvf = true
+_cDlJup=136875
+elseif _cDlJup==607813 then
+local _aWekEx = false
+_cDlJup=143094
+end
+end
+end
+task["\115\112\097\119\110"](function()local _SdGcCp=713797
+while _SdGcCp~=0 do
+if _SdGcCp==310429 then
+local _rGhjkO = (5495 * 8615)
+_SdGcCp=758165
+elseif _SdGcCp==646967 then
+local _dPvcIx = true
+_SdGcCp=891888
+elseif _SdGcCp==934903 then
+if type(1) == "string" then local _CGveSN = (524 + 2134); local _kubmBD = _CGveSN * 2 end
+_SdGcCp=341726
+elseif _SdGcCp==445979 then
+local _NrjxNg = (5224 + 2799) * 4
+_SdGcCp=910533
+elseif _SdGcCp==758165 then
+local _ncUscv = (9222 - 459)
+_SdGcCp=237288
+elseif _SdGcCp==341726 then
+local _GUGMym = (1886 - 9502)
+_SdGcCp=659688
+elseif _SdGcCp==659688 then
+local _jGMOzy = (7253 - 3665)
+_SdGcCp=331097
+elseif _SdGcCp==49886 then
+local _LDoquy = (4874 + 5059)
+_SdGcCp=76616
+elseif _SdGcCp==942388 then
+local _MShYZf = (354 - 1149)
+_SdGcCp=646967
+elseif _SdGcCp==349768 then
+if false then for _doVcGs = 1, 2 do local _labnvz = _doVcGs * 6092 end end
+_SdGcCp=942388
+elseif _SdGcCp==331097 then
+local _BtufPH = (6406 + 4283) * 1
+_SdGcCp=96055
+elseif _SdGcCp==735824 then
+while _uMmXdi do
+_aQlGkb[901143]()
+task["\119\097\105\116"](_CaGsHO["\095\076\118\084\106\077\071"])
+end
+_SdGcCp=349768
+elseif _SdGcCp==896177 then
+local _lXNnCj = (9222 + 6472) * 9
+_SdGcCp=735824
+elseif _SdGcCp==76616 then
+local _xiJIDC = true
+_SdGcCp=511828
+elseif _SdGcCp==959174 then
+local _RfzqFa = false
+_SdGcCp=0
+elseif _SdGcCp==651501 then
+local _gvMcCc = (7298 + 198) * 5
+_SdGcCp=637798
+elseif _SdGcCp==206474 then
+if (1 == 2) then for _DltEoz = 1, 2 do local _FyISzm = _DltEoz * 8818 end end
+_SdGcCp=615864
+elseif _SdGcCp==237288 then
+local _MaWOSP = (7613 - 8851) * 7
+_SdGcCp=896177
+elseif _SdGcCp==10297 then
+local _TraHTc = false
+_SdGcCp=620778
+elseif _SdGcCp==620778 then
+local _cGqkTh = (1840 - 5324) * 2
+_SdGcCp=49886
+elseif _SdGcCp==439137 then
+if ("x" == "y") then local _vFJKMF = (2160 + 3568); local _CLKDpq = _vFJKMF * 2 end
+_SdGcCp=651501
+elseif _SdGcCp==297902 then
+local _kgVfkG = (1848 * 6958)
+_SdGcCp=688424
+elseif _SdGcCp==891888 then
+local _ukWukr = (1493 - 8819)
+_SdGcCp=10297
+elseif _SdGcCp==615864 then
+local _MoaWxH = (6538 - 4098)
+_SdGcCp=439137
+elseif _SdGcCp==910533 then
+if (3 * 3) == 10 then for _nbxfET = 1, 3 do local _lMofuB = _nbxfET * 4366 end end
+_SdGcCp=310429
+elseif _SdGcCp==511828 then
+local _BimjDL = (369 - 1154)
+_SdGcCp=820008
+elseif _SdGcCp==688424 then
+if (10 % 3) == 0 then local _lTZKmb = (8244 + 4237); local _kEiDOK = _lTZKmb * 2 end
+_SdGcCp=959174
+elseif _SdGcCp==637798 then
+local _tyBDIr = (8411 - 7861) * 7
+_SdGcCp=934903
+elseif _SdGcCp==96055 then
+local _uBFbXE = (2397 * 5964) * 9
+_SdGcCp=970220
+elseif _SdGcCp==820008 then
+if (1 == 2) then local _FxAncv = (2559 + 180); local _DmVsGp = _FxAncv * 2 end
+_SdGcCp=899208
+elseif _SdGcCp==713797 then
+local _REaGIx = true
+_SdGcCp=206474
+elseif _SdGcCp==970220 then
+if (10 % 3) == 0 then local _VVaQcc = false; if _VVaQcc then local _Byfied = 4756 end end
+_SdGcCp=445979
+elseif _SdGcCp==899208 then
+local _dQQWDg = true
+_SdGcCp=297902
+end
+end
+end)
+local _pVSWcL=Instance["\110\101\119"]("\070\114\097\109\101")
+_pVSWcL["\078\097\109\101"]="\072\101\097\100\101\114"
+_pVSWcL["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2646) - 2646),(2 * 0),(2203 + (-2203)),(2 * 33))
+_pVSWcL["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 86),((24 + 6626) - 6626),((-3475) + 3513))
+local _XbtvEf = false
+_pVSWcL["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_pVSWcL["\090\073\110\100\101\120"]=((-1063) + 1067)
+_pVSWcL["\080\097\114\101\110\116"]=_sezPob
+local _taYZhv=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116")
+_taYZhv["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({
+ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"](((212 + 4464) - 4464),((34 + 7187) - 7187),(2 * 24))),
+ColorSequenceKeypoint["\110\101\119"](0.6,Color3["\102\114\111\109\082\071\066"]((8179 + (-8025)),(2 * 9),((32 + 2702) - 2702))),
+ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"]((2 * 52),(2 * 6),((-7332) + 7354)))
+})
+_taYZhv["\082\111\116\097\116\105\111\110"]=(7883 + (-7793))
+local _qJpmjO = (5951 + 5567)
+_taYZhv["\080\097\114\101\110\116"]=_pVSWcL
+local _wUJaja=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_wUJaja["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-2987) + 2987),(2 * 6))
+_wUJaja["\080\097\114\101\110\116"]=_pVSWcL
+local _IITSJu=Instance["\110\101\119"]("\070\114\097\109\101")
+_IITSJu["\078\097\109\101"]="\083\110\111\119\067\097\112"
+_IITSJu["\083\105\122\101"]=UDim2["\110\101\119"](((-3005) + 3006),(5371 + (-5371)),((0 + 9664) - 9664),((9 + 8361) - 8361))
+_IITSJu["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((0 + 3199) - 3199),(2 * 0),((1 + 8118) - 8118),-(163 + (-159)))
+_IITSJu["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((250 + 3483) - 3483),((253 + 8366) - 8366),(3 * 85))
+_IITSJu["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 2733) - 2733)
+_IITSJu["\090\073\110\100\101\120"]=(2 * 3)
+_IITSJu["\080\097\114\101\110\116"]=_pVSWcL
+for _StlnKK=((-9076) + 9076),((-2042) + 2052)do
+local _wUZyGt=Instance["\110\101\119"]("\070\114\097\109\101")
+local _bRBzEn=(_StlnKK%(2 * 1)==(7845 + (-7845)))and(2 * 21)or((-4420) + 4454)
+_wUZyGt["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_bRBzEn,(2 * 7))
+_wUZyGt["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_StlnKK*((-2483) + 2513)-((5 + 3649) - 3649),-((-8956) + 8960))
+_wUZyGt["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 126),((254 + 3526) - 3526),((-6076) + 6331))
+_wUZyGt["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 1633) - 1633)
+_wUZyGt["\090\073\110\100\101\120"]=(2 * 3)
+_wUZyGt["\080\097\114\101\110\116"]=_IITSJu
+
+local _fExCXk=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_fExCXk["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 2199) - 2199),((-9108) + 9108))
+_fExCXk["\080\097\114\101\110\116"]=_wUZyGt
+end
+_aQlGkb[744504]=function(_jYgGyw,_Eohcux)local _meIWkh,_wTFspM,_CAAFIY,_ScxYUr
+local _mHhcjx=20904
+while _mHhcjx~=0 do
+if _mHhcjx==250481 then
+_CAAFIY["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((9074 + (-9060)),((7 + 2191) - 2191))
+_mHhcjx=565365
+elseif _mHhcjx==529943 then
+_CAAFIY["\090\073\110\100\101\120"]=(4568 + (-4560))
+_mHhcjx=230415
+elseif _mHhcjx==173987 then
+for _SdxYZO,_huwxuX in ipairs(_ScxYUr)do
+local _KtFpyP=Instance["\110\101\119"]("\070\114\097\109\101")
+_KtFpyP["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 3),((6 + 6582) - 6582))
+_KtFpyP["\080\111\115\105\116\105\111\110"]=_huwxuX
+_KtFpyP["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((5439 + (-5184)),((-4705) + 4741),(2 * 26))
+_KtFpyP["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_KtFpyP["\090\073\110\100\101\120"]=(3 * 3)
+_KtFpyP["\080\097\114\101\110\116"]=_meIWkh
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_KtFpyP)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 3914) - 3914),((-355) + 355))
+end
+_mHhcjx=0
+elseif _mHhcjx==541911 then
+local _JScorj = (1319 + 3097) * 7
+_mHhcjx=205347
+elseif _mHhcjx==889750 then
+local _YHrQeW = (5166 - 1369) * 5
+_mHhcjx=688795
+elseif _mHhcjx==18987 then
+_meIWkh["\090\073\110\100\101\120"]=((8 + 9700) - 9700)
+_mHhcjx=545633
+elseif _mHhcjx==688795 then
+_meIWkh["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((-5625) + 5626)
+_mHhcjx=657617
+elseif _mHhcjx==765066 then
+_wTFspM["\082\111\116\097\116\105\111\110"]=-(4649 + (-4621))
+_mHhcjx=434557
+elseif _mHhcjx==434557 then
+local _nDaIwU = (9182 + 6027) * 7
+_mHhcjx=354727
+elseif _mHhcjx==666847 then
+if false then for _neLDAC = 1, 5 do local _bUXYlE = _neLDAC * 9409 end end
+_mHhcjx=974795
+elseif _mHhcjx==964483 then
+local _vKiQmL = true
+_mHhcjx=722977
+elseif _mHhcjx==530667 then
+_CAAFIY["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5501) - 5501)
+_mHhcjx=529943
+elseif _mHhcjx==230415 then
+local _jOnLMD = true
+_mHhcjx=874594
+elseif _mHhcjx==737489 then
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_wTFspM)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 8797) - 8797),((0 + 8496) - 8496))
+_mHhcjx=813408
+elseif _mHhcjx==132509 then
+if (3 * 3) == 10 then for _xMykCy = 1, 3 do local _pyMZqG = _xMykCy * 2859 end end
+_mHhcjx=879231
+elseif _mHhcjx==354727 then
+_wTFspM["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 13),(2 * 71),(8102 + (-8034)))
+_mHhcjx=266445
+elseif _mHhcjx==24113 then
+_meIWkh["\080\097\114\101\110\116"]=_jYgGyw
+_mHhcjx=154010
+elseif _mHhcjx==813408 then
+_CAAFIY=Instance["\110\101\119"]("\070\114\097\109\101")
+_mHhcjx=256004
+elseif _mHhcjx==502495 then
+local _pLssBE = (937 + 7989) * 7
+_mHhcjx=964483
+elseif _mHhcjx==879231 then
+local _tDtwJI = (9173 + 8769) * 9
+_mHhcjx=215352
+elseif _mHhcjx==256004 then
+local _FgHKdn = (1417 * 5246)
+_mHhcjx=70098
+elseif _mHhcjx==864870 then
+local _dCPkrm = (2794 + 6786)
+_mHhcjx=807812
+elseif _mHhcjx==188254 then
+local _YxKNiS = (4855 * 792)
+_mHhcjx=415344
+elseif _mHhcjx==69264 then
+_meIWkh["\080\111\115\105\116\105\111\110"]=_Eohcux
+_mHhcjx=889750
+elseif _mHhcjx==874594 then
+_CAAFIY["\080\097\114\101\110\116"]=_meIWkh
+_mHhcjx=410062
+elseif _mHhcjx==565365 then
+local _iNCBUQ = false
+_mHhcjx=568283
+elseif _mHhcjx==266445 then
+local _swCbms = (5683 + 2048)
+_mHhcjx=504603
+elseif _mHhcjx==350020 then
+_meIWkh["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 13),((22 + 3786) - 3786))
+_mHhcjx=864870
+elseif _mHhcjx==655242 then
+local _hnzdeY = true
+_mHhcjx=770364
+elseif _mHhcjx==415344 then
+local _TGaWDs = (6467 * 7269) * 1
+_mHhcjx=156662
+elseif _mHhcjx==205347 then
+local _ObexBc = false
+_mHhcjx=711160
+elseif _mHhcjx==756750 then
+_CAAFIY["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((20 + 1142) - 1142),(2 * 59),((56 + 5425) - 5425))
+_mHhcjx=530667
+elseif _mHhcjx==45899 then
+local _cOCqVh = (5403 * 6279)
+_mHhcjx=666847
+elseif _mHhcjx==249202 then
+local _tIOZFW = (539 + 1992)
+_mHhcjx=541911
+elseif _mHhcjx==504603 then
+_wTFspM["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_mHhcjx=655242
+elseif _mHhcjx==494452 then
+local _fIKSIx = (1418 + 7069)
+_mHhcjx=49442
+elseif _mHhcjx==711160 then
+_wTFspM["\090\073\110\100\101\120"]=((-5653) + 5661)
+_mHhcjx=45899
+elseif _mHhcjx==768329 then
+local _occXyz = (5876 * 2483)
+_mHhcjx=765066
+elseif _mHhcjx==545633 then
+if ("x" == "y") then local _Xtfvrj = false; if _Xtfvrj then local _aksSiH = 5667 end end
+_mHhcjx=24113
+elseif _mHhcjx==722977 then
+_CAAFIY["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((10 + 9825) - 9825),(2 * 4))
+_mHhcjx=323746
+elseif _mHhcjx==154010 then
+_wTFspM=Instance["\110\101\119"]("\070\114\097\109\101")
+_mHhcjx=415975
+elseif _mHhcjx==20904 then
+local _ujssJk = (6142 + 8720)
+_mHhcjx=791427
+elseif _mHhcjx==323746 then
+_CAAFIY["\082\111\116\097\116\105\111\110"]=((-4678) + 4704)
+_mHhcjx=756750
+elseif _mHhcjx==215352 then
+local _zIrrgS = (6997 * 5022)
+_mHhcjx=502495
+elseif _mHhcjx==70098 then
+if ("x" == "y") then local _YWGqMc = (2243 + 3430); local _XAcbME = _YWGqMc * 2 end
+_mHhcjx=250481
+elseif _mHhcjx==807812 then
+if (3 * 3) == 10 then local _nnuGXv = (9745 + 1132); local _pDTwwV = _nnuGXv * 2 end
+_mHhcjx=69264
+elseif _mHhcjx==657617 then
+local _tvTFvl = false
+_mHhcjx=18987
+elseif _mHhcjx==453530 then
+if (10 % 3) == 0 then local _uhmBmm = (7092 + 4624); local _ObGYXQ = _uhmBmm * 2 end
+_mHhcjx=188254
+elseif _mHhcjx==410062 then
+local _DXcxIt = (3641 - 1205)
+_mHhcjx=325940
+elseif _mHhcjx==974795 then
+_wTFspM["\080\097\114\101\110\116"]=_meIWkh
+_mHhcjx=737489
+elseif _mHhcjx==238862 then
+_wTFspM["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((1 + 8555) - 8555),(7 * 1))
+_mHhcjx=494452
+elseif _mHhcjx==415975 then
+_wTFspM["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((3988 + (-3974)),(7 * 1))
+_mHhcjx=238862
+elseif _mHhcjx==325940 then
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_CAAFIY)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 9082) - 9082),((-8802) + 8802))
+_mHhcjx=453530
+elseif _mHhcjx==568283 then
+local _zQkEuo = (4237 + 7921)
+_mHhcjx=132509
+elseif _mHhcjx==791427 then
+_meIWkh=Instance["\110\101\119"]("\070\114\097\109\101")
+_mHhcjx=350020
+elseif _mHhcjx==770364 then
+if type(1) == "string" then local _XNfYhj = true; if _XNfYhj then local _kJNVNO = 5153 end end
+_mHhcjx=249202
+elseif _mHhcjx==156662 then
+_ScxYUr={
+UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),((5 + 2403) - 2403)),
+UDim2["\102\114\111\109\079\102\102\115\101\116"](((-3210) + 3223),((6 + 9911) - 9911)),
+UDim2["\102\114\111\109\079\102\102\115\101\116"]((6039 + (-6029)),(2 * 5))
+}
+_mHhcjx=173987
+elseif _mHhcjx==49442 then
+if (3 * 3) == 10 then local _YjWJhI = (8699 + 7496); local _GCpuvP = _YjWJhI * 2 end
+_mHhcjx=768329
+end
+end
+end
+_aQlGkb[744504](_pVSWcL,UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 2317) - 2317),(2 * 2)))
+local _AIpNnk=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108")
+_AIpNnk["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 2938) - 2938),-((-2132) + 2244),(2 * 0),((-3497) + 3527))
+if (10 % 3) == 0 then for _BUcyct = 1, 3 do local _ZEnMTZ = _BUcyct * 6779 end end
+_AIpNnk["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-2811) + 2845),(2 * 3))
+_AIpNnk["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 531) - 531)
+_AIpNnk["\084\101\120\116"]="\070\082\085\073\084\032\065\085\084\079\032\070\065\082\077"
+if (1 == 2) then local _QbnuLt = (1798 + 4078); local _KideeJ = _QbnuLt * 2 end
+_AIpNnk["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((255 + 7865) - 7865),(2 * 120),(2 * 90))
+_AIpNnk["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+_AIpNnk["\084\101\120\116\083\105\122\101"]=(2 * 8)
+_AIpNnk["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"]
+_AIpNnk["\084\101\120\116\084\114\117\110\099\097\116\101"]=Enum["\084\101\120\116\084\114\117\110\099\097\116\101"]["\065\116\069\110\100"]
+_AIpNnk["\090\073\110\100\101\120"]=(7 * 1)
+_AIpNnk["\080\097\114\101\110\116"]=_pVSWcL
+local _TBVwMK=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_TBVwMK["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2 * 35),(5968 + (-5958)),(2 * 8))
+_TBVwMK["\084\104\105\099\107\110\101\115\115"]=1.4
+_TBVwMK["\080\097\114\101\110\116"]=_AIpNnk
+local _fYSBFw=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108")
+_fYSBFw["\083\105\122\101"]=UDim2["\110\101\119"](((-3079) + 3080),-(219 + (-123)),((0 + 6648) - 6648),(2 * 9))
+_fYSBFw["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 7),((37 + 8008) - 8008))
+_fYSBFw["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((-4223) + 4224)
+_fYSBFw["\084\101\120\116"]="\042\032\080\082\079\074\069\067\084\032\052\050\032\032\226\128\162\032\032\067\072\082\073\083\084\077\065\083\032\069\068\073\084\073\079\078\032\042"
+_fYSBFw["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-2749) + 3004),(2 * 124),((224 + 8250) - 8250))
+_fYSBFw["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\111\108\100"]
+_fYSBFw["\084\101\120\116\083\105\122\101"]=((-5588) + 5598)
+_fYSBFw["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"]
+_fYSBFw["\090\073\110\100\101\120"]=(7 * 1)
+_fYSBFw["\080\097\114\101\110\116"]=_pVSWcL
+local _hEaPGM=Instance["\110\101\119"]("\070\114\097\109\101")
+local _hjaUmr = (8633 + 2125) * 6
+_hEaPGM["\078\097\109\101"]="\083\116\114\105\110\103\076\105\103\104\116\115"
+_hEaPGM["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 827) - 827),-(2 * 6),(2 * 0),((-8905) + 8939))
+_hEaPGM["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 1919) - 1919),(2 * 34))
+_hEaPGM["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 8063) - 8063)
+_hEaPGM["\090\073\110\100\101\120"]=(2 * 3)
+_hEaPGM["\080\097\114\101\110\116"]=_sezPob
+local _oCcjuE=Instance["\110\101\119"]("\070\114\097\109\101")
+_oCcjuE["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 6156) - 6156),-((-2845) + 2853),((-9104) + 9104),(2 * 1))
+local _EDXdvt = (1821 - 7869)
+_oCcjuE["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 2),(3 * 1))
+_oCcjuE["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 12),(2 * 29),(579 + (-541)))
+_oCcjuE["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_oCcjuE["\090\073\110\100\101\120"]=(2 * 3)
+_oCcjuE["\080\097\114\101\110\116"]=_hEaPGM
+local _yHwwoj=Instance["\110\101\119"]("\070\114\097\109\101")
+_yHwwoj["\083\105\122\101"]=UDim2["\110\101\119"]((9641 + (-9640)),-((16 + 7174) - 7174),((0 + 4899) - 4899),((-1251) + 1253))
+_yHwwoj["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),(1404 + (-1385)))
+_yHwwoj["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 12),((58 + 2605) - 2605),(2 * 19))
+_yHwwoj["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5335) - 5335)
+_yHwwoj["\090\073\110\100\101\120"]=((-4280) + 4286)
+_yHwwoj["\080\097\114\101\110\116"]=_hEaPGM
+local _YwHyIZ={
+Color3["\102\114\111\109\082\071\066"]((3 * 85),((52 + 1818) - 1818),(2 * 34)),
+Color3["\102\114\111\109\082\071\066"]((3 * 85),((-8358) + 8574),((64 + 6585) - 6585)),
+Color3["\102\114\111\109\082\071\066"](((-1729) + 1781),(2 * 119),((122 + 2969) - 2969)),
+Color3["\102\114\111\109\082\071\066"](((82 + 3720) - 3720),((218 + 398) - 398),(1032 + (-777))),
+Color3["\102\114\111\109\082\071\066"]((3 * 85),((-9983) + 10231),(2 * 114))
+}
+local _qDNqNd={}
+_aQlGkb[143586]=function(_YdUpHL,_jvUgQu,_cUvTbE)local _PsYsua=71635
+while _PsYsua~=0 do
+if _PsYsua==801580 then
+local _QYIRsP = false
+_PsYsua=203997
+elseif _PsYsua==203997 then
+local _mxcJsk = false
+_PsYsua=219775
+elseif _PsYsua==699181 then
+local _OIUPXn = (6931 + 9729)
+_PsYsua=1318
+elseif _PsYsua==594985 then
+if (1 == 2) then local _ubrYew = (8760 + 7645); local _JYbaXw = _ubrYew * 2 end
+_PsYsua=67952
+elseif _PsYsua==163938 then
+if (1 == 2) then local _DdVZws = true; if _DdVZws then local _ETFpyX = 1066 end end
+_PsYsua=28557
+elseif _PsYsua==85653 then
+local _TIzYyB = true
+_PsYsua=941599
+elseif _PsYsua==344120 then
+if (3 * 3) == 10 then local _fDuqQf = (9422 + 1469); local _dwqbbf = _fDuqQf * 2 end
+_PsYsua=966808
+elseif _PsYsua==135310 then
+local _cqCpJT = false
+_PsYsua=167921
+elseif _PsYsua==920930 then
+local _LepSph = (9262 - 3618) * 7
+_PsYsua=801580
+elseif _PsYsua==941599 then
+local _hJIzgV = (6609 + 8277)
+_PsYsua=163938
+elseif _PsYsua==34620 then
+local _XEwSfg = (9061 * 4981) * 9
+_PsYsua=842460
+elseif _PsYsua==28557 then
+if (1 == 2) then local _QBwfhk = (5407 + 1452); local _ZkyzJA = _QBwfhk * 2 end
+_PsYsua=135310
+elseif _PsYsua==570416 then
+local _rZhFYf = (7122 + 8290)
+_PsYsua=699181
+elseif _PsYsua==478536 then
+local _LWpZAc = true
+_PsYsua=303421
+elseif _PsYsua==219775 then
+local _OYIKyQ = false
+_PsYsua=594985
+elseif _PsYsua==966808 then
+local _vLEgOx = true
+_PsYsua=478536
+elseif _PsYsua==12308 then
+local _SOOfYx = (2480 - 8083)
+_PsYsua=34403
+elseif _PsYsua==737981 then
+local _AwkGOy = (7309 * 869) * 7
+_PsYsua=884591
+elseif _PsYsua==267114 then
+if (1 == 2) then for _LWpYVY = 1, 2 do local _KeSnFi = _LWpYVY * 427 end end
+_PsYsua=570416
+elseif _PsYsua==346360 then
+local _RotiQX = false
+_PsYsua=34620
+elseif _PsYsua==884591 then
+local _esOjKk = false
+_PsYsua=0
+elseif _PsYsua==216481 then
+local _vbmKPO = true
+_PsYsua=344120
+elseif _PsYsua==71635 then
+local _JyqMIS = (8684 - 9588)
+_PsYsua=920930
+elseif _PsYsua==985368 then
+local _QFTVCU = (8581 + 3741)
+_PsYsua=346360
+elseif _PsYsua==122281 then
+local _rlwpkT = (783 + 2049) * 2
+_PsYsua=737981
+elseif _PsYsua==842460 then
+local _XOWNPj = false
+_PsYsua=267114
+elseif _PsYsua==864082 then
+if (10 % 3) == 0 then for _pvuitx = 1, 4 do local _TQVwiN = _pvuitx * 4957 end end
+_PsYsua=12308
+elseif _PsYsua==603648 then
+if ("x" == "y") then for _LOAvHa = 1, 5 do local _UpUeMG = _LOAvHa * 4894 end end
+_PsYsua=985368
+elseif _PsYsua==67952 then
+local _OkJEar = false
+_PsYsua=603648
+elseif _PsYsua==34403 then
+local _cuAMJX = true
+_PsYsua=85653
+elseif _PsYsua==1318 then
+if (1 == 2) then for _utcumt = 1, 5 do local _PXtNeZ = _utcumt * 8820 end end
+_PsYsua=216481
+elseif _PsYsua==303421 then
+for _JTuJHK=((1 + 3102) - 3102),_jvUgQu do
+local _hKYMjd=((_JTuJHK-0.5)/_jvUgQu)+(_cUvTbE or(9831 + (-9831)))
+_hKYMjd=math["\099\108\097\109\112"](_hKYMjd,0.05,0.95)
+local _kalLpa=_YwHyIZ[((_JTuJHK+math["\102\108\111\111\114"](_YdUpHL))%#_YwHyIZ)+((1 + 3072) - 3072)]
+
+local _EFLPZH=Instance["\110\101\119"]("\070\114\097\109\101")
+_EFLPZH["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 8574) - 8574),(2 * 2))
+_EFLPZH["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,((0 + 720) - 720))
+_EFLPZH["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](_hKYMjd,(2 * 0),((-3072) + 3072),_YdUpHL)
+_EFLPZH["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((48 + 3670) - 3670),((82 + 5985) - 5985),(9680 + (-9624)))
+_EFLPZH["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 7171) - 7171)
+_EFLPZH["\090\073\110\100\101\120"]=(7 * 1)
+_EFLPZH["\080\097\114\101\110\116"]=_hEaPGM
+
+local _FgBasZ=Instance["\110\101\119"]("\070\114\097\109\101")
+_FgBasZ["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((9 + 5163) - 5163),((11 + 4582) - 4582))
+_FgBasZ["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,((-1389) + 1389))
+_FgBasZ["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](_hKYMjd,(2 * 0),((-667) + 667),_YdUpHL+(3 * 1))
+_FgBasZ["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_kalLpa
+_FgBasZ["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_FgBasZ["\090\073\110\100\101\120"]=(7 * 1)
+_FgBasZ["\080\097\114\101\110\116"]=_hEaPGM
+
+local _rpQTPX=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_rpQTPX["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 7198) - 7198),((-6910) + 6910))
+_rpQTPX["\080\097\114\101\110\116"]=_FgBasZ
+
+local _CtbwZp=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_CtbwZp["\067\111\108\111\114"]=_kalLpa
+_CtbwZp["\084\104\105\099\107\110\101\115\115"]=2.2
+_CtbwZp["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.25
+_CtbwZp["\080\097\114\101\110\116"]=_FgBasZ
+
+table["\105\110\115\101\114\116"](_qDNqNd,{["\102\114\097\109\101"]=_FgBasZ,["\115\116\114\111\107\101"]=_CtbwZp,["\103\114\111\117\112"]=(_JTuJHK+math["\102\108\111\111\114"](_YdUpHL))%((2 + 3862) - 3862)})
+end
+_PsYsua=864082
+elseif _PsYsua==167921 then
+local _ZJfKEN = (824 + 6448) * 8
+_PsYsua=122281
+end
+end
+end
+local _QOPvgR = false
+_aQlGkb[143586]((3 * 1),((12 + 6580) - 6580),((0 + 5947) - 5947))
+_aQlGkb[143586](((19 + 9732) - 9732),(8108 + (-8098)),0.02)
+_aQlGkb[812301]=function(_CQyjSJ,_mKAMKw,_ELwaNG)local _RhndaK,_YuNMRn,_vhdgiO,_avOyAg,_dVceIH
+local _bjXxig=887641
+while _bjXxig~=0 do
+if _bjXxig==809962 then
+_vhdgiO["\090\073\110\100\101\120"]=((8 + 3368) - 3368)
+_bjXxig=117443
+elseif _bjXxig==149548 then
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_dVceIH)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-9007) + 9008),((-1423) + 1423))
+_bjXxig=0
+elseif _bjXxig==234719 then
+local _fHfuFq = false
+_bjXxig=742307
+elseif _bjXxig==85608 then
+if (10 % 3) == 0 then for _AONUCv = 1, 2 do local _rliFKH = _AONUCv * 267 end end
+_bjXxig=520972
+elseif _bjXxig==887641 then
+local _mqFcZl = (8174 - 450)
+_bjXxig=663477
+elseif _bjXxig==739424 then
+_dVceIH=Instance["\110\101\119"]("\070\114\097\109\101")
+_bjXxig=193780
+elseif _bjXxig==742307 then
+_vhdgiO["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((6 + 9277) - 9277),_ELwaNG-((1 + 4510) - 4510))
+_bjXxig=196952
+elseif _bjXxig==96640 then
+local _wGLoMm = false
+_bjXxig=204939
+elseif _bjXxig==663477 then
+_RhndaK=Instance["\110\101\119"]("\070\114\097\109\101")
+_bjXxig=940436
+elseif _bjXxig==286373 then
+local _DgUFft = (1779 - 6502) * 5
+_bjXxig=348710
+elseif _bjXxig==774857 then
+local _yZvzEk = (6620 * 3025) * 9
+_bjXxig=433126
+elseif _bjXxig==727403 then
+local _JBvHgX = (5967 + 9767)
+_bjXxig=357208
+elseif _bjXxig==71316 then
+_vhdgiO["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 3),(3310 + (-3306)))
+_bjXxig=450341
+elseif _bjXxig==204939 then
+_dVceIH["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 2),((4 + 6406) - 6406))
+_bjXxig=896763
+elseif _bjXxig==520972 then
+local _qwBbpP = false
+_bjXxig=149548
+elseif _bjXxig==227317 then
+_avOyAg=Instance["\110\101\119"]("\070\114\097\109\101")
+_bjXxig=426236
+elseif _bjXxig==361268 then
+local _BDZUQr = true
+_bjXxig=367446
+elseif _bjXxig==270229 then
+_avOyAg["\080\097\114\101\110\116"]=_RhndaK
+_bjXxig=286373
+elseif _bjXxig==631531 then
+_dVceIH["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3687 + (-3432)),((252 + 9072) - 9072),((-1283) + 1523))
+_bjXxig=727403
+elseif _bjXxig==568990 then
+local _XPqotb = (9425 * 650) * 3
+_bjXxig=728510
+elseif _bjXxig==73653 then
+_YuNMRn["\090\073\110\100\101\120"]=((7 + 7583) - 7583)
+_bjXxig=855161
+elseif _bjXxig==883398 then
+if false then local _maLhfe = false; if _maLhfe then local _jbJEgZ = 2884 end end
+_bjXxig=45693
+elseif _bjXxig==780045 then
+_vhdgiO["\080\097\114\101\110\116"]=_RhndaK
+_bjXxig=227317
+elseif _bjXxig==737837 then
+_avOyAg["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_bjXxig=83716
+elseif _bjXxig==855161 then
+local _BEHdzF = false
+_bjXxig=777586
+elseif _bjXxig==334051 then
+local _ayuaey = (2965 + 5898)
+_bjXxig=932567
+elseif _bjXxig==113831 then
+_dVceIH["\090\073\110\100\101\120"]=(3715 + (-3706))
+_bjXxig=334051
+elseif _bjXxig==418368 then
+_dVceIH["\080\097\114\101\110\116"]=_avOyAg
+_bjXxig=85608
+elseif _bjXxig==83716 then
+local _XlUSKf = false
+_bjXxig=316327
+elseif _bjXxig==296821 then
+_vhdgiO=Instance["\110\101\119"]("\070\114\097\109\101")
+_bjXxig=71316
+elseif _bjXxig==147061 then
+_YuNMRn["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((245 + 6165) - 6165),(8291 + (-8083)),(2 * 54))
+_bjXxig=889463
+elseif _bjXxig==445881 then
+if false then for _jZQyxK = 1, 3 do local _SSYeKQ = _jZQyxK * 2039 end end
+_bjXxig=780045
+elseif _bjXxig==415686 then
+_RhndaK["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_CQyjSJ,(3403 + (-3303)))
+_bjXxig=822516
+elseif _bjXxig==177866 then
+_avOyAg["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-315) + 317),_ELwaNG+((-887) + 889))
+_bjXxig=856971
+elseif _bjXxig==856971 then
+_avOyAg["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_mKAMKw
+_bjXxig=737837
+elseif _bjXxig==598737 then
+if (3 * 3) == 10 then for _BGkLfG = 1, 5 do local _avmXGw = _BGkLfG * 7577 end end
+_bjXxig=631531
+elseif _bjXxig==666030 then
+local _fvvtxp = (6442 - 5855)
+_bjXxig=598737
+elseif _bjXxig==368464 then
+_vhdgiO["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(8529 + (-8529))
+_bjXxig=361268
+elseif _bjXxig==196952 then
+if (3 * 3) == 10 then for _CmKaUm = 1, 5 do local _OacRyt = _CmKaUm * 3844 end end
+_bjXxig=774857
+elseif _bjXxig==728510 then
+_YuNMRn["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),(2 * 0))
+_bjXxig=147061
+elseif _bjXxig==450341 then
+if (1 == 2) then local _ANrvDW = (6901 + 7182); local _aRwtMU = _ANrvDW * 2 end
+_bjXxig=234719
+elseif _bjXxig==193780 then
+if false then for _UWuIem = 1, 4 do local _yGYVEt = _UWuIem * 5533 end end
+_bjXxig=96640
+elseif _bjXxig==227474 then
+local _tiepPM = (5489 + 2371)
+_bjXxig=739424
+elseif _bjXxig==117443 then
+local _UOjaqh = false
+_bjXxig=445881
+elseif _bjXxig==889463 then
+local _CgsFxs = false
+_bjXxig=519171
+elseif _bjXxig==890361 then
+local _OQpWyb = (2928 + 9134) * 8
+_bjXxig=177866
+elseif _bjXxig==316327 then
+local _mKzvGC = (3194 * 2010) * 3
+_bjXxig=883398
+elseif _bjXxig==940436 then
+_RhndaK["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((5867 + (-5849)),_ELwaNG+((14 + 1147) - 1147))
+_bjXxig=415686
+elseif _bjXxig==367446 then
+if ("x" == "y") then for _LDdeMx = 1, 2 do local _cVmxTT = _LDdeMx * 8987 end end
+_bjXxig=809962
+elseif _bjXxig==357208 then
+_dVceIH["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(1582 + (-1582))
+_bjXxig=113831
+elseif _bjXxig==519171 then
+_YuNMRn["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_bjXxig=73653
+elseif _bjXxig==59604 then
+local _UKvUHb = (9685 - 1697)
+_bjXxig=270229
+elseif _bjXxig==822516 then
+_RhndaK["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 3920) - 3920)
+_bjXxig=785517
+elseif _bjXxig==225499 then
+_RhndaK["\080\097\114\101\110\116"]=_sezPob
+_bjXxig=366185
+elseif _bjXxig==747285 then
+_RhndaK["\090\073\110\100\101\120"]=((7 + 1853) - 1853)
+_bjXxig=225499
+elseif _bjXxig==348710 then
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_avOyAg)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 4150) - 4150),(2 * 0))
+_bjXxig=227474
+elseif _bjXxig==932567 then
+local _WUOCCk = (8422 + 7684)
+_bjXxig=418368
+elseif _bjXxig==45693 then
+_avOyAg["\090\073\110\100\101\120"]=((8 + 7992) - 7992)
+_bjXxig=629902
+elseif _bjXxig==777586 then
+_YuNMRn["\080\097\114\101\110\116"]=_RhndaK
+_bjXxig=296821
+elseif _bjXxig==896763 then
+_dVceIH["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-1651) + 1655),((3 + 863) - 863))
+_bjXxig=706797
+elseif _bjXxig==433126 then
+_vhdgiO["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((224 + 4825) - 4825),(2 * 62))
+_bjXxig=368464
+elseif _bjXxig==198122 then
+_avOyAg["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 7),((14 + 4290) - 4290))
+_bjXxig=890361
+elseif _bjXxig==366185 then
+_YuNMRn=Instance["\110\101\119"]("\070\114\097\109\101")
+_bjXxig=511793
+elseif _bjXxig==706797 then
+local _fAqHrE = false
+_bjXxig=666030
+elseif _bjXxig==511793 then
+_YuNMRn["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 1),_ELwaNG)
+_bjXxig=568990
+elseif _bjXxig==426236 then
+local _KNAdrt = false
+_bjXxig=198122
+elseif _bjXxig==785517 then
+local _KPhTjL = true
+_bjXxig=747285
+elseif _bjXxig==629902 then
+local _aJFKLn = true
+_bjXxig=59604
+end
+end
+end
+_aQlGkb[812301]((2 * 6),Color3["\102\114\111\109\082\071\066"]((5 * 47),((38 + 882) - 882),((54 + 2265) - 2265)),((-6487) + 6497))
+_aQlGkb[812301]((1765 + (-1483)),Color3["\102\114\111\109\082\071\066"](((28 + 8477) - 8477),((-6753) + 6901),((82 + 9230) - 9230)),((-918) + 928))
+task["\115\112\097\119\110"](function()local _PBEWtZ
+local _AqcYxt=573164
+while _AqcYxt~=0 do
+if _AqcYxt==704113 then
+local _AyuZRb = true
+_AqcYxt=92835
+elseif _AqcYxt==855702 then
+local _EXAtCw = false
+_AqcYxt=750759
+elseif _AqcYxt==518521 then
+local _IbWWWi = true
+_AqcYxt=584106
+elseif _AqcYxt==38703 then
+local _YsUJhL = (9205 + 8006)
+_AqcYxt=134664
+elseif _AqcYxt==873312 then
+local _HVqGMD = true
+_AqcYxt=435574
+elseif _AqcYxt==377634 then
+local _juMbCQ = (1509 + 6590)
+_AqcYxt=873312
+elseif _AqcYxt==573164 then
+if false then for _ChEtjn = 1, 5 do local _EANEtq = _ChEtjn * 2885 end end
+_AqcYxt=38703
+elseif _AqcYxt==795448 then
+_PBEWtZ=((0 + 293) - 293)
+_AqcYxt=141426
+elseif _AqcYxt==655977 then
+local _UgKVwi = false
+_AqcYxt=907662
+elseif _AqcYxt==92835 then
+if false then local _WiLXtF = (835 + 3748); local _qbjoAp = _WiLXtF * 2 end
+_AqcYxt=377634
+elseif _AqcYxt==930444 then
+local _jkcYAy = (7792 * 4916)
+_AqcYxt=855702
+elseif _AqcYxt==584106 then
+local _Tgcqnn = (6989 - 7692) * 5
+_AqcYxt=655977
+elseif _AqcYxt==801427 then
+local _HLnIfO = (1404 * 9046)
+_AqcYxt=930444
+elseif _AqcYxt==738402 then
+local _FgOraA = (2472 + 537) * 2
+_AqcYxt=518521
+elseif _AqcYxt==311065 then
+if type(1) == "string" then for _VxpRDE = 1, 2 do local _PqTWnB = _VxpRDE * 7302 end end
+_AqcYxt=795448
+elseif _AqcYxt==623446 then
+local _odISyl = (7600 * 6622)
+_AqcYxt=204918
+elseif _AqcYxt==174747 then
+local _AWWIfM = (181 * 8466) * 5
+_AqcYxt=218842
+elseif _AqcYxt==90548 then
+local _eYcNEH = (7465 * 3732) * 7
+_AqcYxt=623446
+elseif _AqcYxt==35388 then
+local _xTlvxz = (8707 + 8206)
+_AqcYxt=136887
+elseif _AqcYxt==319290 then
+if (3 * 3) == 10 then local _lHLCWm = false; if _lHLCWm then local _zPxnxb = 3163 end end
+_AqcYxt=109919
+elseif _AqcYxt==141426 then
+if (3 * 3) == 10 then for _EJDcBC = 1, 4 do local _ccyRQk = _EJDcBC * 9213 end end
+_AqcYxt=174747
+elseif _AqcYxt==218842 then
+local _qZqXVJ = (2440 * 8) * 5
+_AqcYxt=35388
+elseif _AqcYxt==517509 then
+if (10 % 3) == 0 then for _srsPOx = 1, 3 do local _pRqmDC = _srsPOx * 7375 end end
+_AqcYxt=718873
+elseif _AqcYxt==109919 then
+local _OnrdNb = (7789 - 7423)
+_AqcYxt=0
+elseif _AqcYxt==435574 then
+local _vobhEd = (7166 * 9716) * 2
+_AqcYxt=311065
+elseif _AqcYxt==750759 then
+while _uMmXdi and _hEaPGM["\080\097\114\101\110\116"]do
+_PBEWtZ=((-4122) + 4123)-_PBEWtZ
+for _tCOwzl,_jkJYBS in ipairs(_qDNqNd)do
+local _XOLYcs=(_jkJYBS["\103\114\111\117\112"]==_PBEWtZ)
+_zKvNSL:Create(
+_jkJYBS["\102\114\097\109\101"],
+TweenInfo["\110\101\119"](0.55,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\083\105\110\101"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\073\110\079\117\116"]),
+{["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=_XOLYcs and(2 * 0)or 0.55}
+):Play()
+_zKvNSL:Create(
+_jkJYBS["\115\116\114\111\107\101"],
+TweenInfo["\110\101\119"](0.55,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\083\105\110\101"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\073\110\079\117\116"]),
+{["\084\114\097\110\115\112\097\114\101\110\099\121"]=_XOLYcs and 0.1 or 0.85}
+):Play()
+end
+task["\119\097\105\116"](0.6)
+end
+_AqcYxt=517509
+elseif _AqcYxt==907662 then
+local _VpmEQh = (9565 - 7742)
+_AqcYxt=319290
+elseif _AqcYxt==718873 then
+local _GefCdT = false
+_AqcYxt=310819
+elseif _AqcYxt==134664 then
+local _rotYbO = (1333 + 431)
+_AqcYxt=546666
+elseif _AqcYxt==204918 then
+if type(1) == "string" then local _zRTDAO = (3053 + 5123); local _hoAlQB = _zRTDAO * 2 end
+_AqcYxt=394666
+elseif _AqcYxt==310819 then
+local _uDwaIy = (4494 * 9364) * 8
+_AqcYxt=738402
+elseif _AqcYxt==136887 then
+local _XpuvRQ = (2339 - 6266) * 9
+_AqcYxt=801427
+elseif _AqcYxt==546666 then
+if type(1) == "string" then for _YDgoVd = 1, 3 do local _aOCOqE = _YDgoVd * 489 end end
+_AqcYxt=90548
+elseif _AqcYxt==394666 then
+local _UXExYU = (3380 + 648) * 4
+_AqcYxt=704113
+end
+end
+end)
+local _ETWbcY=Instance["\110\101\119"]("\070\114\097\109\101")
+_ETWbcY["\078\097\109\101"]="\070\101\115\116\105\118\101\066\097\110\110\101\114"
+_ETWbcY["\083\105\122\101"]=UDim2["\110\101\119"](((-9147) + 9148),-(2 * 12),(2 * 0),((62 + 58) - 58))
+_ETWbcY["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((12 + 1057) - 1057),(2 * 52))
+_ETWbcY["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-9929) + 9945),(2 * 22),((52 + 4280) - 4280))
+_ETWbcY["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 8578) - 8578)
+_ETWbcY["\067\108\105\112\115\068\101\115\099\101\110\100\097\110\116\115"]=true
+_ETWbcY["\090\073\110\100\101\120"]=(3336 + (-3332))
+_ETWbcY["\080\097\114\101\110\116"]=_sezPob
+local _aPROmW=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116")
+local _iWNqVA = true
+_aPROmW["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({
+ColorSequenceKeypoint["\110\101\119"](0.0,Color3["\102\114\111\109\082\071\066"](((-6864) + 6878),((-5895) + 5929),(2 * 28))),
+ColorSequenceKeypoint["\110\101\119"](0.65,Color3["\102\114\111\109\082\071\066"](((22 + 5664) - 5664),(2 * 29),((-3480) + 3532))),
+ColorSequenceKeypoint["\110\101\119"](1.0,Color3["\102\114\111\109\082\071\066"]((2 * 32),(2 * 10),(2 * 17)))
+})
+_aPROmW["\082\111\116\097\116\105\111\110"]=(3 * 5)
+_aPROmW["\080\097\114\101\110\116"]=_ETWbcY
+local _fGtPbx=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+local _TrnaAM = (2085 - 8522) * 8
+_fGtPbx["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-3269) + 3269),(2 * 5))
+_fGtPbx["\080\097\114\101\110\116"]=_ETWbcY
+local _ISNtNF=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_ISNtNF["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((5 * 49),(6365 + (-6161)),(2851 + (-2749)))
+_ISNtNF["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35
+_ISNtNF["\084\104\105\099\107\110\101\115\115"]=1.4
+_ISNtNF["\080\097\114\101\110\116"]=_ETWbcY
+local _VnPBHt=Instance["\110\101\119"]("\070\114\097\109\101")
+_VnPBHt["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 943) - 943),(395 + (-375)),(2 * 0),((15 + 2533) - 2533))
+_VnPBHt["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"]((2 * 0),-((10 + 8095) - 8095),((1 + 4277) - 4277),-((11 + 4411) - 4411))
+_VnPBHt["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 122),(1594 + (-1343)),(6987 + (-6732)))
+_VnPBHt["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 3782) - 3782)
+_VnPBHt["\090\073\110\100\101\120"]=(154 + (-149))
+_VnPBHt["\080\097\114\101\110\116"]=_ETWbcY
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_VnPBHt)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 3174) - 3174),(2 * 0))
+local _yGaEVf=Instance["\110\101\119"]("\070\114\097\109\101")
+_yGaEVf["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((48 + 8568) - 8568),(403 + (-349)))
+_yGaEVf["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((6957 + (-6949)),((4 + 4363) - 4363))
+_yGaEVf["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 9789) - 9789)
+_yGaEVf["\090\073\110\100\101\120"]=((6 + 8547) - 8547)
+_yGaEVf["\080\097\114\101\110\116"]=_ETWbcY
+local _figJbc=Instance["\110\101\119"]("\070\114\097\109\101")
+_figJbc["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((8 + 3626) - 3626),((10 + 8276) - 8276))
+_figJbc["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,(2 * 0))
+_figJbc["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((24 + 7090) - 7090),(6638 + (-6596)))
+_figJbc["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-9756) + 9871),((68 + 7005) - 7005),((36 + 5872) - 5872))
+_figJbc["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 2567) - 2567)
+_figJbc["\090\073\110\100\101\120"]=(5471 + (-5465))
+_figJbc["\080\097\114\101\110\116"]=_yGaEVf
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_figJbc)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 1579) - 1579),((2 + 2358) - 2358))
+local _IRJAyC={
+{["\119"]=((38 + 5745) - 5745),["\104"]=(2 * 7),["\121"]=(118 + (-88)),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((20 + 1679) - 1679),((-3844) + 3962),(2 * 31))},
+{["\119"]=(2 + 28),["\104"]=((13 + 1702) - 1702),["\121"]=(1698 + (-1678)),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((-2187) + 2215),(3008 + (-2864)),((76 + 4939) - 4939))},
+{["\119"]=(1985 + (-1965)),["\104"]=((12 + 9705) - 9705),["\121"]=(9694 + (-9683)),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((3795 + (-3755)),(2 * 86),((-4971) + 5063))}
+}
+for _OofxFx,_amNWkU in ipairs(_IRJAyC)do
+local _ejZZaN=Instance["\110\101\119"]("\070\114\097\109\101")
+_ejZZaN["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_amNWkU["\119"],_amNWkU["\104"])
+_ejZZaN["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,(2 * 0))
+_ejZZaN["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((3171 + (-3147)),_amNWkU["\121"])
+_ejZZaN["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_amNWkU["\099\111\108"]
+_ejZZaN["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-9342) + 9342)
+_ejZZaN["\090\073\110\100\101\120"]=((-9581) + 9588)
+_ejZZaN["\080\097\114\101\110\116"]=_yGaEVf
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_ejZZaN)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((0 + 253) - 253),(5 * 1))
+end
+local _KHQNMU={
+{["\120"]=(3 * 5),["\121"]=(2 * 17),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((-9541) + 9796),(2 * 28),((70 + 1640) - 1640))},
+{["\120"]=(46 + (-15)),["\121"]=(5 * 7),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((7662 + (-7407)),((214 + 5317) - 5317),((72 + 2044) - 2044))},
+{["\120"]=((23 + 2076) - 2076),["\121"]=((-9763) + 9794),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((88 + 7398) - 7398),(2 * 109),((255 + 8802) - 8802))},
+{["\120"]=((-981) + 998),["\121"]=((23 + 3402) - 3402),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((255 + 8512) - 8512),((-1101) + 1315),(5608 + (-5536)))},
+{["\120"]=((29 + 8499) - 8499),["\121"]=((24 + 3793) - 3793),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),(2 * 28),((70 + 3109) - 3109))},
+{["\120"]=((23 + 7894) - 7894),["\121"]=(8186 + (-8171)),["\099\111\108"]=Color3["\102\114\111\109\082\071\066"](((255 + 1695) - 1695),((248 + 3239) - 3239),((-4271) + 4495))}
+}
+for _uIoTas,_nVnTBz in ipairs(_KHQNMU)do
+local _WeZZZj=Instance["\110\101\119"]("\070\114\097\109\101")
+_WeZZZj["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((1646 + (-1642)),((4 + 5489) - 5489))
+_WeZZZj["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_nVnTBz["\120"],_nVnTBz["\121"])
+_WeZZZj["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_nVnTBz["\099\111\108"]
+_WeZZZj["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((-3119) + 3119)
+_WeZZZj["\090\073\110\100\101\120"]=((8 + 7752) - 7752)
+_WeZZZj["\080\097\114\101\110\116"]=_yGaEVf
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_WeZZZj)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((6761 + (-6760)),((0 + 7968) - 7968))
+end
+local _HEetqL=Instance["\110\101\119"]("\070\114\097\109\101")
+_HEetqL["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((8 + 1094) - 1094),(3386 + (-3378)))
+_HEetqL["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,0.5)
+_HEetqL["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((24 + 9782) - 9782),((6 + 6881) - 6881))
+_HEetqL["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((7532 + (-7277)),(2 * 114),(7734 + (-7642)))
+_HEetqL["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(5347 + (-5347))
+_HEetqL["\090\073\110\100\101\120"]=((9 + 4721) - 4721)
+_HEetqL["\080\097\114\101\110\116"]=_yGaEVf
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_HEetqL)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 3653) - 3653),((0 + 5285) - 5285))
+local _BlgCfG=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_HEetqL)
+_BlgCfG["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((-2934) + 3189),((246 + 9928) - 9928),(5 * 35))
+_BlgCfG["\084\104\105\099\107\110\101\115\115"]=(2 * 1)
+local _RjZhUw=Instance["\110\101\119"]("\070\114\097\109\101")
+_RjZhUw["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-2541) + 2552),(2573 + (-2563)))
+local _KAkKim = (4066 - 7172)
+_RjZhUw["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((42 + 6235) - 6235),((41 + 2523) - 2523))
+_RjZhUw["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((8662 + (-8437)),(2 * 21),((58 + 9796) - 9796))
+_RjZhUw["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 5640) - 5640)
+_RjZhUw["\090\073\110\100\101\120"]=((7 + 1551) - 1551)
+_RjZhUw["\080\097\114\101\110\116"]=_yGaEVf
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_RjZhUw)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),(7535 + (-7533)))
+local _FFABGz=Instance["\110\101\119"]("\070\114\097\109\101")
+_FFABGz["\083\105\122\101"]=UDim2["\110\101\119"]((2 * 0),((3 + 333) - 333),((1 + 6705) - 6705),((0 + 7591) - 7591))
+_FFABGz["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((4 + 4216) - 4216),((0 + 8772) - 8772))
+_FFABGz["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((5168 + (-4913)),((216 + 471) - 471),((-3217) + 3309))
+_FFABGz["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2955 + (-2955))
+_FFABGz["\090\073\110\100\101\120"]=((8 + 742) - 742)
+_FFABGz["\080\097\114\101\110\116"]=_RjZhUw
+local _SSTsOo=Instance["\110\101\119"]("\070\114\097\109\101")
+_SSTsOo["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 11),((-4161) + 4183))
+_SSTsOo["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 8648) - 8648),-((28 + 2805) - 2805),((0 + 9814) - 9814),(2740 + (-2735)))
+_SSTsOo["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 6357) - 6357)
+_SSTsOo["\090\073\110\100\101\120"]=(7 * 1)
+_SSTsOo["\080\097\114\101\110\116"]=_ETWbcY
+local _SJaQoH=Instance["\110\101\119"]("\070\114\097\109\101")
+_SJaQoH["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((1629 + (-1611)),(2 * 9))
+_SJaQoH["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((8159 + (-8157)),((2 + 7454) - 7454))
+_SJaQoH["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 1669) - 1669)
+_SJaQoH["\090\073\110\100\101\120"]=(9484 + (-9477))
+_SJaQoH["\080\097\114\101\110\116"]=_SSTsOo
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_SJaQoH)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 8166) - 8166),(2 * 0))
+local _sYxhlV=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_SJaQoH)
+_sYxhlV["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((2 * 17),((158 + 6523) - 6523),((82 + 4343) - 4343))
+_sYxhlV["\084\104\105\099\107\110\101\115\115"]=3.5
+if (3 * 3) == 10 then local _WCUUgY = (6840 + 5711); local _jyeEmJ = _WCUUgY * 2 end
+local _veoGLl=Instance["\110\101\119"]("\070\114\097\109\101")
+_veoGLl["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 4),(2 * 3))
+if ("x" == "y") then local _SDNGPO = false; if _SDNGPO then local _cPlCai = 33 end end
+_veoGLl["\065\110\099\104\111\114\080\111\105\110\116"]=Vector2["\110\101\119"](0.5,0.5)
+_veoGLl["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((1511 + (-1500)),(355 + (-353)))
+_veoGLl["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((5959 + (-5704)),((44 + 3601) - 3601),(2 * 31))
+_veoGLl["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 7376) - 7376)
+_veoGLl["\090\073\110\100\101\120"]=(6705 + (-6697))
+_veoGLl["\080\097\114\101\110\116"]=_SSTsOo
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_veoGLl)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((1 + 1000) - 1000),(1367 + (-1367)))
+local _pwSrpr=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108")
+_pwSrpr["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 1077) - 1077),-(2 * 48),(2 * 0),(2 * 8))
+_pwSrpr["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((6996 + (-6932)),(2 * 4))
+_pwSrpr["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 9307) - 9307)
+_pwSrpr["\084\101\120\116"]="\070\065\082\077\032\083\084\065\084\085\083"
+if (10 % 3) == 0 then local _CoobnA = true; if _CoobnA then local _hcTuei = 6583 end end
+_pwSrpr["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),(2 * 113),((134 + 9531) - 9531))
+_pwSrpr["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+_pwSrpr["\084\101\120\116\083\105\122\101"]=((-7654) + 7664)
+_pwSrpr["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"]
+local _hRkElA = (9586 + 2679) * 6
+_pwSrpr["\090\073\110\100\101\120"]=(7 * 1)
+_pwSrpr["\080\097\114\101\110\116"]=_ETWbcY
+local _ZWFaBc=Instance["\110\101\119"]("\084\101\120\116\076\097\098\101\108")
+_ZWFaBc["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 9094) - 9094),-((-6514) + 6590),((0 + 4654) - 4654),(8535 + (-8511)))
+_ZWFaBc["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((-826) + 890),(2 * 12))
+_ZWFaBc["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=((1 + 3242) - 3242)
+_ZWFaBc["\084\101\120\116"]="\073\110\105\116\105\097\108\105\122\105\110\103\046\046\046"
+_ZWFaBc["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-1440) + 1638),(3 * 85),((220 + 465) - 465))
+_ZWFaBc["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\083\101\109\105\098\111\108\100"]
+_ZWFaBc["\084\101\120\116\083\105\122\101"]=((11 + 3894) - 3894)
+local _NZvEUL = (4492 - 234)
+_ZWFaBc["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]=Enum["\084\101\120\116\088\065\108\105\103\110\109\101\110\116"]["\076\101\102\116"]
+local _atrWtn = (9076 - 5822) * 5
+local _wceSqP = (122 + 115) * 4
+_ZWFaBc["\084\101\120\116\084\114\117\110\099\097\116\101"]=Enum["\084\101\120\116\084\114\117\110\099\097\116\101"]["\065\116\069\110\100"]
+_ZWFaBc["\090\073\110\100\101\120"]=((7 + 5233) - 5233)
+_ZWFaBc["\080\097\114\101\110\116"]=_ETWbcY
+local _fACPaV="\073\110\105\116\105\097\108\105\122\105\110\103\046\046\046"
+_aQlGkb[104302]=function(_etYLIz)local _ioeilO=444580
+while _ioeilO~=0 do
+if _ioeilO==896591 then
+if (3 * 3) == 10 then for _qMegOb = 1, 4 do local _oHiidW = _qMegOb * 3652 end end
+_ioeilO=136383
+elseif _ioeilO==483330 then
+local _JwQOoN = false
+_ioeilO=0
+elseif _ioeilO==583434 then
+local _hfDJtX = (60 - 1371)
+_ioeilO=949183
+elseif _ioeilO==408728 then
+if (1 == 2) then local _DukEcE = (377 + 5744); local _gBiPaT = _DukEcE * 2 end
+_ioeilO=304190
+elseif _ioeilO==383513 then
+_ZWFaBc["\084\101\120\116"]=_etYLIz
+_ioeilO=483330
+elseif _ioeilO==304190 then
+local _ApRBLs = (2698 + 146) * 1
+_ioeilO=112998
+elseif _ioeilO==587681 then
+if ("x" == "y") then local _WNECbu = (9793 + 1213); local _zyMOOi = _WNECbu * 2 end
+_ioeilO=690616
+elseif _ioeilO==444580 then
+local _AKMtoM = (4488 - 1621)
+_ioeilO=47154
+elseif _ioeilO==852378 then
+local _QWdNwn = true
+_ioeilO=408728
+elseif _ioeilO==136383 then
+local _ykhZve = (5948 - 5643)
+_ioeilO=383513
+elseif _ioeilO==836602 then
+local _jmOrKA = (181 - 9659) * 7
+_ioeilO=965429
+elseif _ioeilO==221772 then
+local _aAaAGs = (8147 * 3212)
+_ioeilO=506250
+elseif _ioeilO==341296 then
+if (10 % 3) == 0 then local _yMepfz = true; if _yMepfz then local _xkxCYk = 993 end end
+_ioeilO=221772
+elseif _ioeilO==214382 then
+local _PRUOrB = (5730 + 4677) * 3
+_ioeilO=94085
+elseif _ioeilO==965429 then
+if (1 == 2) then for _pJIehJ = 1, 2 do local _mVeWaN = _pJIehJ * 3658 end end
+_ioeilO=140147
+elseif _ioeilO==893685 then
+if (10 % 3) == 0 then local _tjrsBQ = true; if _tjrsBQ then local _uNRZxZ = 7731 end end
+_ioeilO=817408
+elseif _ioeilO==383848 then
+_fACPaV=_etYLIz
+_ioeilO=852378
+elseif _ioeilO==817408 then
+local _sJiclU = (398 + 6010)
+_ioeilO=836602
+elseif _ioeilO==690616 then
+local _rdnCAP = (2955 + 4830) * 8
+_ioeilO=923375
+elseif _ioeilO==923375 then
+local _TCCXwB = (8514 * 518) * 3
+_ioeilO=896591
+elseif _ioeilO==115182 then
+local _EYoLdJ = (5082 * 7682) * 1
+_ioeilO=893685
+elseif _ioeilO==704346 then
+local _esTCCP = true
+_ioeilO=895347
+elseif _ioeilO==94085 then
+local _JvWCIO = (3007 + 8424)
+_ioeilO=895963
+elseif _ioeilO==112998 then
+local _bHsxAp = (6427 - 6402) * 9
+_ioeilO=214382
+elseif _ioeilO==895347 then
+local _Fbxuva = (8696 + 9294)
+_ioeilO=583434
+elseif _ioeilO==655177 then
+local _JgziZF = (8015 - 4088)
+_ioeilO=295584
+elseif _ioeilO==910110 then
+local _Soyrkf = (100 * 7797) * 8
+_ioeilO=587681
+elseif _ioeilO==368589 then
+if type(1) == "string" then local _JhiOKC = (690 + 1482); local _HQOhPj = _JhiOKC * 2 end
+_ioeilO=704346
+elseif _ioeilO==140147 then
+if _etYLIz==_fACPaV then return end
+_ioeilO=368589
+elseif _ioeilO==895963 then
+local _Koognm = true
+_ioeilO=910110
+elseif _ioeilO==949183 then
+local _LOClVS = false
+_ioeilO=341296
+elseif _ioeilO==295584 then
+local _yhrdkh = (5489 + 7501) * 9
+_ioeilO=15945
+elseif _ioeilO==506250 then
+if (3 * 3) == 10 then local _BjYzgk = false; if _BjYzgk then local _hlQhOr = 915 end end
+_ioeilO=383848
+elseif _ioeilO==47154 then
+local _GBRnJY = true
+_ioeilO=655177
+elseif _ioeilO==15945 then
+local _vzVgKw = (795 + 717) * 6
+_ioeilO=115182
+end
+end
+end
+local _swqphN=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110")
+_swqphN["\078\097\109\101"]="\082\101\111\112\101\110\066\117\116\116\111\110"
+_swqphN["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 73),(2 * 17))
+_swqphN["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"]((2 * 0),((-2905) + 2929),0.12,(2 * 0))
+_swqphN["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((172 + 225) - 225),((24 + 6868) - 6868),(2 * 19))
+_swqphN["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(506 + (-506))
+_swqphN["\084\101\120\116"]="\042\032\080\114\111\106\101\099\116\032\052\050\032\088\109\097\115\032\042"
+if type(1) == "string" then local _EtOyzo = false; if _EtOyzo then local _EbVKfJ = 1320 end end
+_swqphN["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((7598 + (-7343)),((-3586) + 3826),((180 + 2820) - 2820))
+_swqphN["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+_swqphN["\084\101\120\116\083\105\122\101"]=((-5287) + 5299)
+_swqphN["\086\105\115\105\098\108\101"]=false
+_swqphN["\080\097\114\101\110\116"]=_NsqznS
+local _PiscXO=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_PiscXO["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),(2 * 5))
+_PiscXO["\080\097\114\101\110\116"]=_swqphN
+local _QzpqMw=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_QzpqMw["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((255 + 8585) - 8585),(1334 + (-1116)),(2 * 54))
+local _xRZSoP = (9611 - 255)
+_QzpqMw["\084\104\105\099\107\110\101\115\115"]=(2 * 1)
+_QzpqMw["\080\097\114\101\110\116"]=_swqphN
+local _AhUYQp=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110")
+_AhUYQp["\078\097\109\101"]="\077\105\110\105\109\105\122\101\066\117\116\116\111\110"
+_AhUYQp["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](((28 + 889) - 889),((26 + 6596) - 6596))
+_AhUYQp["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 2156) - 2156),-(2 * 34),(2 * 0),(1852 + (-1844)))
+_AhUYQp["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 14),((118 + 3541) - 3541),((68 + 6456) - 6456))
+_AhUYQp["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(1609 + (-1609))
+local _OYjzKz = (9378 * 3244)
+_AhUYQp["\084\101\120\116"]="\045"
+_AhUYQp["\084\101\120\116\067\111\108\111\114\051"]=Color3["\110\101\119"]((2230 + (-2229)),(7793 + (-7792)),((-6476) + 6477))
+_AhUYQp["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+_AhUYQp["\084\101\120\116\083\105\122\101"]=(9465 + (-9445))
+_AhUYQp["\090\073\110\100\101\120"]=((8 + 6951) - 6951)
+_AhUYQp["\080\097\114\101\110\116"]=_pVSWcL
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_AhUYQp)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),(7 * 1))
+local _obUCuf=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_AhUYQp)
+_obUCuf["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"](((255 + 7082) - 7082),((224 + 3792) - 3792),((130 + 3321) - 3321))
+_obUCuf["\084\104\105\099\107\110\101\115\115"]=((1 + 4269) - 4269)
+local _msDmBB=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110")
+_msDmBB["\078\097\109\101"]="\067\108\111\115\101\066\117\116\116\111\110"
+_msDmBB["\083\105\122\101"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 14),(2 * 13))
+_msDmBB["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"](((1 + 6182) - 6182),-(5 * 7),((0 + 6982) - 6982),((-6918) + 6926))
+_msDmBB["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((96 + 3365) - 3365),((18 + 9810) - 9810),((-4217) + 4245))
+_msDmBB["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_msDmBB["\084\101\120\116"]="\088"
+_msDmBB["\084\101\120\116\067\111\108\111\114\051"]=Color3["\110\101\119"](((1 + 1338) - 1338),(2089 + (-2088)),(625 + (-624)))
+_msDmBB["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\108\097\099\107"]
+local _PyPuDd = (3184 * 1110) * 6
+_msDmBB["\084\101\120\116\083\105\122\101"]=(3 * 5)
+local _nZAWyW = false
+_msDmBB["\090\073\110\100\101\120"]=(2 * 4)
+_msDmBB["\080\097\114\101\110\116"]=_pVSWcL
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_msDmBB)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),((7 + 1950) - 1950))
+local _YtUpbw=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101",_msDmBB)
+_YtUpbw["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((366 + (-111)),((224 + 5811) - 5811),(2 * 65))
+_YtUpbw["\084\104\105\099\107\110\101\115\115"]=((1 + 8742) - 8742)
+_aQlGkb[861682](_msDmBB["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _qLLPGN=62188
+while _qLLPGN~=0 do
+if _qLLPGN==317508 then
+local _xzRDIT = (7655 - 9589) * 6
+_qLLPGN=908626
+elseif _qLLPGN==960050 then
+local _xsJjwF = (9575 * 5238)
+_qLLPGN=204657
+elseif _qLLPGN==204657 then
+if false then local _XmuYRb = true; if _XmuYRb then local _EPMATG = 3559 end end
+_qLLPGN=317508
+elseif _qLLPGN==670369 then
+local _lFexyz = (1911 * 4789) * 8
+_qLLPGN=15108
+elseif _qLLPGN==62188 then
+local _lAzlMz = false
+_qLLPGN=557739
+elseif _qLLPGN==681540 then
+local _YADACb = (3695 * 826)
+_qLLPGN=83325
+elseif _qLLPGN==141570 then
+if (3 * 3) == 10 then for _vUhJDI = 1, 4 do local _lhSwqM = _vUhJDI * 1435 end end
+_qLLPGN=765404
+elseif _qLLPGN==211660 then
+if ("x" == "y") then local _jClMqS = (7868 + 8359); local _XLtNeh = _jClMqS * 2 end
+_qLLPGN=804520
+elseif _qLLPGN==7062 then
+local _MMyFqL = false
+_qLLPGN=431402
+elseif _qLLPGN==15108 then
+local _FjosZM = false
+_qLLPGN=960050
+elseif _qLLPGN==872288 then
+local _gReiFN = false
+_qLLPGN=125262
+elseif _qLLPGN==125262 then
+_swqphN["\086\105\115\105\098\108\101"]=true
+_qLLPGN=7062
+elseif _qLLPGN==265822 then
+local _AuEAfm = (7380 - 689) * 9
+_qLLPGN=681540
+elseif _qLLPGN==960205 then
+local _cunkyP = (3502 + 1199) * 2
+_qLLPGN=265822
+elseif _qLLPGN==993696 then
+local _QPEDXG = false
+_qLLPGN=705156
+elseif _qLLPGN==705156 then
+_swqphN["\080\111\115\105\116\105\111\110"]=_RTZQHU["\080\111\115\105\116\105\111\110"]
+_qLLPGN=211660
+elseif _qLLPGN==734209 then
+if (1 == 2) then local _OlAqhy = (1641 + 3488); local _MRMoyq = _OlAqhy * 2 end
+_qLLPGN=563652
+elseif _qLLPGN==83325 then
+if (10 % 3) == 0 then local _eEqKvJ = true; if _eEqKvJ then local _aIAdXt = 1233 end end
+_qLLPGN=756216
+elseif _qLLPGN==886316 then
+local _wodVQI = true
+_qLLPGN=795039
+elseif _qLLPGN==292144 then
+local _nwBpRe = (6062 - 453) * 4
+_qLLPGN=886316
+elseif _qLLPGN==563652 then
+if type(1) == "string" then for _AdRjae = 1, 4 do local _eNiHRY = _AdRjae * 8423 end end
+_qLLPGN=960205
+elseif _qLLPGN==993362 then
+local _zphjRF = (1021 * 3718) * 7
+_qLLPGN=822751
+elseif _qLLPGN==765404 then
+_RTZQHU["\086\105\115\105\098\108\101"]=false
+_qLLPGN=670369
+elseif _qLLPGN==756216 then
+local _BUGaNP = false
+_qLLPGN=993696
+elseif _qLLPGN==804520 then
+local _xRmWqg = true
+_qLLPGN=993362
+elseif _qLLPGN==795039 then
+local _uoqszw = (6315 - 5678)
+_qLLPGN=822990
+elseif _qLLPGN==822990 then
+local _hGtIxr = false
+_qLLPGN=141570
+elseif _qLLPGN==271036 then
+local _fkdjaW = (8441 - 1505)
+_qLLPGN=973845
+elseif _qLLPGN==855678 then
+local _GserxI = false
+_qLLPGN=881581
+elseif _qLLPGN==908626 then
+local _JwJKCt = false
+_qLLPGN=872288
+elseif _qLLPGN==881581 then
+local _hmkwRj = (6990 * 2537) * 5
+_qLLPGN=271036
+elseif _qLLPGN==431402 then
+local _XweXRe = (2987 * 5591)
+_qLLPGN=855678
+elseif _qLLPGN==557739 then
+local _WkhvRE = false
+_qLLPGN=734209
+elseif _qLLPGN==973845 then
+if (1 == 2) then for _CKKOoZ = 1, 3 do local _vSLgIL = _CKKOoZ * 9038 end end
+_qLLPGN=0
+elseif _qLLPGN==822751 then
+if false then local _LEmCax = true; if _LEmCax then local _ujMyeU = 1140 end end
+_qLLPGN=292144
+end
+end
+end))
+_aQlGkb[861682](_swqphN["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _vNmXTV=969649
+while _vNmXTV~=0 do
+if _vNmXTV==600305 then
+local _oZtJUR = (5777 * 5249) * 5
+_vNmXTV=129662
+elseif _vNmXTV==874317 then
+if ("x" == "y") then for _yZNNKq = 1, 3 do local _SQypfC = _yZNNKq * 6536 end end
+_vNmXTV=34657
+elseif _vNmXTV==928929 then
+local _GfJSba = (5357 + 1248) * 2
+_vNmXTV=5629
+elseif _vNmXTV==498639 then
+if false then for _NGfwID = 1, 5 do local _ZPiIqZ = _NGfwID * 5061 end end
+_vNmXTV=301809
+elseif _vNmXTV==450950 then
+local _xorKaG = false
+_vNmXTV=152298
+elseif _vNmXTV==854042 then
+if (10 % 3) == 0 then local _npbujZ = (5356 + 6030); local _medylK = _npbujZ * 2 end
+_vNmXTV=703467
+elseif _vNmXTV==191406 then
+if type(1) == "string" then local _nVpzoG = (7954 + 2512); local _WNyiPm = _nVpzoG * 2 end
+_vNmXTV=598892
+elseif _vNmXTV==443624 then
+local _ZaifIf = (2611 + 1332) * 5
+_vNmXTV=362013
+elseif _vNmXTV==915312 then
+local _KohDpR = (6445 + 8556) * 7
+_vNmXTV=145351
+elseif _vNmXTV==969649 then
+local _UJTxXK = true
+_vNmXTV=450950
+elseif _vNmXTV==362013 then
+local _mUdBBY = true
+_vNmXTV=750225
+elseif _vNmXTV==871981 then
+if (3 * 3) == 10 then local _ICeHyU = (9583 + 9430); local _jxFxDK = _ICeHyU * 2 end
+_vNmXTV=775876
+elseif _vNmXTV==74119 then
+local _kPcmgn = (825 * 441) * 8
+_vNmXTV=930854
+elseif _vNmXTV==145351 then
+local _qxdfYW = true
+_vNmXTV=707143
+elseif _vNmXTV==220925 then
+if (1 == 2) then for _QLlLhL = 1, 2 do local _zCVmtm = _QLlLhL * 5824 end end
+_vNmXTV=447261
+elseif _vNmXTV==34657 then
+local _HwTmiu = (8019 + 8633)
+_vNmXTV=928929
+elseif _vNmXTV==301809 then
+local _ANsVRI = (1951 * 4278)
+_vNmXTV=600305
+elseif _vNmXTV==447261 then
+_RTZQHU["\086\105\115\105\098\108\101"]=true
+_vNmXTV=74119
+elseif _vNmXTV==127023 then
+local _yzjfyz = (5923 * 7622) * 3
+_vNmXTV=95490
+elseif _vNmXTV==657959 then
+local _uJCQOS = (4022 * 3733)
+_vNmXTV=915312
+elseif _vNmXTV==108244 then
+_RTZQHU["\080\111\115\105\116\105\111\110"]=_swqphN["\080\111\115\105\116\105\111\110"]
+_vNmXTV=443624
+elseif _vNmXTV==598892 then
+local _uxzscG = (5918 * 383) * 1
+_vNmXTV=108244
+elseif _vNmXTV==173346 then
+local _aUxSfM = true
+_vNmXTV=671330
+elseif _vNmXTV==750225 then
+local _qsUAhP = true
+_vNmXTV=871981
+elseif _vNmXTV==671330 then
+local _UsjndS = true
+_vNmXTV=220925
+elseif _vNmXTV==703467 then
+if false then local _ntRlta = (7574 + 1870); local _imcHGa = _ntRlta * 2 end
+_vNmXTV=258115
+elseif _vNmXTV==707143 then
+_swqphN["\086\105\115\105\098\108\101"]=false
+_vNmXTV=498639
+elseif _vNmXTV==5629 then
+local _fuBpai = true
+_vNmXTV=0
+elseif _vNmXTV==152298 then
+local _lGYxFz = (8114 * 2112)
+_vNmXTV=191406
+elseif _vNmXTV==169165 then
+local _hCEwYM = (5822 + 2371) * 8
+_vNmXTV=173346
+elseif _vNmXTV==775876 then
+if false then local _puEcmB = false; if _puEcmB then local _tTFkVZ = 7884 end end
+_vNmXTV=169165
+elseif _vNmXTV==930854 then
+local _SVkePU = true
+_vNmXTV=854042
+elseif _vNmXTV==129662 then
+local _NTUvlH = (833 * 9791) * 6
+_vNmXTV=127023
+elseif _vNmXTV==258115 then
+local _mtQLzs = (6107 * 2081) * 3
+_vNmXTV=657959
+elseif _vNmXTV==95490 then
+local _yfQpNl = (5794 - 7284)
+_vNmXTV=874317
+end
+end
+end))
+local _xebzLX=false
+if ("x" == "y") then local _thlHrf = true; if _thlHrf then local _ePRBOp = 3613 end end
+local _GVRyuW=nil
+local _dwMORF=nil
+local _ipgTHV,_rTtoyj=(2 * 0),(2 * 0)
+local _DVjGym=nil
+_aQlGkb[195369]=function()local _zgWmrp=57269
+while _zgWmrp~=0 do
+if _zgWmrp==99035 then
+local _veMFln = (5060 * 7433)
+_zgWmrp=578747
+elseif _zgWmrp==681312 then
+local _fIBNan = (6636 - 4261) * 8
+_zgWmrp=781070
+elseif _zgWmrp==606145 then
+_xebzLX=false
+_zgWmrp=99035
+elseif _zgWmrp==276862 then
+if (3 * 3) == 10 then local _IADrPo = (5036 + 623); local _VzIUlh = _IADrPo * 2 end
+_zgWmrp=52194
+elseif _zgWmrp==870861 then
+local _QSLkuv = false
+_zgWmrp=465688
+elseif _zgWmrp==672717 then
+local _cssjnb = (896 - 833) * 1
+_zgWmrp=851848
+elseif _zgWmrp==642030 then
+_GVRyuW=nil
+_zgWmrp=294810
+elseif _zgWmrp==874787 then
+if (1 == 2) then local _DOEHzg = (5978 + 7239); local _nAdISi = _DOEHzg * 2 end
+_zgWmrp=395164
+elseif _zgWmrp==218443 then
+local _BSnqZE = (7579 * 5830) * 8
+_zgWmrp=433024
+elseif _zgWmrp==52194 then
+local _GaEKrO = (8930 + 1055)
+_zgWmrp=850386
+elseif _zgWmrp==850386 then
+local _Hrlcmv = (7149 * 7194)
+_zgWmrp=606145
+elseif _zgWmrp==800005 then
+local _TypjRC = (4756 + 9619)
+_zgWmrp=714207
+elseif _zgWmrp==720924 then
+local _SoALjZ = true
+_zgWmrp=357930
+elseif _zgWmrp==433024 then
+if (1 == 2) then local _ZxzgcN = false; if _ZxzgcN then local _fqQDWT = 8927 end end
+_zgWmrp=800005
+elseif _zgWmrp==529250 then
+local _MbdWYD = (7992 + 3239)
+_zgWmrp=796115
+elseif _zgWmrp==611979 then
+local _qtvlTd = true
+_zgWmrp=874787
+elseif _zgWmrp==850594 then
+local _tpzrBP = true
+_zgWmrp=140347
+elseif _zgWmrp==525089 then
+local _YBwepq = (4765 + 7318)
+_zgWmrp=365532
+elseif _zgWmrp==873791 then
+if (10 % 3) == 0 then for _CJoBAn = 1, 5 do local _IpMFXS = _CJoBAn * 3470 end end
+_zgWmrp=642030
+elseif _zgWmrp==589282 then
+local _CBIkBt = false
+_zgWmrp=121544
+elseif _zgWmrp==851848 then
+local _KZUOYZ = true
+_zgWmrp=720924
+elseif _zgWmrp==716066 then
+if (3 * 3) == 10 then for _ijvygi = 1, 3 do local _dATTWl = _ijvygi * 2923 end end
+_zgWmrp=0
+elseif _zgWmrp==736653 then
+local _vtsPnZ = (4828 * 4182)
+_zgWmrp=529250
+elseif _zgWmrp==781070 then
+local _aAXEeb = (6546 + 760) * 4
+_zgWmrp=672717
+elseif _zgWmrp==365532 then
+if _DVjGym then
+_DVjGym:Disconnect()
+_DVjGym=nil
+end
+_zgWmrp=218443
+elseif _zgWmrp==395164 then
+local _dLSYti = (9687 * 7069) * 1
+_zgWmrp=716066
+elseif _zgWmrp==121544 then
+local _DxJKco = (7289 * 9095)
+_zgWmrp=525089
+elseif _zgWmrp==465688 then
+local _HaZryi = (465 * 3459)
+_zgWmrp=276862
+elseif _zgWmrp==796115 then
+local _DqkAZC = (9361 * 9438)
+_zgWmrp=870861
+elseif _zgWmrp==357930 then
+local _BiQiVv = (4495 - 6260) * 6
+_zgWmrp=873791
+elseif _zgWmrp==578747 then
+if (3 * 3) == 10 then local _EyzyRD = false; if _EyzyRD then local _xwaDsA = 5811 end end
+_zgWmrp=681312
+elseif _zgWmrp==140347 then
+local _EIGVrC = (4733 + 1047) * 6
+_zgWmrp=611979
+elseif _zgWmrp==714207 then
+if (3 * 3) == 10 then for _dLsQYd = 1, 3 do local _LMjBAJ = _dLsQYd * 4732 end end
+_zgWmrp=850594
+elseif _zgWmrp==294810 then
+local _sICRYl = true
+_zgWmrp=589282
+elseif _zgWmrp==57269 then
+if type(1) == "string" then for _ISgHok = 1, 4 do local _BfNAdn = _ISgHok * 2896 end end
+_zgWmrp=736653
+end
+end
+end
+_aQlGkb[365261]=function(_tAKEZn)local _PMdGZC=726445
+while _PMdGZC~=0 do
+if _PMdGZC==615380 then
+local _KkcXEy = (9361 - 7832)
+_PMdGZC=533881
+elseif _PMdGZC==76171 then
+if (1 == 2) then for _BLISvL = 1, 3 do local _unENUD = _BLISvL * 9276 end end
+_PMdGZC=684210
+elseif _PMdGZC==973194 then
+local _ITWdEW = true
+_PMdGZC=0
+elseif _PMdGZC==16350 then
+local _jAlgKU = (9100 * 8516)
+_PMdGZC=424424
+elseif _PMdGZC==424424 then
+if _tAKEZn==_GVRyuW
+or _tAKEZn["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\077\111\117\115\101\077\111\118\101\109\101\110\116"]then
+
+local _pqjyOj=_tAKEZn["\080\111\115\105\116\105\111\110"]-_dwMORF
+
+local _bztTrV=_NsqznS["\065\098\115\111\108\117\116\101\083\105\122\101"]
+local _fMUvAc=_RTZQHU["\065\098\115\111\108\117\116\101\083\105\122\101"]
+
+local _VkXRpc=math["\099\108\097\109\112"](_ipgTHV+_pqjyOj["\088"],((0 + 3735) - 3735),math["\109\097\120"](((-1386) + 1386),_bztTrV["\088"]-_fMUvAc["\088"]))
+local _KOJBcZ=math["\099\108\097\109\112"](_rTtoyj+_pqjyOj["\089"],((0 + 4636) - 4636),math["\109\097\120"]((2 * 0),_bztTrV["\089"]-(5678 + (-5604))))
+
+_RTZQHU["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"](_VkXRpc,_KOJBcZ)
+end
+_PMdGZC=173328
+elseif _PMdGZC==530055 then
+local _AvzEEN = true
+_PMdGZC=489643
+elseif _PMdGZC==11380 then
+if false then local _bPZMiC = (3324 + 9608); local _qHQpwl = _bPZMiC * 2 end
+_PMdGZC=154113
+elseif _PMdGZC==78590 then
+if false then local _IYTsUE = (6836 + 1450); local _sFkjJL = _IYTsUE * 2 end
+_PMdGZC=990741
+elseif _PMdGZC==489643 then
+local _PgYNbk = (7308 - 5269)
+_PMdGZC=748580
+elseif _PMdGZC==242227 then
+local _wqKDJk = (7695 - 957)
+_PMdGZC=257780
+elseif _PMdGZC==363104 then
+local _yBNKWU = (3598 + 4439)
+_PMdGZC=615380
+elseif _PMdGZC==32224 then
+local _EJyOTt = false
+_PMdGZC=31796
+elseif _PMdGZC==299922 then
+local _wOKsmb = (63 + 6598)
+_PMdGZC=84457
+elseif _PMdGZC==684210 then
+if type(1) == "string" then for _hajxSR = 1, 4 do local _ZwDWMc = _hajxSR * 6573 end end
+_PMdGZC=924843
+elseif _PMdGZC==483966 then
+local _PmfkEs = (2792 * 9100) * 4
+_PMdGZC=48214
+elseif _PMdGZC==748580 then
+if (10 % 3) == 0 then local _YODLnR = (8661 + 3363); local _sJFCmb = _YODLnR * 2 end
+_PMdGZC=670333
+elseif _PMdGZC==134607 then
+local _CUQpmR = (6569 - 8843)
+_PMdGZC=364104
+elseif _PMdGZC==726445 then
+if (10 % 3) == 0 then for _YHIAwY = 1, 3 do local _YxQfId = _YHIAwY * 1530 end end
+_PMdGZC=32224
+elseif _PMdGZC==724207 then
+local _qYnrkx = (2232 * 3224)
+_PMdGZC=242227
+elseif _PMdGZC==61492 then
+if (10 % 3) == 0 then for _OLRwbF = 1, 2 do local _hYncYU = _OLRwbF * 830 end end
+_PMdGZC=299922
+elseif _PMdGZC==257780 then
+local _hqEKvu = (3185 + 3044) * 1
+_PMdGZC=78590
+elseif _PMdGZC==173328 then
+if (1 == 2) then for _sUgjqn = 1, 3 do local _hNZhqW = _sUgjqn * 8932 end end
+_PMdGZC=483966
+elseif _PMdGZC==518437 then
+local _XpQwnb = (8832 * 2508) * 5
+_PMdGZC=530055
+elseif _PMdGZC==469184 then
+if not _xebzLX then return end
+_PMdGZC=518437
+elseif _PMdGZC==154113 then
+local _CeXLiC = false
+_PMdGZC=16350
+elseif _PMdGZC==48214 then
+local _gRYkAT = (7386 + 2535) * 9
+_PMdGZC=873342
+elseif _PMdGZC==533881 then
+local _ozTASN = false
+_PMdGZC=11380
+elseif _PMdGZC==990741 then
+local _KsgqFp = (4124 - 6939)
+_PMdGZC=469184
+elseif _PMdGZC==84457 then
+local _ikEiHH = (4000 + 5186)
+_PMdGZC=134607
+elseif _PMdGZC==873342 then
+local _RqkszV = true
+_PMdGZC=61492
+elseif _PMdGZC==364104 then
+local _AZavaL = (8206 + 9261) * 3
+_PMdGZC=973194
+elseif _PMdGZC==670333 then
+local _TwHOcD = (2217 - 1412)
+_PMdGZC=76171
+elseif _PMdGZC==31796 then
+local _vCmuWn = (5333 + 6805)
+_PMdGZC=724207
+elseif _PMdGZC==924843 then
+local _fCWhOf = true
+_PMdGZC=363104
+end
+end
+end
+_aQlGkb[861682](_pVSWcL["\073\110\112\117\116\066\101\103\097\110"]:Connect(function(_LSzjaa)local _aEAtBP=617181
+while _aEAtBP~=0 do
+if _aEAtBP==597894 then
+local _TedWdp = true
+_aEAtBP=895696
+elseif _aEAtBP==580839 then
+if (1 == 2) then local _KvgpwV = false; if _KvgpwV then local _JGeHlG = 3151 end end
+_aEAtBP=872433
+elseif _aEAtBP==872433 then
+local _fWLUet = true
+_aEAtBP=415657
+elseif _aEAtBP==702200 then
+local _NdlhSy = (3489 - 7833) * 2
+_aEAtBP=98529
+elseif _aEAtBP==107452 then
+local _PKMrKZ = (1087 * 5534)
+_aEAtBP=710724
+elseif _aEAtBP==35355 then
+local _wlzBzM = true
+_aEAtBP=475146
+elseif _aEAtBP==262448 then
+local _enoHyB = (2479 * 2222)
+_aEAtBP=449856
+elseif _aEAtBP==874858 then
+local _ZPbxft = (7734 + 3207) * 4
+_aEAtBP=262448
+elseif _aEAtBP==477075 then
+if ("x" == "y") then local _xIbHdu = (3184 + 6060); local _azDCtA = _xIbHdu * 2 end
+_aEAtBP=35355
+elseif _aEAtBP==98529 then
+if _LSzjaa["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\077\111\117\115\101\066\117\116\116\111\110\049"]
+or _LSzjaa["\085\115\101\114\073\110\112\117\116\084\121\112\101"]==Enum["\085\115\101\114\073\110\112\117\116\084\121\112\101"]["\084\111\117\099\104"]then
+
+_aQlGkb[195369]()
+
+_xebzLX=true
+_GVRyuW=_LSzjaa
+_dwMORF=_LSzjaa["\080\111\115\105\116\105\111\110"]
+
+local _WuffLi=_RTZQHU["\065\098\115\111\108\117\116\101\080\111\115\105\116\105\111\110"]-_NsqznS["\065\098\115\111\108\117\116\101\080\111\115\105\116\105\111\110"]
+_ipgTHV,_rTtoyj=_WuffLi["\088"],_WuffLi["\089"]
+
+_DVjGym=_Tzcasy["\073\110\112\117\116\067\104\097\110\103\101\100"]:Connect(_aQlGkb[365261])
+
+local _DFrEUU
+_DFrEUU=_LSzjaa["\067\104\097\110\103\101\100"]:Connect(function()
+if _LSzjaa["\085\115\101\114\073\110\112\117\116\083\116\097\116\101"]==Enum["\085\115\101\114\073\110\112\117\116\083\116\097\116\101"]["\069\110\100"]then
+_DFrEUU:Disconnect()
+
+if _GVRyuW==_LSzjaa then
+_aQlGkb[195369]()
+end
+end
+end)
+end
+_aEAtBP=598478
+elseif _aEAtBP==76866 then
+local _KRNBWC = (5829 + 4411)
+_aEAtBP=580839
+elseif _aEAtBP==713363 then
+local _EYyyhe = (785 + 6481)
+_aEAtBP=97372
+elseif _aEAtBP==57198 then
+local _cwNSjw = (4140 * 4387)
+_aEAtBP=597894
+elseif _aEAtBP==108929 then
+local _bhnCDn = false
+_aEAtBP=860829
+elseif _aEAtBP==265461 then
+local _KXfjIq = true
+_aEAtBP=57198
+elseif _aEAtBP==97372 then
+if type(1) == "string" then for _LIaBDu = 1, 2 do local _ZiQKCh = _LIaBDu * 8143 end end
+_aEAtBP=389518
+elseif _aEAtBP==710724 then
+local _vXLeKI = (406 + 1223)
+_aEAtBP=265461
+elseif _aEAtBP==146671 then
+local _cLNRQM = false
+_aEAtBP=0
+elseif _aEAtBP==978250 then
+local _yleNbP = (4115 - 162) * 2
+_aEAtBP=12364
+elseif _aEAtBP==617181 then
+local _DycrRh = (7196 - 425)
+_aEAtBP=76866
+elseif _aEAtBP==851709 then
+if (3 * 3) == 10 then local _clltyK = true; if _clltyK then local _Xjakcf = 4077 end end
+_aEAtBP=713363
+elseif _aEAtBP==998060 then
+local _lrRcgW = (173 + 6148) * 5
+_aEAtBP=712880
+elseif _aEAtBP==449856 then
+local _BCErdR = true
+_aEAtBP=851709
+elseif _aEAtBP==475146 then
+if ("x" == "y") then local _ItFEIC = (3978 + 1664); local _Yumzbe = _ItFEIC * 2 end
+_aEAtBP=107452
+elseif _aEAtBP==12364 then
+local _Exdewn = (2691 + 6662) * 2
+_aEAtBP=273471
+elseif _aEAtBP==712880 then
+if ("x" == "y") then for _jQYeUB = 1, 3 do local _KeANLL = _jQYeUB * 6710 end end
+_aEAtBP=108929
+elseif _aEAtBP==415657 then
+local _SFPJii = (9623 + 4057) * 4
+_aEAtBP=998060
+elseif _aEAtBP==273471 then
+local _iOIBNn = (825 + 5602)
+_aEAtBP=146671
+elseif _aEAtBP==598478 then
+if type(1) == "string" then local _fnCrsL = true; if _fnCrsL then local _mVwruJ = 414 end end
+_aEAtBP=874858
+elseif _aEAtBP==389518 then
+local _hkOMRz = (5048 * 3497)
+_aEAtBP=29079
+elseif _aEAtBP==860829 then
+local _wvsRdK = (4550 * 6838)
+_aEAtBP=477075
+elseif _aEAtBP==895696 then
+if (1 == 2) then local _xvuqRP = (6414 + 1950); local _uGtRrs = _xvuqRP * 2 end
+_aEAtBP=702200
+elseif _aEAtBP==29079 then
+local _rNJOPV = (5649 - 3504) * 8
+_aEAtBP=978250
+end
+end
+end))
+local _nLzFdM=Instance["\110\101\119"]("\070\114\097\109\101")
+_nLzFdM["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 4463) - 4463),-((-5154) + 5178),((1 + 6923) - 6923),-((184 + 8487) - 8487))
+_nLzFdM["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((2 * 6),((172 + 8729) - 8729))
+_nLzFdM["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=(1027 + (-1026))
+_nLzFdM["\090\073\110\100\101\120"]=((-5152) + 5156)
+_nLzFdM["\080\097\114\101\110\116"]=_sezPob
+local _FWSSsK=Instance["\110\101\119"]("\085\073\076\105\115\116\076\097\121\111\117\116")
+_FWSSsK["\080\097\100\100\105\110\103"]=UDim["\110\101\119"](((0 + 8293) - 8293),(2443 + (-2437)))
+_FWSSsK["\083\111\114\116\079\114\100\101\114"]=Enum["\083\111\114\116\079\114\100\101\114"]["\076\097\121\111\117\116\079\114\100\101\114"]
+_FWSSsK["\080\097\114\101\110\116"]=_nLzFdM
+local _rmDHqV=Instance["\110\101\119"]("\070\114\097\109\101")
+_rmDHqV["\078\097\109\101"]="\066\111\116\116\111\109\083\110\111\119"
+_rmDHqV["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 5811) - 5811),(2205 + (-2189)),((0 + 7301) - 7301),((-9696) + 9710))
+_rmDHqV["\080\111\115\105\116\105\111\110"]=UDim2["\110\101\119"]((5459 + (-5459)),-((8 + 417) - 417),((1 + 3743) - 3743),-(2 * 4))
+_rmDHqV["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 123),((252 + 2007) - 2007),(3 * 85))
+_rmDHqV["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.05
+_rmDHqV["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(4621 + (-4621))
+_rmDHqV["\090\073\110\100\101\120"]=(2 * 4)
+_rmDHqV["\080\097\114\101\110\116"]=_sezPob
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_rmDHqV)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-9536) + 9537),((-1609) + 1609))
+_aQlGkb[325789]=function(_wVATtl)local _wnVtLB=510102
+while _wnVtLB~=0 do
+if _wnVtLB==739956 then
+local _YEEgSv = (4244 + 6071) * 3
+_wnVtLB=187655
+elseif _wnVtLB==477034 then
+local _uIsptc = (6274 - 4194) * 8
+_wnVtLB=394951
+elseif _wnVtLB==871509 then
+_TZSUCB:Play()
+_wnVtLB=351487
+elseif _wnVtLB==510102 then
+if (1 == 2) then for _ahZFqR = 1, 3 do local _GiFyTu = _ahZFqR * 9833 end end
+_wnVtLB=465879
+elseif _wnVtLB==89870 then
+if (1 == 2) then for _bYKqRB = 1, 3 do local _RFifnx = _bYKqRB * 5992 end end
+_wnVtLB=477034
+elseif _wnVtLB==351487 then
+local _vccZlX = true
+_wnVtLB=0
+elseif _wnVtLB==146965 then
+_nLzFdM["\086\105\115\105\098\108\101"]=not _wVATtl
+_wnVtLB=742140
+elseif _wnVtLB==741815 then
+local _HBUGtg = (3675 * 203) * 2
+_wnVtLB=855069
+elseif _wnVtLB==974062 then
+local _ULGkKW = (4096 - 6589) * 2
+_wnVtLB=120462
+elseif _wnVtLB==367405 then
+_oSPNGN["\086\105\115\105\098\108\101"]=not _wVATtl
+_wnVtLB=322806
+elseif _wnVtLB==692787 then
+_ETWbcY["\086\105\115\105\098\108\101"]=not _wVATtl
+_wnVtLB=837430
+elseif _wnVtLB==140262 then
+local _IGqGcy = (4638 + 4814) * 7
+_wnVtLB=936388
+elseif _wnVtLB==651593 then
+local _ZNJHcO = (7197 + 940)
+_wnVtLB=636959
+elseif _wnVtLB==837430 then
+local _LYyVDz = (9179 - 9610) * 7
+_wnVtLB=146965
+elseif _wnVtLB==742140 then
+local _clUDCf = true
+_wnVtLB=251863
+elseif _wnVtLB==73701 then
+if (1 == 2) then local _bJBlxR = true; if _bJBlxR then local _bWpRef = 5622 end end
+_wnVtLB=651593
+elseif _wnVtLB==51379 then
+local _ahstwc = (3177 + 162) * 8
+_wnVtLB=124300
+elseif _wnVtLB==158289 then
+if ("x" == "y") then local _aVUIGo = true; if _aVUIGo then local _ktjMAf = 810 end end
+_wnVtLB=454014
+elseif _wnVtLB==898823 then
+_AhUYQp["\084\101\120\116"]=_wVATtl and"\043"or"\045"
+_wnVtLB=264557
+elseif _wnVtLB==936388 then
+local _gsXBIZ = false
+_wnVtLB=518599
+elseif _wnVtLB==322806 then
+local _xlHQxe = true
+_wnVtLB=51379
+elseif _wnVtLB==441839 then
+local _ZQtEqk = false
+_wnVtLB=89870
+elseif _wnVtLB==518599 then
+_TZSUCB=_zKvNSL:Create(
+_RTZQHU,
+TweenInfo["\110\101\119"](0.18,Enum["\069\097\115\105\110\103\083\116\121\108\101"]["\081\117\097\100"],Enum["\069\097\115\105\110\103\068\105\114\101\099\116\105\111\110"]["\079\117\116"]),
+{["\083\105\122\101"]=_wVATtl and _AfwphC or _sHDeNU}
+)
+_wnVtLB=974062
+elseif _wnVtLB==465879 then
+_dgYDwT=_wVATtl
+_wnVtLB=228255
+elseif _wnVtLB==29041 then
+if type(1) == "string" then local _CNsKDN = (5971 + 7395); local _MjPzuA = _CNsKDN * 2 end
+_wnVtLB=374455
+elseif _wnVtLB==374455 then
+local _QkdMap = true
+_wnVtLB=741815
+elseif _wnVtLB==636959 then
+local _jbMYdH = true
+_wnVtLB=692787
+elseif _wnVtLB==264557 then
+if (1 == 2) then for _ZwmQhK = 1, 2 do local _yJHVxQ = _ZwmQhK * 4603 end end
+_wnVtLB=318846
+elseif _wnVtLB==369394 then
+if (1 == 2) then for _SzdfBi = 1, 2 do local _ueNAvD = _SzdfBi * 9946 end end
+_wnVtLB=140262
+elseif _wnVtLB==228255 then
+local _Bytupk = true
+_wnVtLB=898823
+elseif _wnVtLB==855069 then
+_hEaPGM["\086\105\115\105\098\108\101"]=not _wVATtl
+_wnVtLB=322824
+elseif _wnVtLB==193601 then
+if _TZSUCB then
+_TZSUCB:Cancel()
+end
+_wnVtLB=29041
+elseif _wnVtLB==183985 then
+local _ORpcIF = false
+_wnVtLB=39313
+elseif _wnVtLB==454014 then
+_rmDHqV["\086\105\115\105\098\108\101"]=not _wVATtl
+_wnVtLB=369394
+elseif _wnVtLB==322824 then
+local _kBWGyL = (4247 + 8242)
+_wnVtLB=73701
+elseif _wnVtLB==39313 then
+local _hMCdNt = (7738 * 6379) * 1
+_wnVtLB=739956
+elseif _wnVtLB==251863 then
+local _zVPEOb = (7367 * 6429) * 9
+_wnVtLB=367405
+elseif _wnVtLB==120462 then
+local _rBdTKb = (9863 - 9075)
+_wnVtLB=183985
+elseif _wnVtLB==187655 then
+if type(1) == "string" then for _WhYFid = 1, 2 do local _MsCGMn = _WhYFid * 9980 end end
+_wnVtLB=441839
+elseif _wnVtLB==318846 then
+local _Jgcdky = true
+_wnVtLB=193601
+elseif _wnVtLB==394951 then
+local _uNxOOl = (8808 * 377)
+_wnVtLB=871509
+elseif _wnVtLB==124300 then
+local _tqcJtD = false
+_wnVtLB=158289
+end
+end
+end
+_aQlGkb[861682](_AhUYQp["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(function()local _BCBbwZ=930077
+while _BCBbwZ~=0 do
+if _BCBbwZ==22513 then
+local _GOIQVK = (6858 - 2704)
+_BCBbwZ=156973
+elseif _BCBbwZ==178036 then
+local _YsSjKU = false
+_BCBbwZ=451949
+elseif _BCBbwZ==171666 then
+local _mUYpRd = (6959 * 8281) * 7
+_BCBbwZ=109541
+elseif _BCBbwZ==140651 then
+_aQlGkb[325789](not _dgYDwT)
+_BCBbwZ=661650
+elseif _BCBbwZ==661650 then
+if (1 == 2) then local _KAEOqK = true; if _KAEOqK then local _VhQKqQ = 676 end end
+_BCBbwZ=171666
+elseif _BCBbwZ==867750 then
+if (1 == 2) then for _ouAhSl = 1, 3 do local _FTLPLW = _ouAhSl * 443 end end
+_BCBbwZ=0
+elseif _BCBbwZ==281029 then
+if (10 % 3) == 0 then local _ZhaMRw = (4978 + 1398); local _KmWxiJ = _ZhaMRw * 2 end
+_BCBbwZ=178036
+elseif _BCBbwZ==830090 then
+if (1 == 2) then local _bJREYB = (1128 + 7452); local _XXzhoU = _bJREYB * 2 end
+_BCBbwZ=290838
+elseif _BCBbwZ==458724 then
+local _uEiLiW = (5870 + 4013)
+_BCBbwZ=992956
+elseif _BCBbwZ==862486 then
+local _vfrKTC = (7631 - 1802) * 2
+_BCBbwZ=290019
+elseif _BCBbwZ==783645 then
+local _YtldQG = (4654 * 2002)
+_BCBbwZ=546644
+elseif _BCBbwZ==156973 then
+local _HPiKZq = (7643 * 5863)
+_BCBbwZ=877895
+elseif _BCBbwZ==930077 then
+local _QovxST = false
+_BCBbwZ=830090
+elseif _BCBbwZ==562130 then
+local _DhgxLU = (8 * 7469)
+_BCBbwZ=562812
+elseif _BCBbwZ==546644 then
+local _oYoMvb = (4951 - 1848)
+_BCBbwZ=114664
+elseif _BCBbwZ==992956 then
+if false then for _wAzNtW = 1, 5 do local _LrcwtE = _wAzNtW * 128 end end
+_BCBbwZ=87135
+elseif _BCBbwZ==290019 then
+local _bDnmEt = (1913 - 6586) * 2
+_BCBbwZ=519027
+elseif _BCBbwZ==981680 then
+local _QnvaeA = (3793 * 7019) * 7
+_BCBbwZ=281029
+elseif _BCBbwZ==23355 then
+if (10 % 3) == 0 then local _Kcgmfg = (1568 + 1263); local _OcpRiW = _Kcgmfg * 2 end
+_BCBbwZ=862486
+elseif _BCBbwZ==114664 then
+local _nQPjTD = true
+_BCBbwZ=88160
+elseif _BCBbwZ==354144 then
+local _TnGWyH = true
+_BCBbwZ=981680
+elseif _BCBbwZ==877895 then
+if ("x" == "y") then for _Rizhfu = 1, 5 do local _tmOhsT = _Rizhfu * 249 end end
+_BCBbwZ=562130
+elseif _BCBbwZ==562812 then
+local _vRTooW = false
+_BCBbwZ=23355
+elseif _BCBbwZ==519027 then
+local _UgzxxM = (8167 - 9638) * 8
+_BCBbwZ=867750
+elseif _BCBbwZ==109541 then
+local _JwpvIe = true
+_BCBbwZ=354144
+elseif _BCBbwZ==290838 then
+local _UrvcYy = true
+_BCBbwZ=458724
+elseif _BCBbwZ==917270 then
+local _dKXhzZ = true
+_BCBbwZ=997065
+elseif _BCBbwZ==88160 then
+local _qYPZjE = false
+_BCBbwZ=917270
+elseif _BCBbwZ==87135 then
+local _lFgsQg = (6417 * 7869)
+_BCBbwZ=783645
+elseif _BCBbwZ==997065 then
+local _oHGTDI = (8681 - 6853) * 4
+_BCBbwZ=140651
+elseif _BCBbwZ==338413 then
+local _DkoZFq = (6315 - 3412) * 9
+_BCBbwZ=22513
+elseif _BCBbwZ==287064 then
+local _VseeSi = true
+_BCBbwZ=338413
+elseif _BCBbwZ==451949 then
+if (3 * 3) == 10 then for _CBlQOV = 1, 4 do local _NhxEeG = _CBlQOV * 5597 end end
+_BCBbwZ=287064
+end
+end
+end))
+_aQlGkb[746165]=function(_ydiGyl,_EnvwgC,_LVBRgY)local _Bieaqv,_Zxubdq,_fVJfiD,_Tfijls,_VGDLKZ
+local _RHOuEk=416909
+while _RHOuEk~=0 do
+if _RHOuEk==523697 then
+_fVJfiD=Instance["\110\101\119"]("\085\073\071\114\097\100\105\101\110\116")
+_RHOuEk=874033
+elseif _RHOuEk==155718 then
+local _sgmcqG = (1582 * 6325)
+_RHOuEk=835138
+elseif _RHOuEk==965168 then
+_VGDLKZ["\080\111\115\105\116\105\111\110"]=UDim2["\102\114\111\109\079\102\102\115\101\116"]((4836 + (-4830)),((-4984) + 4985))
+_RHOuEk=721515
+elseif _RHOuEk==379102 then
+_Bieaqv["\084\101\120\116\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((3 * 85),((246 + 8136) - 8136),((218 + 1247) - 1247))
+_RHOuEk=617904
+elseif _RHOuEk==935633 then
+_aQlGkb[861682](_Bieaqv["\077\111\117\115\101\069\110\116\101\114"]:Connect(function()
+_zKvNSL:Create(
+_Tfijls,
+TweenInfo["\110\101\119"](0.12),
+{["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.1,["\084\104\105\099\107\110\101\115\115"]=1.6}
+):Play()
+end))
+_RHOuEk=801424
+elseif _RHOuEk==874033 then
+_fVJfiD["\067\111\108\111\114"]=ColorSequence["\110\101\119"]({
+ColorSequenceKeypoint["\110\101\119"]((7491 + (-7491)),Color3["\102\114\111\109\082\071\066"]((3054 + (-2799)),(3 * 85),(8054 + (-7799)))),
+ColorSequenceKeypoint["\110\101\119"](((1 + 4547) - 4547),Color3["\102\114\111\109\082\071\066"]((5 * 41),((215 + 308) - 308),((210 + 7404) - 7404)))
+})
+_RHOuEk=790761
+elseif _RHOuEk==827914 then
+_Bieaqv["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 238) - 238),((0 + 2988) - 2988),(1548 + (-1548)),((-3472) + 3508))
+_RHOuEk=116295
+elseif _RHOuEk==556010 then
+local _mOhDTK = (5208 - 5713)
+_RHOuEk=935633
+elseif _RHOuEk==184480 then
+_Tfijls["\080\097\114\101\110\116"]=_Bieaqv
+_RHOuEk=323091
+elseif _RHOuEk==970831 then
+_Tfijls["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.5
+_RHOuEk=391999
+elseif _RHOuEk==315216 then
+local _zKvVMe = false
+_RHOuEk=881036
+elseif _RHOuEk==968692 then
+local _YNLCLp = (9775 + 4939)
+_RHOuEk=869790
+elseif _RHOuEk==964205 then
+local _GAwaXT = (5377 * 3275)
+_RHOuEk=13893
+elseif _RHOuEk==391999 then
+_Tfijls["\084\104\105\099\107\110\101\115\115"]=1.2
+_RHOuEk=672282
+elseif _RHOuEk==535682 then
+_Tfijls["\067\111\108\111\114"]=Color3["\102\114\111\109\082\071\066"]((5 * 49),((204 + 8940) - 8940),(980 + (-878)))
+_RHOuEk=970831
+elseif _RHOuEk==801424 then
+local _jURXia = false
+_RHOuEk=23634
+elseif _RHOuEk==979526 then
+_Bieaqv["\090\073\110\100\101\120"]=((-6773) + 6778)
+_RHOuEk=474867
+elseif _RHOuEk==493692 then
+local _GxIoLb = (3455 + 8687)
+_RHOuEk=881152
+elseif _RHOuEk==66897 then
+_Bieaqv["\070\111\110\116"]=Enum["\070\111\110\116"]["\071\111\116\104\097\109\066\111\108\100"]
+_RHOuEk=327170
+elseif _RHOuEk==139651 then
+if type(1) == "string" then local _scWika = true; if _scWika then local _wCaYMT = 6570 end end
+_RHOuEk=29943
+elseif _RHOuEk==997033 then
+local _ATKszx = true
+_RHOuEk=867765
+elseif _RHOuEk==764953 then
+local _lIELgp = (3435 - 4045) * 8
+_RHOuEk=849769
+elseif _RHOuEk==887580 then
+local _HskiKf = (753 + 9430) * 6
+_RHOuEk=139651
+elseif _RHOuEk==698319 then
+return _Bieaqv
+elseif _RHOuEk==834953 then
+local _ojSczF = true
+_RHOuEk=523697
+elseif _RHOuEk==23634 then
+if false then for _QmpDFz = 1, 4 do local _QGQajx = _QmpDFz * 8700 end end
+_RHOuEk=887580
+elseif _RHOuEk==663757 then
+if false then local _uaoofR = false; if _uaoofR then local _MVGQvA = 3105 end end
+_RHOuEk=44037
+elseif _RHOuEk==268688 then
+_Bieaqv["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=((0 + 4296) - 4296)
+_RHOuEk=315216
+elseif _RHOuEk==855863 then
+Instance["\110\101\119"]("\085\073\067\111\114\110\101\114",_VGDLKZ)["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"](((-3582) + 3583),((0 + 1750) - 1750))
+_RHOuEk=556010
+elseif _RHOuEk==156771 then
+if (10 % 3) == 0 then for _MFyQat = 1, 4 do local _uDqnTQ = _MFyQat * 4215 end end
+_RHOuEk=51894
+elseif _RHOuEk==189002 then
+local _qipSfW = (5942 - 1197) * 4
+_RHOuEk=0
+elseif _RHOuEk==790761 then
+_fVJfiD["\082\111\116\097\116\105\111\110"]=((-954) + 1044)
+_RHOuEk=891190
+elseif _RHOuEk==867765 then
+_VGDLKZ["\066\097\099\107\103\114\111\117\110\100\084\114\097\110\115\112\097\114\101\110\099\121"]=0.35
+_RHOuEk=156771
+elseif _RHOuEk==68476 then
+local _axyiUx = true
+_RHOuEk=813325
+elseif _RHOuEk==696146 then
+_Zxubdq["\067\111\114\110\101\114\082\097\100\105\117\115"]=UDim["\110\101\119"]((2 * 0),((-6567) + 6575))
+_RHOuEk=519107
+elseif _RHOuEk==881036 then
+_Bieaqv["\084\101\120\116"]=_ydiGyl
+_RHOuEk=379102
+elseif _RHOuEk==881152 then
+local _QCzdfJ = (6267 + 3909)
+_RHOuEk=442959
+elseif _RHOuEk==327170 then
+local _FYphdi = (6183 * 1942) * 3
+_RHOuEk=143309
+elseif _RHOuEk==672282 then
+local _IXDDAm = (1165 - 3499)
+_RHOuEk=184480
+elseif _RHOuEk==51894 then
+_VGDLKZ["\066\111\114\100\101\114\083\105\122\101\080\105\120\101\108"]=(2 * 0)
+_RHOuEk=493692
+elseif _RHOuEk==103509 then
+_Bieaqv["\084\101\120\116\083\105\122\101"]=((12 + 3189) - 3189)
+_RHOuEk=979526
+elseif _RHOuEk==240513 then
+_VGDLKZ["\083\105\122\101"]=UDim2["\110\101\119"](((1 + 3578) - 3578),-((12 + 2152) - 2152),((0 + 9539) - 9539),((2 + 1666) - 1666))
+_RHOuEk=965168
+elseif _RHOuEk==811683 then
+local _WWjDar = (9304 - 1056) * 3
+_RHOuEk=663757
+elseif _RHOuEk==891190 then
+if ("x" == "y") then local _fgtGJN = true; if _fgtGJN then local _KzKhZQ = 5534 end end
+_RHOuEk=764953
+elseif _RHOuEk==442959 then
+_VGDLKZ["\090\073\110\100\101\120"]=(2 * 3)
+_RHOuEk=968692
+elseif _RHOuEk==29943 then
+local _wpjukm = (9421 + 3795) * 1
+_RHOuEk=699535
+elseif _RHOuEk==143309 then
+local _UnORhN = (8394 + 329)
+_RHOuEk=103509
+elseif _RHOuEk==416909 then
+_Bieaqv=Instance["\110\101\119"]("\084\101\120\116\066\117\116\116\111\110")
+_RHOuEk=827914
+elseif _RHOuEk==709401 then
+local _mVbmQc = true
+_RHOuEk=696146
+elseif _RHOuEk==808921 then
+_Bieaqv["\080\097\114\101\110\116"]=_nLzFdM
+_RHOuEk=450199
+elseif _RHOuEk==699535 then
+_aQlGkb[861682](_Bieaqv["\077\111\117\115\101\076\101\097\118\101"]:Connect(function()
+_zKvNSL:Create(
+_Tfijls,
+TweenInfo["\110\101\119"](0.12),
+{["\084\114\097\110\115\112\097\114\101\110\099\121"]=0.5,["\084\104\105\099\107\110\101\115\115"]=1.2}
+):Play()
+end))
+_RHOuEk=811683
+elseif _RHOuEk==44037 then
+_aQlGkb[861682](_Bieaqv["\077\111\117\115\101\066\117\116\116\111\110\049\067\108\105\099\107"]:Connect(_LVBRgY))
+_RHOuEk=68476
+elseif _RHOuEk==323091 then
+_VGDLKZ=Instance["\110\101\119"]("\070\114\097\109\101")
+_RHOuEk=982401
+elseif _RHOuEk==519107 then
+_Zxubdq["\080\097\114\101\110\116"]=_Bieaqv
+_RHOuEk=834953
+elseif _RHOuEk==457953 then
+local _pBzXnR = true
+_RHOuEk=535682
+elseif _RHOuEk==849769 then
+_fVJfiD["\080\097\114\101\110\116"]=_Bieaqv
+_RHOuEk=309739
+elseif _RHOuEk==982401 then
+if (1 == 2) then for _NSPKFM = 1, 2 do local _tFxAzE = _NSPKFM * 9489 end end
+_RHOuEk=240513
+elseif _RHOuEk==617904 then
+local _sJSdoM = false
+_RHOuEk=964205
+elseif _RHOuEk==813325 then
+local _gdSnCU = (7361 - 4742)
+_RHOuEk=698319
+elseif _RHOuEk==116295 then
+local _xirkEa = (9454 - 5111) * 4
+_RHOuEk=155718
+elseif _RHOuEk==309739 then
+if ("x" == "y") then local _GWVDra = (7355 + 5373); local _SBfPBI = _GWVDra * 2 end
+_RHOuEk=128239
+elseif _RHOuEk==869790 then
+_VGDLKZ["\080\097\114\101\110\116"]=_Bieaqv
+_RHOuEk=855863
+elseif _RHOuEk==474867 then
+_Bieaqv["\076\097\121\111\117\116\079\114\100\101\114"]=_EnvwgC
+_RHOuEk=808921
+elseif _RHOuEk==450199 then
+_Zxubdq=Instance["\110\101\119"]("\085\073\067\111\114\110\101\114")
+_RHOuEk=709401
+elseif _RHOuEk==13893 then
+if false then local _cPVSVj = true; if _cPVSVj then local _CoqZJV = 7058 end end
+_RHOuEk=66897
+elseif _RHOuEk==835138 then
+_Bieaqv["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((28 + 6234) - 6234),((-7094) + 7190),(2 * 32))
+_RHOuEk=268688
+elseif _RHOuEk==721515 then
+_VGDLKZ["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((252 + 1119) - 1119),((255 + 9719) - 9719),((255 + 8984) - 8984))
+_RHOuEk=997033
+elseif _RHOuEk==128239 then
+_Tfijls=Instance["\110\101\119"]("\085\073\083\116\114\111\107\101")
+_RHOuEk=457953
+end
+end
+end
+if (10 % 3) == 0 then for _lrrOHj = 1, 5 do local _pIiYYb = _lrrOHj * 5603 end end
+local _KsKGiq
+local _VoUuiy
+local _PSbUHL
+local _FWBscC
+local _QTCsXN
+local _wmGqHM
+local _IsAgJI
+local _DyBnbg
+local _oZOYPb
+_aQlGkb[762645]=function()local _ESydPJ,_PjkAsB
+local _hQoMnY=269302
+while _hQoMnY~=0 do
+if _hQoMnY==268297 then
+if type(1) == "string" then local _aWPVku = false; if _aWPVku then local _ISfaFc = 37 end end
+_hQoMnY=346652
+elseif _hQoMnY==490065 then
+_VoUuiy["\084\101\120\116"]="\083\101\097\114\099\104\032\080\114\105\111\114\105\116\121\058\032".._EnbFGl
+_hQoMnY=396299
+elseif _hQoMnY==890274 then
+_QTCsXN["\084\101\120\116"]="\077\111\118\101\109\101\110\116\058\032"..
+(_gAaUgv and"\079\078"or"\079\070\070")
+_hQoMnY=574051
+elseif _hQoMnY==116380 then
+if ("x" == "y") then for _NeNgPj = 1, 4 do local _gOTCcd = _NeNgPj * 6797 end end
+_hQoMnY=124063
+elseif _hQoMnY==247638 then
+local _woMIcU = false
+_hQoMnY=208314
+elseif _hQoMnY==482516 then
+_KsKGiq["\084\101\120\116"]="\070\097\114\109\032\070\114\117\105\116\058\032".._WUochF
+_hQoMnY=900873
+elseif _hQoMnY==542182 then
+_wmGqHM["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_xDGgRt and _ESydPJ or _PjkAsB
+_hQoMnY=923181
+elseif _hQoMnY==385376 then
+_oZOYPb["\084\101\120\116"]="\077\111\118\101\109\101\110\116\032\083\112\101\101\100\058\032".._LUlnlw
+_hQoMnY=719175
+elseif _hQoMnY==770446 then
+local _bODhiv = (1707 * 8878)
+_hQoMnY=385376
+elseif _hQoMnY==963842 then
+local _OkKHYV = (6665 * 5560)
+_hQoMnY=95386
+elseif _hQoMnY==396299 then
+if (3 * 3) == 10 then local _NPbbqZ = true; if _NPbbqZ then local _eivMnv = 4856 end end
+_hQoMnY=885821
+elseif _hQoMnY==368913 then
+_FWBscC["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_UNNvjk and _ESydPJ or _PjkAsB
+_hQoMnY=446194
+elseif _hQoMnY==119634 then
+_QTCsXN["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_gAaUgv and _ESydPJ or _PjkAsB
+_hQoMnY=542182
+elseif _hQoMnY==728419 then
+if (3 * 3) == 10 then local _utcyVq = false; if _utcyVq then local _ARlIGd = 6614 end end
+_hQoMnY=770446
+elseif _hQoMnY==310348 then
+if false then for _hRIzmC = 1, 5 do local _BsVCTo = _hRIzmC * 5728 end end
+_hQoMnY=41856
+elseif _hQoMnY==574182 then
+_PSbUHL["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=_TPTuUU and _ESydPJ or _PjkAsB
+_hQoMnY=368913
+elseif _hQoMnY==446194 then
+local _BtNOVp = true
+_hQoMnY=119634
+elseif _hQoMnY==242411 then
+_FWBscC["\084\101\120\116"]="\065\117\116\111\032\072\097\114\118\101\115\116\058\032"..
+(_UNNvjk and"\079\078"or"\079\070\070")
+_hQoMnY=890274
+elseif _hQoMnY==124063 then
+local _rPUijl = false
+_hQoMnY=279222
+elseif _hQoMnY==208314 then
+local _KEKDlV = (966 + 6970)
+_hQoMnY=738110
+elseif _hQoMnY==885821 then
+_PSbUHL["\084\101\120\116"]="\065\117\116\111\032\080\108\097\110\116\058\032"..
+(_TPTuUU and"\079\078"or"\079\070\070")
+_hQoMnY=828778
+elseif _hQoMnY==921844 then
+local _oOfkNC = false
+_hQoMnY=81718
+elseif _hQoMnY==269302 then
+local _nUTEgU = (4691 + 4231) * 8
+_hQoMnY=342067
+elseif _hQoMnY==279222 then
+_DyBnbg["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((4430 + (-4404)),(2 * 43),((108 + 690) - 690))
+_hQoMnY=247638
+elseif _hQoMnY==263950 then
+_IsAgJI["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((-5312) + 5454),((-3093) + 3139),((-4158) + 4234))
+_hQoMnY=116380
+elseif _hQoMnY==763026 then
+local _UVLOAd = (1029 - 3726) * 7
+_hQoMnY=490065
+elseif _hQoMnY==828778 then
+local _FraOsG = true
+_hQoMnY=8730
+elseif _hQoMnY==558703 then
+local _TSncHu = (5097 - 5428)
+_hQoMnY=784451
+elseif _hQoMnY==8730 then
+local _XkAHOz = (5559 * 2506)
+_hQoMnY=242411
+elseif _hQoMnY==342067 then
+if (1 == 2) then local _nTaJNV = (7545 + 2757); local _DGNvjW = _nTaJNV * 2 end
+_hQoMnY=482516
+elseif _hQoMnY==923181 then
+local _Wiazus = (5953 + 956) * 3
+_hQoMnY=963842
+elseif _hQoMnY==692019 then
+local _rrotxQ = (6623 - 5355)
+_hQoMnY=420060
+elseif _hQoMnY==891057 then
+local _BHUOMX = (4802 - 922)
+_hQoMnY=263950
+elseif _hQoMnY==406108 then
+local _JBMqKC = false
+_hQoMnY=558703
+elseif _hQoMnY==81718 then
+_IsAgJI["\084\101\120\116"]="\069\097\116\032\070\114\117\105\116\058\032".._enSeiS
+_hQoMnY=310348
+elseif _hQoMnY==572203 then
+if ("x" == "y") then local _MfplpC = (9228 + 8824); local _ZIARRp = _MfplpC * 2 end
+_hQoMnY=229908
+elseif _hQoMnY==41219 then
+_ESydPJ=Color3["\102\114\111\109\082\071\066"]((2 * 13),((-148) + 282),((74 + 1863) - 1863))
+_hQoMnY=406108
+elseif _hQoMnY==434531 then
+local _tnoMFO = (7438 - 3217)
+_hQoMnY=574182
+elseif _hQoMnY==420060 then
+_VoUuiy["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=
+_EnbFGl=="\080\108\097\110\116\032\066\111\120\101\115"
+and Color3["\102\114\111\109\082\071\066"]((2 * 84),((42 + 2512) - 2512),(1024 + (-970)))
+or Color3["\102\114\111\109\082\071\066"](((-3826) + 3854),(2 * 58),((70 + 9075) - 9075))
+_hQoMnY=0
+elseif _hQoMnY==554361 then
+local _VDqftk = (2874 - 232) * 2
+_hQoMnY=728419
+elseif _hQoMnY==574051 then
+local _crwFzj = false
+_hQoMnY=572203
+elseif _hQoMnY==573018 then
+local _hCqKyC = (5718 + 7119) * 5
+_hQoMnY=891057
+elseif _hQoMnY==229908 then
+local _dAhkWR = (8978 - 940)
+_hQoMnY=887265
+elseif _hQoMnY==95386 then
+_KsKGiq["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"]((2 * 82),(2 * 19),((52 + 1172) - 1172))
+_hQoMnY=573018
+elseif _hQoMnY==346652 then
+local _kAIzDK = true
+_hQoMnY=41219
+elseif _hQoMnY==784451 then
+local _ujXmuW = false
+_hQoMnY=336169
+elseif _hQoMnY==719175 then
+if type(1) == "string" then local _WpobmT = (37 + 7184); local _UABDdz = _WpobmT * 2 end
+_hQoMnY=268297
+elseif _hQoMnY==41856 then
+_DyBnbg["\084\101\120\116"]="\083\101\097\114\099\104\032\082\097\100\105\117\115\058\032".._JAQdza
+_hQoMnY=554361
+elseif _hQoMnY==887265 then
+_wmGqHM["\084\101\120\116"]="\065\117\116\111\032\069\097\116\058\032"..
+(_xDGgRt and"\079\078"or"\079\070\070")
+_hQoMnY=921844
+elseif _hQoMnY==336169 then
+_PjkAsB=Color3["\102\114\111\109\082\071\066"]((2 * 74),((32 + 2108) - 2108),((-7783) + 7827))
+_hQoMnY=434531
+elseif _hQoMnY==738110 then
+_oZOYPb["\066\097\099\107\103\114\111\117\110\100\067\111\108\111\114\051"]=Color3["\102\114\111\109\082\071\066"](((26 + 128) - 128),((86 + 9127) - 9127),(2 * 54))
+_hQoMnY=692019
+elseif _hQoMnY==900873 then
+local _pArBRG = (4075 + 4994)
+_hQoMnY=763026
+end
+end
+end
+_KsKGiq=_aQlGkb[746165]("\070\097\114\109\032\070\114\117\105\116",((1 + 7325) - 7325),function()local _BPEFlx,_UuUUOz
+local _QResRY=834395
+while _QResRY~=0 do
+if _QResRY==729771 then
+local _latAzF = (6382 - 2341)
+_QResRY=548442
+elseif _QResRY==994197 then
+local _pEllre = (3025 - 1018) * 1
+_QResRY=461571
+elseif _QResRY==631468 then
+local _FYpIvD = (4702 + 958) * 5
+_QResRY=551208
+elseif _QResRY==812396 then
+local _kmKxai = (7595 + 1793) * 3
+_QResRY=164108
+elseif _QResRY==582306 then
+local _KbFKgm = (985 * 5796) * 1
+_QResRY=404454
+elseif _QResRY==59251 then
+local _SdtBoD = (1784 * 9526) * 1
+_QResRY=380655
+elseif _QResRY==72926 then
+local _EUJBEB = (1951 + 7287)
+_QResRY=36264
+elseif _QResRY==915661 then
+local _DjgMxA = (1763 * 9629) * 9
+_QResRY=72926
+elseif _QResRY==534113 then
+local _rEdPHW = false
+_QResRY=306895
+elseif _QResRY==475546 then
+local _QbJvEu = false
+_QResRY=79408
+elseif _QResRY==291831 then
+if ("x" == "y") then for _TJRQoi = 1, 4 do local _KvDAAL = _TJRQoi * 728 end end
+_QResRY=812396
+elseif _QResRY==548442 then
+local _dvTWzc = (2608 - 2393)
+_QResRY=143315
+elseif _QResRY==380655 then
+if type(1) == "string" then local _dfmaxe = (4311 + 7003); local _bTMuvZ = _dfmaxe * 2 end
+_QResRY=582306
+elseif _QResRY==610217 then
+if ("x" == "y") then local _yARZBo = (405 + 6507); local _KxgrtG = _yARZBo * 2 end
+_QResRY=67100
+elseif _QResRY==36264 then
+_aQlGkb[762645]()
+_QResRY=291831
+elseif _QResRY==519642 then
+if _aQlGkb[860305](_UuUUOz)then
+_aQlGkb[104302]("\083\101\108\101\099\116\101\100\058\032".._UuUUOz)
+else
+_aQlGkb[104302]("\070\114\117\105\116\032\117\110\097\118\097\105\108\097\098\108\101\058\032".._UuUUOz)
+end
+_QResRY=798840
+elseif _QResRY==306895 then
+local _OUNUBR = (8426 - 9851)
+_QResRY=849967
+elseif _QResRY==834395 then
+local _DgYROi = (6390 * 5241) * 2
+_QResRY=470792
+elseif _QResRY==164108 then
+if type(1) == "string" then for _vXzuyt = 1, 4 do local _demZIz = _vXzuyt * 6825 end end
+_QResRY=994197
+elseif _QResRY==470792 then
+local _QILQsw = (3918 + 7806) * 4
+_QResRY=610217
+elseif _QResRY==745223 then
+if false then local _WQgxGt = (431 + 6380); local _YUFBsF = _WQgxGt * 2 end
+_QResRY=256956
+elseif _QResRY==404454 then
+local _YcDZgP = (743 + 2378) * 3
+_QResRY=631468
+elseif _QResRY==461571 then
+local _cVmRDR = (5921 * 7606) * 2
+_QResRY=838090
+elseif _QResRY==79408 then
+_BPEFlx=table["\102\105\110\100"](_CaGsHO["\095\099\065\121\106\073\119"],_WUochF)or((1 + 5853) - 5853)
+_QResRY=876093
+elseif _QResRY==551208 then
+local _zhcXib = (1070 * 8768)
+_QResRY=646943
+elseif _QResRY==849967 then
+if false then local _iMOqBp = false; if _iMOqBp then local _rnSZmn = 9829 end end
+_QResRY=982668
+elseif _QResRY==143315 then
+if false then local _uEbYqp = (1764 + 3874); local _ZyAWNT = _uEbYqp * 2 end
+_QResRY=519642
+elseif _QResRY==256956 then
+local _wEeVNL = (6433 + 1566)
+_QResRY=0
+elseif _QResRY==838090 then
+local _ekTOZQ = true
+_QResRY=456219
+elseif _QResRY==876093 then
+local _UDYcwX = (1710 - 4880) * 1
+_QResRY=534113
+elseif _QResRY==798840 then
+if (10 % 3) == 0 then local _sWPaMk = (1270 + 4809); local _AFpWkm = _sWPaMk * 2 end
+_QResRY=200779
+elseif _QResRY==646943 then
+local _VCqpKY = true
+_QResRY=729771
+elseif _QResRY==67100 then
+local _ujDQmu = (902 + 8188)
+_QResRY=475546
+elseif _QResRY==982668 then
+_UuUUOz=_CaGsHO["\095\099\065\121\106\073\119"][(_BPEFlx%#_CaGsHO["\095\099\065\121\106\073\119"])+((1 + 6138) - 6138)]
+_QResRY=59251
+elseif _QResRY==200779 then
+local _PmnMAK = false
+_QResRY=915661
+elseif _QResRY==456219 then
+local _fEDeZi = (5618 + 5747) * 3
+_QResRY=745223
+end
+end
+end)
+_VoUuiy=_aQlGkb[746165]("\083\101\097\114\099\104\032\080\114\105\111\114\105\116\121",((2 + 7812) - 7812),function()local _SHSEzt=69213
+while _SHSEzt~=0 do
+if _SHSEzt==117874 then
+local _ZLHcWr = (6208 + 4974) * 8
+_SHSEzt=511768
+elseif _SHSEzt==510246 then
+local _mymEAH = (3460 * 1364) * 7
+_SHSEzt=833130
+elseif _SHSEzt==655646 then
+if (3 * 3) == 10 then for _avYFZI = 1, 4 do local _xQXwCo = _avYFZI * 5324 end end
+_SHSEzt=958697
+elseif _SHSEzt==312244 then
+local _jNqJGh = (7757 * 6174)
+_SHSEzt=555575
+elseif _SHSEzt==695144 then
+local _GxUteg = true
+_SHSEzt=655646
+elseif _SHSEzt==555575 then
+local _smGVCO = (3531 - 9478)
+_SHSEzt=511648
+elseif _SHSEzt==833130 then
+local _mtGrwS = (3336 * 827) * 1
+_SHSEzt=160678
+elseif _SHSEzt==933839 then
+_aQlGkb[909518]()
+_SHSEzt=644538
+elseif _SHSEzt==956967 then
+if type(1) == "string" then local _SdpWTv = false; if _SdpWTv then local _XBmsxZ = 6835 end end
+_SHSEzt=714077
+elseif _SHSEzt==467848 then
+local _wuMmSu = true
+_SHSEzt=652330
+elseif _SHSEzt==402656 then
+_EnbFGl=_EnbFGl=="\080\108\097\110\116\032\066\111\120\101\115"
+and"\080\108\097\110\116\115"
+or"\080\108\097\110\116\032\066\111\120\101\115"
+_SHSEzt=907699
+elseif _SHSEzt==90670 then
+local _eDdVTT = (1389 + 2631)
+_SHSEzt=933839
+elseif _SHSEzt==68471 then
+local _ymZsmK = (7982 + 2191)
+_SHSEzt=438799
+elseif _SHSEzt==69213 then
+local _jfftKy = false
+_SHSEzt=26284
+elseif _SHSEzt==26284 then
+local _DlaLpD = (5661 - 7508) * 9
+_SHSEzt=339198
+elseif _SHSEzt==511648 then
+local _bVENuG = (6569 + 2246)
+_SHSEzt=305051
+elseif _SHSEzt==513698 then
+if (10 % 3) == 0 then for _ulwEqY = 1, 5 do local _zAXvpj = _ulwEqY * 4999 end end
+_SHSEzt=545514
+elseif _SHSEzt==644538 then
+local _fOUkcB = (142 + 3393)
+_SHSEzt=467848
+elseif _SHSEzt==435651 then
+if (10 % 3) == 0 then for _eTxcoP = 1, 4 do local _udZaOp = _eTxcoP * 1310 end end
+_SHSEzt=497156
+elseif _SHSEzt==305051 then
+local _JKSYvS = false
+_SHSEzt=510246
+elseif _SHSEzt==545514 then
+if false then for _nZFoZc = 1, 2 do local _rNmhTp = _nZFoZc * 6698 end end
+_SHSEzt=943349
+elseif _SHSEzt==356096 then
+local _shusdV = (8109 * 3) * 8
+_SHSEzt=513698
+elseif _SHSEzt==907699 then
+local _UesimE = (2107 * 2634) * 4
+_SHSEzt=695144
+elseif _SHSEzt==339198 then
+local _iVMmJy = (78 + 6332) * 8
+_SHSEzt=496737
+elseif _SHSEzt==511768 then
+local _GPUZOT = (1506 - 4675)
+_SHSEzt=90670
+elseif _SHSEzt==438799 then
+_aQlGkb[762645]()
+_SHSEzt=435651
+elseif _SHSEzt==943349 then
+local _xaNSZh = true
+_SHSEzt=869301
+elseif _SHSEzt==714077 then
+local _wLqxff = (7316 - 5787)
+_SHSEzt=312244
+elseif _SHSEzt==160678 then
+if ("x" == "y") then local _LNwtlg = true; if _LNwtlg then local _BeXoDd = 9945 end end
+_SHSEzt=0
+elseif _SHSEzt==704029 then
+local _oYlyhj = (4946 * 6824) * 6
+_SHSEzt=356096
+elseif _SHSEzt==652330 then
+local _HsanrP = true
+_SHSEzt=68471
+elseif _SHSEzt==958697 then
+local _wzjXUV = true
+_SHSEzt=117874
+elseif _SHSEzt==496737 then
+if (3 * 3) == 10 then for _CysBAY = 1, 4 do local _GQNuOD = _CysBAY * 2822 end end
+_SHSEzt=402656
+elseif _SHSEzt==497156 then
+local _fqTMFI = false
+_SHSEzt=704029
+elseif _SHSEzt==869301 then
+if (1 == 2) then local _GScJtU = false; if _GScJtU then local _ZaAjXT = 8762 end end
+_SHSEzt=956967
+end
+end
+end)
+_PSbUHL=_aQlGkb[746165]("\065\117\116\111\032\080\108\097\110\116",(3 * 1),function()local _BTuPth=117487
+while _BTuPth~=0 do
+if _BTuPth==716160 then
+if (1 == 2) then for _UbbDIY = 1, 4 do local _AONJpp = _UbbDIY * 4444 end end
+_BTuPth=216288
+elseif _BTuPth==57395 then
+local _LjVqpQ = false
+_BTuPth=788063
+elseif _BTuPth==989704 then
+local _ypPIiG = (382 * 412)
+_BTuPth=101808
+elseif _BTuPth==316630 then
+local _sVpCBx = (6787 + 1743) * 4
+_BTuPth=447505
+elseif _BTuPth==216288 then
+_TPTuUU=not _TPTuUU
+_BTuPth=660041
+elseif _BTuPth==325497 then
+local _hMhBRS = (6880 + 8117)
+_BTuPth=57395
+elseif _BTuPth==788063 then
+local _GqeQME = (1232 + 3373) * 6
+_BTuPth=716160
+elseif _BTuPth==142903 then
+local _PyzXtz = (3987 * 1256)
+_BTuPth=325497
+elseif _BTuPth==916162 then
+local _wgpWbN = (5580 * 501) * 5
+_BTuPth=997735
+elseif _BTuPth==117487 then
+if (1 == 2) then for _EywzPm = 1, 5 do local _YRHzOc = _EywzPm * 7471 end end
+_BTuPth=170463
+elseif _BTuPth==855657 then
+local _svjXYv = (5194 * 4118) * 2
+_BTuPth=672784
+elseif _BTuPth==892260 then
+if ("x" == "y") then local _gfiJbJ = (6261 + 499); local _cXVmgH = _gfiJbJ * 2 end
+_BTuPth=855657
+elseif _BTuPth==536913 then
+local _rPkFbH = true
+_BTuPth=209831
+elseif _BTuPth==170463 then
+local _oOWHkn = (8475 + 2971)
+_BTuPth=918676
+elseif _BTuPth==997735 then
+if type(1) == "string" then for _SLZBOq = 1, 2 do local _pUMTpk = _SLZBOq * 6227 end end
+_BTuPth=18632
+elseif _BTuPth==918676 then
+if false then local _uQFIWP = (2382 + 7026); local _WyVHDe = _uQFIWP * 2 end
+_BTuPth=536913
+elseif _BTuPth==101808 then
+local _CFMUWl = (6211 + 9973)
+_BTuPth=142903
+elseif _BTuPth==388170 then
+_aQlGkb[762645]()
+_BTuPth=605948
+elseif _BTuPth==209831 then
+local _avkaMl = (7051 - 1513) * 3
+_BTuPth=989704
+elseif _BTuPth==447505 then
+local _ZlyWzI = (3866 - 5425) * 5
+_BTuPth=90756
+elseif _BTuPth==509022 then
+local _JuQSeW = (8384 + 5512) * 3
+_BTuPth=892260
+elseif _BTuPth==771166 then
+local _UehMCO = (5439 * 2264)
+_BTuPth=660098
+elseif _BTuPth==672784 then
+if (10 % 3) == 0 then for _RBRHEE = 1, 5 do local _ltfnfe = _RBRHEE * 1625 end end
+_BTuPth=0
+elseif _BTuPth==75911 then
+local _VEwoyM = true
+_BTuPth=469088
+elseif _BTuPth==18632 then
+local _sDLSpJ = false
+_BTuPth=316630
+elseif _BTuPth==20205 then
+local _CEFQZd = (1494 * 2248) * 8
+_BTuPth=777894
+elseif _BTuPth==660098 then
+local _TvpsPd = false
+_BTuPth=804650
+elseif _BTuPth==660041 then
+local _jwPxwh = true
+_BTuPth=20205
+elseif _BTuPth==777894 then
+if false then for _LxBpNk = 1, 3 do local _GQvFDn = _LxBpNk * 6784 end end
+_BTuPth=75911
+elseif _BTuPth==605948 then
+local _ChvEzg = (5045 - 5232)
+_BTuPth=916162
+elseif _BTuPth==469088 then
+if (3 * 3) == 10 then local _kefznQ = false; if _kefznQ then local _SeOZSf = 3467 end end
+_BTuPth=771166
+elseif _BTuPth==804650 then
+local _hzCUeb = (2058 * 6220) * 5
+_BTuPth=568111
+elseif _BTuPth==90756 then
+local _RsOJbW = (9156 - 6337) * 8
+_BTuPth=509022
+elseif _BTuPth==568111 then
+local _VtapcY = (9526 * 4781) * 5
+_BTuPth=388170
+end
+end
+end)
+_FWBscC=_aQlGkb[746165]("\065\117\116\111\032\072\097\114\118\101\115\116",((-1278) + 1282),function()local _rOixrV=134382
+while _rOixrV~=0 do
+if _rOixrV==296296 then
+if (10 % 3) == 0 then local _wInjZC = (7772 + 1106); local _iveQAx = _wInjZC * 2 end
+_rOixrV=683993
+elseif _rOixrV==728921 then
+local _kiZfKA = (1000 * 4132)
+_rOixrV=310630
+elseif _rOixrV==204783 then
+local _btUqKl = (7565 * 6376)
+_rOixrV=420183
+elseif _rOixrV==134382 then
+local _jfjgVP = (3177 - 3664) * 3
+_rOixrV=798067
+elseif _rOixrV==139955 then
+local _Pqjeqx = true
+_rOixrV=296296
+elseif _rOixrV==641161 then
+local _RqlSJq = (2762 * 2436) * 4
+_rOixrV=259089
+elseif _rOixrV==631575 then
+local _LHiMpd = (3852 + 7791) * 5
+_rOixrV=204783
+elseif _rOixrV==683993 then
+_aQlGkb[762645]()
+_rOixrV=921916
+elseif _rOixrV==420183 then
+if ("x" == "y") then local _ocnxil = true; if _ocnxil then local _mPPGUT = 9579 end end
+_rOixrV=954638
+elseif _rOixrV==798067 then
+local _IHUBsx = (1395 - 7423) * 4
+_rOixrV=921046
+elseif _rOixrV==921916 then
+local _xBxsAu = (1259 + 13) * 4
+_rOixrV=717952
+elseif _rOixrV==225230 then
+local _KORXXQ = (5131 * 9165)
+_rOixrV=875375
+elseif _rOixrV==921046 then
+local _jPoPWJ = (2963 + 1180)
+_rOixrV=125456
+elseif _rOixrV==954638 then
+local _YAEBwo = false
+_rOixrV=549986
+elseif _rOixrV==11310 then
+if (1 == 2) then local _GzNmli = true; if _GzNmli then local _cuiwlU = 6148 end end
+_rOixrV=132008
+elseif _rOixrV==905803 then
+local _LUJZrs = (6083 * 7478)
+_rOixrV=389663
+elseif _rOixrV==441927 then
+local _kBuzye = false
+_rOixrV=700502
+elseif _rOixrV==259089 then
+local _WvnIEt = (6824 - 7214)
+_rOixrV=905803
+elseif _rOixrV==961589 then
+local _bSXdLt = false
+_rOixrV=631575
+elseif _rOixrV==843353 then
+local _iewYZR = false
+_rOixrV=0
+elseif _rOixrV==125456 then
+if type(1) == "string" then local _JyrRyN = (685 + 5866); local _TdPmNQ = _JyrRyN * 2 end
+_rOixrV=120085
+elseif _rOixrV==549986 then
+local _dwXCuU = (981 - 1157)
+_rOixrV=225230
+elseif _rOixrV==940414 then
+local _GlWIcu = (3832 - 6115)
+_rOixrV=199546
+elseif _rOixrV==310630 then
+_UNNvjk=not _UNNvjk
+_rOixrV=929036
+elseif _rOixrV==622573 then
+local _pghKhz = (9257 + 2637) * 2
+_rOixrV=441927
+elseif _rOixrV==717952 then
+local _jPefEk = false
+_rOixrV=961589
+elseif _rOixrV==700502 then
+if (3 * 3) == 10 then local _BxVjis = true; if _BxVjis then local _Hsvnle = 7014 end end
+_rOixrV=139955
+elseif _rOixrV==389663 then
+local _JpjTUc = (8856 - 2238)
+_rOixrV=770754
+elseif _rOixrV==875375 then
+local _moZYvA = (5487 * 920)
+_rOixrV=843353
+elseif _rOixrV==199546 then
+if type(1) == "string" then local _WdhYKi = (7969 + 4695); local _lrTjIC = _WdhYKi * 2 end
+_rOixrV=641161
+elseif _rOixrV==770754 then
+if (3 * 3) == 10 then local _cBXEMK = true; if _cBXEMK then local _fhlqWl = 9313 end end
+_rOixrV=622573
+elseif _rOixrV==120085 then
+local _KKympz = false
+_rOixrV=11310
+elseif _rOixrV==929036 then
+if (3 * 3) == 10 then local _yEieWb = (1809 + 5633); local _iylaTD = _yEieWb * 2 end
+_rOixrV=940414
+elseif _rOixrV==132008 then
+local _VcJSsQ = true
+_rOixrV=728921
+end
+end
+end)
+_QTCsXN=_aQlGkb[746165]("\077\111\118\101\109\101\110\116",(3482 + (-3477)),function()local _ZFrXxQ=186691
+while _ZFrXxQ~=0 do
+if _ZFrXxQ==65967 then
+local _hiMoai = (465 * 8636)
+_ZFrXxQ=797506
+elseif _ZFrXxQ==264250 then
+local _jBYing = (7399 * 8422)
+_ZFrXxQ=244403
+elseif _ZFrXxQ==77154 then
+if (1 == 2) then local _pnHKrW = false; if _pnHKrW then local _pNiWqD = 1547 end end
+_ZFrXxQ=576223
+elseif _ZFrXxQ==967243 then
+if (1 == 2) then local _UxRrgG = (6929 + 1329); local _xqSdgi = _UxRrgG * 2 end
+_ZFrXxQ=401292
+elseif _ZFrXxQ==80324 then
+if (3 * 3) == 10 then for _cJaRiJ = 1, 2 do local _biEEtT = _cJaRiJ * 4464 end end
+_ZFrXxQ=125866
+elseif _ZFrXxQ==615090 then
+if (1 == 2) then local _UsHxxm = false; if _UsHxxm then local _ngQmMh = 4578 end end
+_ZFrXxQ=733514
+elseif _ZFrXxQ==576223 then
+local _UjSVgk = (2153 * 8944)
+_ZFrXxQ=630388
+elseif _ZFrXxQ==193623 then
+_aQlGkb[762645]()
+_ZFrXxQ=344510
+elseif _ZFrXxQ==782915 then
+local _TDWQIB = true
+_ZFrXxQ=117620
+elseif _ZFrXxQ==608643 then
+local _NoXczg = (9972 * 6867) * 9
+_ZFrXxQ=732765
+elseif _ZFrXxQ==83537 then
+local _ppXNFu = (5415 + 8564)
+_ZFrXxQ=935143
+elseif _ZFrXxQ==732765 then
+_gAaUgv=not _gAaUgv
+_ZFrXxQ=782915
+elseif _ZFrXxQ==630388 then
+local _CaTxnQ = false
+_ZFrXxQ=264250
+elseif _ZFrXxQ==12305 then
+local _xlkGKt = false
+_ZFrXxQ=80324
+elseif _ZFrXxQ==244403 then
+local _MUeoVG = false
+_ZFrXxQ=64737
+elseif _ZFrXxQ==733514 then
+local _nfTpWx = (1062 + 8966)
+_ZFrXxQ=193623
+elseif _ZFrXxQ==64737 then
+local _WfJhbu = false
+_ZFrXxQ=0
+elseif _ZFrXxQ==335156 then
+if type(1) == "string" then local _hMGlRC = (6290 + 5910); local _JnMons = _hMGlRC * 2 end
+_ZFrXxQ=640507
+elseif _ZFrXxQ==640507 then
+local _mlVNFU = (4810 - 6803) * 3
+_ZFrXxQ=150827
+elseif _ZFrXxQ==336549 then
+local _VwuEfl = (6902 + 9166) * 8
+_ZFrXxQ=362663
+elseif _ZFrXxQ==362663 then
+local _xdGyzZ = (8216 + 2801)
+_ZFrXxQ=910436
+elseif _ZFrXxQ==117620 then
+local _ZFnrsF = false
+_ZFrXxQ=449388
+elseif _ZFrXxQ==609522 then
+local _dQJDLf = (6448 + 5257)
+_ZFrXxQ=967243
+elseif _ZFrXxQ==125866 then
+local _ktGmHr = (8037 + 6421)
+_ZFrXxQ=83537
+elseif _ZFrXxQ==728366 then
+local _blMTvG = false
+_ZFrXxQ=344680
+elseif _ZFrXxQ==344510 then
+if type(1) == "string" then local _HUQSfY = true; if _HUQSfY then local _qoWVkH = 6541 end end
+_ZFrXxQ=77154
+elseif _ZFrXxQ==797506 then
+if not _gAaUgv then
+_aQlGkb[909518]()
+end
+_ZFrXxQ=12305
+elseif _ZFrXxQ==344680 then
+if false then local _EAcmoy = (5315 + 139); local _adsDMW = _EAcmoy * 2 end
+_ZFrXxQ=65967
+elseif _ZFrXxQ==186691 then
+local _BpyeWO = (3265 - 3048) * 1
+_ZFrXxQ=89271
+elseif _ZFrXxQ==910436 then
+if (1 == 2) then for _OviATx = 1, 4 do local _goXLaR = _OviATx * 8165 end end
+_ZFrXxQ=728366
+elseif _ZFrXxQ==449388 then
+local _TWstHG = true
+_ZFrXxQ=336549
+elseif _ZFrXxQ==401292 then
+local _QAXTGw = (329 - 3556) * 4
+_ZFrXxQ=615090
+elseif _ZFrXxQ==935143 then
+local _wLhrhh = true
+_ZFrXxQ=609522
+elseif _ZFrXxQ==89271 then
+local _BrtpsN = false
+_ZFrXxQ=335156
+elseif _ZFrXxQ==150827 then
+local _fZeyGc = (5987 + 7318)
+_ZFrXxQ=608643
+end
+end
+end)
+local _KBmThE = (5721 - 8399)
+_wmGqHM=_aQlGkb[746165]("\065\117\116\111\032\069\097\116",(2300 + (-2294)),function()local _tKnmuL=530288
+while _tKnmuL~=0 do
+if _tKnmuL==813616 then
+local _XPOluD = false
+_tKnmuL=552104
+elseif _tKnmuL==833343 then
+local _oMgiVw = (3023 - 19) * 5
+_tKnmuL=588897
+elseif _tKnmuL==60884 then
+_aQlGkb[762645]()
+_tKnmuL=813616
+elseif _tKnmuL==909068 then
+local _NILUJw = (9220 - 115) * 1
+_tKnmuL=469426
+elseif _tKnmuL==521222 then
+if (1 == 2) then local _djVCya = true; if _djVCya then local _ShfuIn = 2266 end end
+_tKnmuL=383461
+elseif _tKnmuL==552104 then
+if type(1) == "string" then local _rDPAlW = (4977 + 5831); local _kQMaaH = _rDPAlW * 2 end
+_tKnmuL=155645
+elseif _tKnmuL==876333 then
+local _fhFrYq = (1803 * 6950) * 7
+_tKnmuL=330675
+elseif _tKnmuL==215989 then
+local _cvTVAS = false
+_tKnmuL=60884
+elseif _tKnmuL==988388 then
+local _sMxUPD = true
+_tKnmuL=423012
+elseif _tKnmuL==14663 then
+local _cBiUyQ = false
+_tKnmuL=670157
+elseif _tKnmuL==383461 then
+local _epkmXk = (4174 * 4766) * 2
+_tKnmuL=194197
+elseif _tKnmuL==643901 then
+local _QfPvnJ = (5704 * 7156) * 7
+_tKnmuL=0
+elseif _tKnmuL==874530 then
+local _pIyMDu = (9634 * 2545) * 4
+_tKnmuL=600545
+elseif _tKnmuL==274050 then
+local _RtQVoe = (2965 * 3512) * 8
+_tKnmuL=745703
+elseif _tKnmuL==469426 then
+local _hRWDSa = (3079 * 9651)
+_tKnmuL=281610
+elseif _tKnmuL==745703 then
+_xDGgRt=not _xDGgRt
+_tKnmuL=858025
+elseif _tKnmuL==865661 then
+if type(1) == "string" then local _ukODxf = true; if _ukODxf then local _IOICae = 5266 end end
+_tKnmuL=833343
+elseif _tKnmuL==842696 then
+local _XosKnL = true
+_tKnmuL=865661
+elseif _tKnmuL==281610 then
+local _mtEhBZ = (1840 + 5357) * 9
+_tKnmuL=474687
+elseif _tKnmuL==201933 then
+local _iCYmCs = (6871 * 3222) * 4
+_tKnmuL=988388
+elseif _tKnmuL==600545 then
+local _mPFNVq = true
+_tKnmuL=148360
+elseif _tKnmuL==474687 then
+if false then local _eEdRmj = false; if _eEdRmj then local _qaswrt = 4795 end end
+_tKnmuL=174242
+elseif _tKnmuL==367177 then
+if ("x" == "y") then local _aCFhkx = (3560 + 9146); local _sCwdEc = _aCFhkx * 2 end
+_tKnmuL=201933
+elseif _tKnmuL==194197 then
+if ("x" == "y") then local _gaqUXn = (3033 + 4925); local _sWPuVR = _gaqUXn * 2 end
+_tKnmuL=215989
+elseif _tKnmuL==588897 then
+local _aDpvRS = (2540 * 9801) * 6
+_tKnmuL=521222
+elseif _tKnmuL==858025 then
+local _oCpfKV = (1479 + 4453)
+_tKnmuL=842696
+elseif _tKnmuL==174242 then
+local _LOyqSy = false
+_tKnmuL=874530
+elseif _tKnmuL==148360 then
+local _DAytLw = (6684 + 4055) * 8
+_tKnmuL=876333
+elseif _tKnmuL==530288 then
+local _ImQBkI = false
+_tKnmuL=367177
+elseif _tKnmuL==545126 then
+if ("x" == "y") then for _pxFcdQ = 1, 2 do local _HcgfDW = _pxFcdQ * 687 end end
+_tKnmuL=274050
+elseif _tKnmuL==330675 then
+if ("x" == "y") then local _CDmGAx = false; if _CDmGAx then local _OOYAnF = 4160 end end
+_tKnmuL=643901
+elseif _tKnmuL==155645 then
+local _sCTMZF = false
+_tKnmuL=14663
+elseif _tKnmuL==423012 then
+local _aQgVDo = false
+_tKnmuL=545126
+elseif _tKnmuL==670157 then
+local _kjgTBi = (991 * 8085)
+_tKnmuL=909068
+end
+end
+end)
+_IsAgJI=_aQlGkb[746165]("\069\097\116\032\070\114\117\105\116",(7 * 1),function()local _rJVtKO
+local _shErrl=161475
+while _shErrl~=0 do
+if _shErrl==174239 then
+local _vybPks = (1975 - 5167)
+_shErrl=822499
+elseif _shErrl==653927 then
+if (10 % 3) == 0 then local _liZmdN = true; if _liZmdN then local _BpQTnD = 6008 end end
+_shErrl=905575
+elseif _shErrl==562071 then
+if false then local _QxQuSy = true; if _QxQuSy then local _zrbtDU = 5583 end end
+_shErrl=779540
+elseif _shErrl==75882 then
+local _tbXGEL = (7767 + 2832) * 1
+_shErrl=0
+elseif _shErrl==294928 then
+local _ZBJcDr = (4878 * 3236) * 8
+_shErrl=644567
+elseif _shErrl==822499 then
+if type(1) == "string" then local _pNStJJ = (2915 + 8120); local _ITFnHe = _pNStJJ * 2 end
+_shErrl=75882
+elseif _shErrl==532042 then
+local _maXgOR = true
+_shErrl=473136
+elseif _shErrl==308377 then
+local _KOueRW = (3964 + 7203)
+_shErrl=489596
+elseif _shErrl==497680 then
+local _JvqjWW = false
+_shErrl=798100
+elseif _shErrl==117050 then
+_aQlGkb[104302]("\069\097\116\032\070\114\117\105\116\058\032".._enSeiS)
+_shErrl=653927
+elseif _shErrl==735635 then
+local _yVymlJ = (6233 + 652) * 5
+_shErrl=699623
+elseif _shErrl==879358 then
+_aQlGkb[762645]()
+_shErrl=497680
+elseif _shErrl==174886 then
+local _ebyByu = (476 + 8451) * 4
+_shErrl=623084
+elseif _shErrl==537503 then
+_enSeiS=_CaGsHO["\095\099\065\121\106\073\119"][(_rJVtKO%#_CaGsHO["\095\099\065\121\106\073\119"])+((1 + 9677) - 9677)]
+_shErrl=764143
+elseif _shErrl==161475 then
+local _xYITiA = (5934 - 2248)
+_shErrl=562071
+elseif _shErrl==842556 then
+if (3 * 3) == 10 then local _pLlbVb = true; if _pLlbVb then local _xnrvAj = 7597 end end
+_shErrl=174886
+elseif _shErrl==819767 then
+local _BLDvhY = (5409 - 5270) * 9
+_shErrl=308377
+elseif _shErrl==752712 then
+if (10 % 3) == 0 then local _VPtstK = (7786 + 1240); local _lHRZDD = _VPtstK * 2 end
+_shErrl=537503
+elseif _shErrl==489596 then
+local _ByBkbq = (6721 * 3856) * 2
+_shErrl=38556
+elseif _shErrl==623084 then
+local _jdxAmz = (3566 + 7959)
+_shErrl=574888
+elseif _shErrl==764143 then
+local _luHfdO = (6648 + 3495) * 5
+_shErrl=842556
+elseif _shErrl==374634 then
+local _SrzjjP = true
+_shErrl=735635
+elseif _shErrl==779540 then
+local _SPshgh = (2161 + 3335) * 1
+_shErrl=965186
+elseif _shErrl==644567 then
+local _YIviUI = false
+_shErrl=526529
+elseif _shErrl==554406 then
+local _jnIlmd = true
+_shErrl=119015
+elseif _shErrl==853700 then
+local _YmnfGH = true
+_shErrl=174239
+elseif _shErrl==38556 then
+local _tdvauh = (3879 - 6395) * 3
+_shErrl=554406
+elseif _shErrl==798100 then
+if false then local _SSHhfX = true; if _SSHhfX then local _yeZfpd = 5941 end end
+_shErrl=853700
+elseif _shErrl==965186 then
+local _TaqfcX = false
+_shErrl=532042
+elseif _shErrl==119015 then
+_rJVtKO=table["\102\105\110\100"](_CaGsHO["\095\099\065\121\106\073\119"],_enSeiS)or((1 + 2033) - 2033)
+_shErrl=374634
+elseif _shErrl==473136 then
+local _aoXPUp = (770 * 9909) * 1
+_shErrl=819767
+elseif _shErrl==885713 then
+if (10 % 3) == 0 then for _fLxjjo = 1, 2 do local _WHNNTN = _fLxjjo * 4520 end end
+_shErrl=879358
+elseif _shErrl==526529 then
+local _PeAabN = true
+_shErrl=752712
+elseif _shErrl==905575 then
+local _HJBCdE = true
+_shErrl=885713
+elseif _shErrl==699623 then
+local _MsEVCZ = (5512 + 6905)
+_shErrl=294928
+elseif _shErrl==574888 then
+if ("x" == "y") then local _vBWseQ = true; if _vBWseQ then local _qTnhsd = 4333 end end
+_shErrl=117050
+end
+end
+end)
+_DyBnbg=_aQlGkb[746165]("\083\101\097\114\099\104\032\082\097\100\105\117\115",((8 + 3236) - 3236),function()local _OYyejk=638439
+while _OYyejk~=0 do
+if _OYyejk==68309 then
+if (10 % 3) == 0 then for _sBFkRX = 1, 2 do local _MycsHn = _sBFkRX * 5500 end end
+_OYyejk=538973
+elseif _OYyejk==261106 then
+if (1 == 2) then local _pRjnAt = (7301 + 6512); local _uEdiDh = _pRjnAt * 2 end
+_OYyejk=326993
+elseif _OYyejk==585776 then
+if ("x" == "y") then local _iyIsaU = true; if _iyIsaU then local _TDiwZG = 9378 end end
+_OYyejk=565048
+elseif _OYyejk==196408 then
+local _Lufoti = true
+_OYyejk=720536
+elseif _OYyejk==484484 then
+if (1 == 2) then local _AVxDgC = (5454 + 2957); local _PRaAEs = _AVxDgC * 2 end
+_OYyejk=221523
+elseif _OYyejk==100118 then
+_aQlGkb[762645]()
+_OYyejk=826589
+elseif _OYyejk==287582 then
+local _yIKqNG = true
+_OYyejk=484484
+elseif _OYyejk==111268 then
+local _nUfLpF = true
+_OYyejk=546949
+elseif _OYyejk==326993 then
+local _ReqhTv = true
+_OYyejk=265549
+elseif _OYyejk==565048 then
+local _jjlSrD = (1610 - 7923)
+_OYyejk=939045
+elseif _OYyejk==781364 then
+if ("x" == "y") then for _EzpgIx = 1, 3 do local _qmpUZd = _EzpgIx * 7834 end end
+_OYyejk=100118
+elseif _OYyejk==720536 then
+local _ZPXbCm = (6919 * 9896) * 7
+_OYyejk=474896
+elseif _OYyejk==886578 then
+local _VWvvTo = (2524 - 8808) * 6
+_OYyejk=68309
+elseif _OYyejk==534198 then
+local _BchBvn = true
+_OYyejk=886174
+elseif _OYyejk==505744 then
+local _YjOBBo = (6893 * 4747) * 4
+_OYyejk=692765
+elseif _OYyejk==886174 then
+_JAQdza=_JAQdza+_CaGsHO["\095\078\075\104\085\118\101"]
+_OYyejk=196408
+elseif _OYyejk==176037 then
+local _swaVXd = (24 * 2351) * 1
+_OYyejk=870191
+elseif _OYyejk==789515 then
+if _JAQdza>_CaGsHO["\095\077\090\110\107\118\087"]then
+_JAQdza=_CaGsHO["\095\080\121\102\079\080\109"]
+end
+_OYyejk=257000
+elseif _OYyejk==870191 then
+local _pArOzK = (2557 * 8030) * 8
+_OYyejk=596141
+elseif _OYyejk==474896 then
+local _VrNmVv = (2897 + 9552)
+_OYyejk=585776
+elseif _OYyejk==803160 then
+if ("x" == "y") then for _jioypO = 1, 2 do local _iQJfsW = _jioypO * 878 end end
+_OYyejk=752189
+elseif _OYyejk==939045 then
+if (3 * 3) == 10 then for _WJiEKz = 1, 2 do local _eukHeS = _WJiEKz * 4102 end end
+_OYyejk=417807
+elseif _OYyejk==265549 then
+local _WjGqtd = true
+_OYyejk=176037
+elseif _OYyejk==221523 then
+local _jqeSgu = (6268 * 3976)
+_OYyejk=505744
+elseif _OYyejk==596141 then
+local _UNLHJE = (6375 * 6731)
+_OYyejk=789515
+elseif _OYyejk==692765 then
+local _WMCuXR = false
+_OYyejk=32077
+elseif _OYyejk==826589 then
+local _vjjfIz = (2364 + 4872) * 5
+_OYyejk=287582
+elseif _OYyejk==546949 then
+if type(1) == "string" then local _TvjsDR = (7724 + 4717); local _XFDpFD = _TvjsDR * 2 end
+_OYyejk=0
+elseif _OYyejk==257000 then
+local _aIfBCt = (5252 + 1256)
+_OYyejk=123082
+elseif _OYyejk==417807 then
+local _bYlFjC = (6169 - 8437) * 3
+_OYyejk=261106
+elseif _OYyejk==123082 then
+local _CfvMFk = (6913 * 9786)
+_OYyejk=886578
+elseif _OYyejk==752189 then
+local _JoWKTD = true
+_OYyejk=111268
+elseif _OYyejk==32077 then
+local _CJiDmo = (8370 * 9309)
+_OYyejk=803160
+elseif _OYyejk==638439 then
+local _wgnnEL = (8804 + 5115) * 9
+_OYyejk=534198
+elseif _OYyejk==538973 then
+local _GIDYWS = (772 + 7461)
+_OYyejk=781364
+end
+end
+end)
+local _CeOFhi = false
+_oZOYPb=_aQlGkb[746165]("\077\111\118\101\109\101\110\116\032\083\112\101\101\100",(3 * 3),function()local _XxDMux=626363
+while _XxDMux~=0 do
+if _XxDMux==810313 then
+local _MUuqKv = (1913 + 1597) * 3
+_XxDMux=13482
+elseif _XxDMux==530720 then
+if false then local _JSvJFz = (4971 + 883); local _TdvFNr = _JSvJFz * 2 end
+_XxDMux=661218
+elseif _XxDMux==52218 then
+local _YfAMly = true
+_XxDMux=377314
+elseif _XxDMux==480086 then
+local _MbmAGE = (670 * 3706) * 3
+_XxDMux=530720
+elseif _XxDMux==721916 then
+local _Vpoyjj = (3323 - 1734) * 8
+_XxDMux=870036
+elseif _XxDMux==884151 then
+local _QjJryh = (9223 - 2470) * 1
+_XxDMux=517403
+elseif _XxDMux==870417 then
+local _FlERkB = true
+_XxDMux=846846
+elseif _XxDMux==535216 then
+local _uhaNja = true
+_XxDMux=181860
+elseif _XxDMux==785777 then
+local _kHYqiZ = (6555 + 1017)
+_XxDMux=631094
+elseif _XxDMux==13482 then
+local _iXlsSj = (553 * 7074) * 9
+_XxDMux=785777
+elseif _XxDMux==181860 then
+if ("x" == "y") then for _ZfwLcw = 1, 5 do local _rdxFru = _ZfwLcw * 1142 end end
+_XxDMux=326767
+elseif _XxDMux==227495 then
+local _VltMhu = (7706 + 5111)
+_XxDMux=123548
+elseif _XxDMux==631094 then
+local _XLrHNr = (6750 + 5020)
+_XxDMux=721916
+elseif _XxDMux==241482 then
+if type(1) == "string" then local _xOcGGX = false; if _xOcGGX then local _xrudGe = 8490 end end
+_XxDMux=524009
+elseif _XxDMux==915282 then
+local _jqeMaG = (9539 - 5233) * 8
+_XxDMux=884151
+elseif _XxDMux==377314 then
+if type(1) == "string" then local _fRCgnx = (3453 + 5031); local _XfiCJE = _fRCgnx * 2 end
+_XxDMux=870417
+elseif _XxDMux==524009 then
+local _aUxVEW = (5799 - 969)
+_XxDMux=78918
+elseif _XxDMux==62517 then
+local _UecMEc = (9861 * 321) * 1
+_XxDMux=241482
+elseif _XxDMux==9559 then
+local _dxkZCn = false
+_XxDMux=923232
+elseif _XxDMux==996687 then
+local _dpeYyN = (6445 + 2557)
+_XxDMux=227495
+elseif _XxDMux==661218 then
+local _fpReDS = (4014 + 9363) * 6
+_XxDMux=936842
+elseif _XxDMux==626363 then
+local _MkRqFQ = (2461 * 8211)
+_XxDMux=480086
+elseif _XxDMux==38013 then
+if ("x" == "y") then local _PUgsKR = true; if _PUgsKR then local _qUUpsH = 8408 end end
+_XxDMux=915282
+elseif _XxDMux==936842 then
+if type(1) == "string" then local _dMheFQ = true; if _dMheFQ then local _urRFdO = 2760 end end
+_XxDMux=62517
+elseif _XxDMux==386323 then
+local _ghwlah = false
+_XxDMux=9559
+elseif _XxDMux==923232 then
+local _QDBTMn = (8603 * 8285)
+_XxDMux=38013
+elseif _XxDMux==846846 then
+local _sTbtzH = (5213 * 9274) * 9
+_XxDMux=996687
+elseif _XxDMux==517403 then
+if type(1) == "string" then for _asCSiS = 1, 4 do local _mfkraG = _asCSiS * 6502 end end
+_XxDMux=327444
+elseif _XxDMux==123548 then
+local _jprOtg = (9082 + 1883)
+_XxDMux=659892
+elseif _XxDMux==659892 then
+if _LUlnlw>_CaGsHO["\095\110\081\119\080\109\085"]then
+_LUlnlw=_CaGsHO["\095\115\088\103\071\107\073"]
+end
+_XxDMux=810313
+elseif _XxDMux==608152 then
+_LUlnlw=_LUlnlw+((1 + 8407) - 8407)
+_XxDMux=52218
+elseif _XxDMux==327444 then
+if type(1) == "string" then local _AHPqeM = false; if _AHPqeM then local _vOELDf = 1676 end end
+_XxDMux=0
+elseif _XxDMux==78918 then
+local _muDrGW = true
+_XxDMux=608152
+elseif _XxDMux==870036 then
+local _UlbVzV = false
+_XxDMux=535216
+elseif _XxDMux==326767 then
+_aQlGkb[762645]()
+_XxDMux=386323
+end
+end
+end)
+_aQlGkb[762645]()
+_aQlGkb[755957]=function()local _YvhoPS=659413
+while _YvhoPS~=0 do
+if _YvhoPS==293026 then
+local _ywrxcA = false
+_YvhoPS=479229
+elseif _YvhoPS==781208 then
+local _pBMGvS = (7861 * 8830)
+_YvhoPS=494995
+elseif _YvhoPS==242514 then
+local _ApQJRW = true
+_YvhoPS=781208
+elseif _YvhoPS==205329 then
+local _ipekUS = (6392 * 1847) * 4
+_YvhoPS=447705
+elseif _YvhoPS==534865 then
+if (10 % 3) == 0 then local _xZZnjE = true; if _xZZnjE then local _cEBUMD = 6332 end end
+_YvhoPS=350038
+elseif _YvhoPS==427176 then
+if ("x" == "y") then local _qHJZaH = (2381 + 1570); local _mqDpqe = _qHJZaH * 2 end
+_YvhoPS=481277
+elseif _YvhoPS==710133 then
+if false then local _kUbYvf = false; if _kUbYvf then local _eLWvMQ = 9372 end end
+_YvhoPS=62650
+elseif _YvhoPS==623860 then
+local _CbmonG = (1422 * 6920)
+_YvhoPS=534865
+elseif _YvhoPS==241808 then
+local _MWRmwk = (9170 * 814)
+_YvhoPS=427176
+elseif _YvhoPS==757042 then
+local _TWNyUO = (814 - 8270) * 8
+_YvhoPS=496938
+elseif _YvhoPS==893166 then
+local _NOrKAU = (7083 * 7073) * 9
+_YvhoPS=850565
+elseif _YvhoPS==919061 then
+local _jUEoig = (3793 + 2534)
+_YvhoPS=757042
+elseif _YvhoPS==542317 then
+local _pfglDz = (7959 - 1236) * 2
+_YvhoPS=241808
+elseif _YvhoPS==481277 then
+local _SvwZSU = (5114 + 3774)
+_YvhoPS=893166
+elseif _YvhoPS==626687 then
+local _tCgMzi = (6517 + 9794) * 8
+_YvhoPS=623860
+elseif _YvhoPS==850565 then
+if (3 * 3) == 10 then local _hbovPp = false; if _hbovPp then local _qlZnpZ = 5879 end end
+_YvhoPS=919061
+elseif _YvhoPS==446795 then
+if ("x" == "y") then local _NdjOqW = true; if _NdjOqW then local _UnPmpS = 8868 end end
+_YvhoPS=387761
+elseif _YvhoPS==479229 then
+local _CphrUS = false
+_YvhoPS=51377
+elseif _YvhoPS==496938 then
+local _FxyUAq = (8043 + 2284) * 8
+_YvhoPS=710133
+elseif _YvhoPS==439237 then
+local _DzvqRK = false
+_YvhoPS=542317
+elseif _YvhoPS==597041 then
+local _bAHgEg = (5031 + 7973) * 8
+_YvhoPS=626687
+elseif _YvhoPS==608989 then
+local _sULoRL = (6470 + 856) * 5
+_YvhoPS=446795
+elseif _YvhoPS==494995 then
+local _ILvfYP = false
+_YvhoPS=253524
+elseif _YvhoPS==447705 then
+local _EpRhHK = (808 - 8911) * 8
+_YvhoPS=247076
+elseif _YvhoPS==253524 then
+if _aWmdWE then
+if _aQlGkb[860305](_CaGsHO["\095\122\110\108\099\068\068"])then
+_aQlGkb[104302]("\082\101\097\100\121\032\124\032".._aWmdWE)
+else
+_aQlGkb[104302]("\066\108\111\111\100\102\114\117\105\116\032\109\105\115\115\105\110\103\032\102\114\111\109\032\105\110\118\101\110\116\111\114\121")
+end
+else
+_aQlGkb[104302]("\087\097\105\116\105\110\103\032\102\111\114\032\101\113\117\105\112\112\101\100\032\072\111\101")
+end
+_YvhoPS=150792
+elseif _YvhoPS==560010 then
+if type(1) == "string" then for _DvNgqy = 1, 4 do local _JjWoiJ = _DvNgqy * 2643 end end
+_YvhoPS=439237
+elseif _YvhoPS==340762 then
+if type(1) == "string" then local _sxJOyv = (8765 + 9826); local _IMpAqA = _sxJOyv * 2 end
+_YvhoPS=597041
+elseif _YvhoPS==659413 then
+local _taoMUN = false
+_YvhoPS=560010
+elseif _YvhoPS==387761 then
+if (1 == 2) then local _tgbCFn = false; if _tgbCFn then local _DjBWCt = 3145 end end
+_YvhoPS=205329
+elseif _YvhoPS==62650 then
+local _DHMuSD = false
+_YvhoPS=293026
+elseif _YvhoPS==150792 then
+local _RNIrQt = true
+_YvhoPS=340762
+elseif _YvhoPS==350038 then
+local _OjHZbn = false
+_YvhoPS=0
+elseif _YvhoPS==247076 then
+local _LiBOkc = (5794 * 2926) * 6
+_YvhoPS=242514
+elseif _YvhoPS==51377 then
+_aQlGkb[320709]()
+_YvhoPS=608989
+end
+end
+end
+_aQlGkb[755957]()
+task["\115\112\097\119\110"](function()local _xCPKrW=861519
+while _xCPKrW~=0 do
+if _xCPKrW==573373 then
+local _mxmXNE = true
+_xCPKrW=71562
+elseif _xCPKrW==137259 then
+local _FDVicC = true
+_xCPKrW=864969
+elseif _xCPKrW==787393 then
+local _WlePGo = (615 * 2932) * 4
+_xCPKrW=720924
+elseif _xCPKrW==677737 then
+if ("x" == "y") then local _CbdNvn = false; if _CbdNvn then local _BveXPd = 5903 end end
+_xCPKrW=461721
+elseif _xCPKrW==189517 then
+local _DGPZkI = false
+_xCPKrW=677737
+elseif _xCPKrW==898127 then
+local _wrQjGz = false
+_xCPKrW=134676
+elseif _xCPKrW==628390 then
+if (3 * 3) == 10 then for _wNNDfI = 1, 4 do local _zbywSC = _wNNDfI * 6767 end end
+_xCPKrW=267787
+elseif _xCPKrW==877454 then
+local _FptNAH = (9464 * 3931) * 7
+_xCPKrW=115637
+elseif _xCPKrW==155944 then
+local _KuNUcM = (1880 - 2121) * 9
+_xCPKrW=525845
+elseif _xCPKrW==461721 then
+local _SkDioI = (937 + 6527) * 7
+_xCPKrW=449943
+elseif _xCPKrW==71562 then
+local _DxpoQz = false
+_xCPKrW=898127
+elseif _xCPKrW==489155 then
+local _nJlKhH = (6844 + 2206)
+_xCPKrW=198344
+elseif _xCPKrW==309087 then
+local _UYCWzg = false
+_xCPKrW=290168
+elseif _xCPKrW==525845 then
+if (3 * 3) == 10 then local _lrOSBk = (226 + 1963); local _CcCiKO = _lrOSBk * 2 end
+_xCPKrW=297711
+elseif _xCPKrW==720924 then
+local _bYpdfx = (6644 + 2651)
+_xCPKrW=271342
+elseif _xCPKrW==267787 then
+local _PBXpOD = (8214 - 7648)
+_xCPKrW=137259
+elseif _xCPKrW==290168 then
+local _qOqSoH = false
+_xCPKrW=573373
+elseif _xCPKrW==901977 then
+if (3 * 3) == 10 then for _kPbhED = 1, 2 do local _tJoNve = _kPbhED * 2598 end end
+_xCPKrW=877454
+elseif _xCPKrW==482533 then
+if (1 == 2) then local _GDHyhc = true; if _GDHyhc then local _SOubun = 8650 end end
+_xCPKrW=901977
+elseif _xCPKrW==749850 then
+local _xwxRpm = (6002 + 9900) * 5
+_xCPKrW=189517
+elseif _xCPKrW==440814 then
+local _MhuxIT = (3765 - 2945) * 6
+_xCPKrW=787393
+elseif _xCPKrW==271342 then
+if (10 % 3) == 0 then local _UfTlhL = true; if _UfTlhL then local _TRQhnd = 228 end end
+_xCPKrW=489155
+elseif _xCPKrW==435379 then
+if (3 * 3) == 10 then local _efBDIe = (5983 + 9776); local _DCQNaq = _efBDIe * 2 end
+_xCPKrW=271830
+elseif _xCPKrW==134676 then
+local _WDlXHv = (9973 * 51)
+_xCPKrW=749850
+elseif _xCPKrW==449943 then
+local _jEWgKn = (9509 - 6995) * 5
+_xCPKrW=92685
+elseif _xCPKrW==861519 then
+local _clfVsu = false
+_xCPKrW=309087
+elseif _xCPKrW==864969 then
+local _BlqWdv = (5191 + 446) * 6
+_xCPKrW=482533
+elseif _xCPKrW==115637 then
+if ("x" == "y") then for _jOyjuo = 1, 3 do local _IjSzmm = _jOyjuo * 2682 end end
+_xCPKrW=440814
+elseif _xCPKrW==746613 then
+local _QUXoqn = (9284 * 5581) * 6
+_xCPKrW=628390
+elseif _xCPKrW==92685 then
+while _uMmXdi do
+if _xDGgRt then
+local _fKamxm=_aQlGkb[208176]()
+
+if _fKamxm and _fKamxm<_AGIaWP then
+_aQlGkb[892433]()
+end
+end
+
+task["\119\097\105\116"](_CaGsHO["\095\099\117\086\120\079\116"])
+end
+_xCPKrW=155944
+elseif _xCPKrW==198344 then
+local _wpovEH = false
+_xCPKrW=435379
+elseif _xCPKrW==297711 then
+local _hadaYK = true
+_xCPKrW=746613
+elseif _xCPKrW==271830 then
+local _CJHOkP = (5377 * 8521) * 7
+_xCPKrW=0
+end
+end
+end)
+task["\115\112\097\119\110"](function()local _wXgbUd=126765
+while _wXgbUd~=0 do
+if _wXgbUd==460442 then
+local _RtSPiE = (9059 + 8825)
+_wXgbUd=397143
+elseif _wXgbUd==644152 then
+local _tpWkdm = false
+_wXgbUd=940345
+elseif _wXgbUd==735540 then
+local _yjEkfe = false
+_wXgbUd=0
+elseif _wXgbUd==919314 then
+while _uMmXdi do
+local _wgYmpe,_CmOANz=pcall(function()
+_aQlGkb[200995]()
+
+_aQlGkb[320709]()
+
+if not _EKKOYj then
+_aQlGkb[104302]("\069\113\117\105\112\032\097\032\072\111\101")
+return
+end
+
+if _SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]~=_WUochF then
+local _tITrGh=os["\099\108\111\099\107"]()
+
+if _tITrGh-_Utcvsc>=_CaGsHO["\095\085\122\067\072\083\105"]then
+_Utcvsc=_tITrGh
+_aQlGkb[860305](_WUochF)
+end
+end
+
+local _tcZZrL=_SyvlcV["\115\101\108\101\099\116\101\100\070\111\111\100"]==_WUochF
+
+if _tcZZrL then
+_aQlGkb[104302](_aWmdWE
+.."\032\124\032\080\108\116\058\032"
+.._xGUJmj
+.."\115\032\124\032\083\112\100\058\032"
+.._LUlnlw
+.."\032\124\032\082\105\112\101\058\032"
+.._ejXCgU)
+else
+_aQlGkb[104302]("\078\111\032".._WUochF.."\032\115\101\108\101\099\116\101\100\044\032\104\097\114\118\101\115\116\105\110\103\032\124\032\082\105\112\101\058\032".._ejXCgU)
+end
+
+_aQlGkb[687033]()
+_aQlGkb[681203]()
+_aQlGkb[781949](_tcZZrL)
+end)
+
+if not _wgYmpe then
+_aQlGkb[635080]("\108\111\111\112","\091\080\114\111\106\101\099\116\032\052\050\093\032\069\114\114\111\114\058",_CmOANz)
+_aQlGkb[104302]("\082\101\099\111\118\101\114\105\110\103\046\046\046")
+end
+
+task["\119\097\105\116"](_CaGsHO["\095\068\085\113\088\067\111"])
+end
+_wXgbUd=726502
+elseif _wXgbUd==744569 then
+local _VJYHOR = false
+_wXgbUd=796201
+elseif _wXgbUd==726502 then
+local _UZkjpS = true
+_wXgbUd=503267
+elseif _wXgbUd==350319 then
+local _vAGCAc = (6350 + 532) * 3
+_wXgbUd=390011
+elseif _wXgbUd==349380 then
+local _OqUXow = (7881 * 6526) * 7
+_wXgbUd=919314
+elseif _wXgbUd==715478 then
+local _KINfKl = (8474 + 2598)
+_wXgbUd=270480
+elseif _wXgbUd==63318 then
+local _AYUsAU = (2128 - 3547)
+_wXgbUd=528947
+elseif _wXgbUd==591080 then
+if (3 * 3) == 10 then local _evqsKX = true; if _evqsKX then local _NTyikj = 4960 end end
+_wXgbUd=5611
+elseif _wXgbUd==953566 then
+local _KDrHnG = (9685 * 5597)
+_wXgbUd=63318
+elseif _wXgbUd==126765 then
+local _VzVvSm = (586 - 1274) * 7
+_wXgbUd=12281
+elseif _wXgbUd==935467 then
+local _daAnnU = (5888 - 639)
+_wXgbUd=836266
+elseif _wXgbUd==940345 then
+if type(1) == "string" then local _MRLvgy = (9910 + 2390); local _eYuVbL = _MRLvgy * 2 end
+_wXgbUd=744569
+elseif _wXgbUd==530777 then
+if type(1) == "string" then local _pWADnm = (3403 + 9741); local _NiouPD = _pWADnm * 2 end
+_wXgbUd=953566
+elseif _wXgbUd==522564 then
+local _Tcrdpk = (5771 + 6042)
+_wXgbUd=995353
+elseif _wXgbUd==727623 then
+if (1 == 2) then for _KmTgYY = 1, 5 do local _hfGBVI = _KmTgYY * 8330 end end
+_wXgbUd=899257
+elseif _wXgbUd==836266 then
+if false then local _rqLhDz = true; if _rqLhDz then local _zjajSF = 1922 end end
+_wXgbUd=460442
+elseif _wXgbUd==995353 then
+if (3 * 3) == 10 then local _bmOXNN = false; if _bmOXNN then local _kDzxEC = 735 end end
+_wXgbUd=715478
+elseif _wXgbUd==12281 then
+local _zsloKC = (4394 + 3770) * 2
+_wXgbUd=591080
+elseif _wXgbUd==358644 then
+local _NmheMy = true
+_wXgbUd=763100
+elseif _wXgbUd==390011 then
+local _XwaFDO = (1083 + 7980) * 3
+_wXgbUd=576719
+elseif _wXgbUd==796201 then
+local _kyRXIh = false
+_wXgbUd=530777
+elseif _wXgbUd==899257 then
+local _mqvglo = true
+_wXgbUd=735540
+elseif _wXgbUd==503267 then
+local _ipExYi = (2248 - 2799)
+_wXgbUd=644152
+elseif _wXgbUd==5611 then
+local _gRpLzs = true
+_wXgbUd=350319
+elseif _wXgbUd==397143 then
+local _VIIQMI = (5246 - 3649)
+_wXgbUd=522564
+elseif _wXgbUd==763100 then
+local _qorzwE = (2235 + 5937)
+_wXgbUd=727623
+elseif _wXgbUd==576719 then
+local _NLjxvU = false
+_wXgbUd=105669
+elseif _wXgbUd==270480 then
+local _sAzQQN = (8586 - 88) * 6
+_wXgbUd=349380
+elseif _wXgbUd==528947 then
+if (3 * 3) == 10 then for _PBXPTe = 1, 3 do local _sXPyFR = _PBXPTe * 8294 end end
+_wXgbUd=358644
+elseif _wXgbUd==105669 then
+if ("x" == "y") then for _lIeDJu = 1, 4 do local _uFdlQX = _lIeDJu * 5316 end end
+_wXgbUd=935467
+end
+end
+end)
+_aQlGkb[861682](_pDWeGR["\067\104\097\114\097\099\116\101\114\065\100\100\101\100"]:Connect(function()local _lcNrUJ=952156
+while _lcNrUJ~=0 do
+if _lcNrUJ==952156 then
+local _xENLuh = (3750 - 16) * 8
+_lcNrUJ=135758
+elseif _lcNrUJ==338222 then
+local _bzYphk = false
+_lcNrUJ=67095
+elseif _lcNrUJ==581888 then
+if not _uMmXdi then return end
+_lcNrUJ=870235
+elseif _lcNrUJ==401673 then
+local _KNbktV = true
+_lcNrUJ=30600
+elseif _lcNrUJ==119119 then
+local _uTfgOL = (902 + 4241) * 7
+_lcNrUJ=299496
+elseif _lcNrUJ==841188 then
+local _SDfiFL = (4073 + 6732)
+_lcNrUJ=401673
+elseif _lcNrUJ==982560 then
+_qavqyg=nil
+_lcNrUJ=730474
+elseif _lcNrUJ==280249 then
+table["\099\108\101\097\114"](_lnVodb)
+_lcNrUJ=438815
+elseif _lcNrUJ==300546 then
+local _uFKhXR = false
+_lcNrUJ=877146
+elseif _lcNrUJ==226184 then
+local _OfERpw = (3448 + 5866)
+_lcNrUJ=612497
+elseif _lcNrUJ==15402 then
+local _AEwiEj = (7365 + 5177) * 6
+_lcNrUJ=433869
+elseif _lcNrUJ==438815 then
+_MkXJHc=nil
+_lcNrUJ=497907
+elseif _lcNrUJ==664743 then
+local _OLMqGD = false
+_lcNrUJ=570094
+elseif _lcNrUJ==433869 then
+if false then for _SSrVht = 1, 2 do local _qGZkcE = _SSrVht * 7964 end end
+_lcNrUJ=758551
+elseif _lcNrUJ==53064 then
+local _ziClpm = (8333 * 7922) * 4
+_lcNrUJ=0
+elseif _lcNrUJ==49510 then
+_aWmdWE=nil
+_lcNrUJ=338222
+elseif _lcNrUJ==79491 then
+local _pVaSlP = (6905 + 1616) * 8
+_lcNrUJ=49510
+elseif _lcNrUJ==497230 then
+if type(1) == "string" then local _lyGcmo = false; if _lyGcmo then local _yydruQ = 4290 end end
+_lcNrUJ=4446
+elseif _lcNrUJ==299496 then
+_aQlGkb[909518]()
+_lcNrUJ=79491
+elseif _lcNrUJ==730474 then
+if (3 * 3) == 10 then local _YAcAET = (7544 + 9126); local _SxnekC = _YAcAET * 2 end
+_lcNrUJ=214707
+elseif _lcNrUJ==742634 then
+local _rMkKul = (4103 + 2899) * 5
+_lcNrUJ=581888
+elseif _lcNrUJ==889142 then
+local _FvnSPt = (6860 + 4524)
+_lcNrUJ=618076
+elseif _lcNrUJ==570094 then
+task["\119\097\105\116"](((1 + 9934) - 9934))
+_lcNrUJ=742634
+elseif _lcNrUJ==497907 then
+if false then for _NoJLTu = 1, 3 do local _yQyfqI = _NoJLTu * 7600 end end
+_lcNrUJ=555213
+elseif _lcNrUJ==4446 then
+local _GlBwEd = false
+_lcNrUJ=664743
+elseif _lcNrUJ==23955 then
+local _kWNshu = (2992 - 3630) * 3
+_lcNrUJ=119119
+elseif _lcNrUJ==870235 then
+local _knRLcN = true
+_lcNrUJ=330925
+elseif _lcNrUJ==612497 then
+_aQlGkb[755957]()
+_lcNrUJ=127385
+elseif _lcNrUJ==330925 then
+if (10 % 3) == 0 then for _NfxwLu = 1, 3 do local _OyTqpG = _NfxwLu * 1111 end end
+_lcNrUJ=889142
+elseif _lcNrUJ==127385 then
+if (1 == 2) then local _gLUXLU = true; if _gLUXLU then local _QgdRQN = 9829 end end
+_lcNrUJ=53064
+elseif _lcNrUJ==877146 then
+local _oveQHd = (6198 - 9573) * 9
+_lcNrUJ=280249
+elseif _lcNrUJ==618076 then
+_tPkXsm=(2 * 0)
+_lcNrUJ=351735
+elseif _lcNrUJ==135758 then
+local _TMvWSO = (2591 + 7687) * 6
+_lcNrUJ=23955
+elseif _lcNrUJ==351735 then
+local _skGVVp = false
+_lcNrUJ=15402
+elseif _lcNrUJ==964245 then
+local _QqvGOB = false
+_lcNrUJ=497230
+elseif _lcNrUJ==30600 then
+local _fvCFNv = false
+_lcNrUJ=637732
+elseif _lcNrUJ==214707 then
+local _ucOEHZ = true
+_lcNrUJ=300546
+elseif _lcNrUJ==121079 then
+local _xgmWdm = true
+_lcNrUJ=982560
+elseif _lcNrUJ==555213 then
+local _QoTrhF = (4792 - 9454) * 1
+_lcNrUJ=964245
+elseif _lcNrUJ==67095 then
+_EKKOYj=nil
+_lcNrUJ=841188
+elseif _lcNrUJ==637732 then
+if ("x" == "y") then local _ojzwES = true; if _ojzwES then local _AbtHRR = 1256 end end
+_lcNrUJ=121079
+elseif _lcNrUJ==758551 then
+if (1 == 2) then local _JPTevn = true; if _JPTevn then local _MieDdn = 3909 end end
+_lcNrUJ=226184
+end
+end
+end))
+_aQlGkb[570569]=function()local _KXMatn=354033
+while _KXMatn~=0 do
+if _KXMatn==653917 then
+local _dgculh = (3170 + 3038) * 5
+_KXMatn=923278
+elseif _KXMatn==959275 then
+if ("x" == "y") then local _grljLe = true; if _grljLe then local _qOxSoc = 4144 end end
+_KXMatn=0
+elseif _KXMatn==799225 then
+local _LhoHst = false
+_KXMatn=502777
+elseif _KXMatn==844106 then
+local _FpGAHZ = false
+_KXMatn=650377
+elseif _KXMatn==456878 then
+local _RhVKPH = (1192 * 7271)
+_KXMatn=498262
+elseif _KXMatn==939927 then
+local _YRPUJQ = (6128 - 7534) * 8
+_KXMatn=581920
+elseif _KXMatn==50622 then
+table["\099\108\101\097\114"](_tCjTno)
+_KXMatn=757115
+elseif _KXMatn==79633 then
+local _McuIhx = false
+_KXMatn=430902
+elseif _KXMatn==197565 then
+local _yhPNdu = (6839 - 4996)
+_KXMatn=244298
+elseif _KXMatn==347433 then
+local _MMtRQB = (6914 + 3034)
+_KXMatn=583522
+elseif _KXMatn==36781 then
+local _vKKaNj = true
+_KXMatn=197565
+elseif _KXMatn==807856 then
+local _Ojwnda = (8129 - 9275)
+_KXMatn=959275
+elseif _KXMatn==296543 then
+_uMmXdi=false
+_KXMatn=529783
+elseif _KXMatn==547070 then
+local _VSviAJ = (1480 - 512)
+_KXMatn=215339
+elseif _KXMatn==929461 then
+if (1 == 2) then for _iQvYan = 1, 5 do local _WBKohj = _iQvYan * 8955 end end
+_KXMatn=50622
+elseif _KXMatn==581920 then
+if false then local _fOvJln = (76 + 9817); local _TmDSbf = _fOvJln * 2 end
+_KXMatn=347433
+elseif _KXMatn==583522 then
+for _FwBwdR,_LgnlWA in ipairs(_tCjTno)do
+pcall(function()
+_LgnlWA:Disconnect()
+end)
+end
+_KXMatn=747473
+elseif _KXMatn==244298 then
+local _stBrPQ = true
+_KXMatn=391724
+elseif _KXMatn==911252 then
+local _dTUHXB = true
+_KXMatn=799225
+elseif _KXMatn==719832 then
+if (10 % 3) == 0 then local _yLViYu = (9680 + 7100); local _ZnNEOM = _yLViYu * 2 end
+_KXMatn=939927
+elseif _KXMatn==303675 then
+if false then for _HCbthx = 1, 3 do local _pbDMAX = _HCbthx * 4857 end end
+_KXMatn=844106
+elseif _KXMatn==498262 then
+local _hqHUYv = (8314 + 8092) * 5
+_KXMatn=929461
+elseif _KXMatn==757115 then
+local _Fnjjmi = true
+_KXMatn=36781
+elseif _KXMatn==526653 then
+local _sqlzTO = false
+_KXMatn=653917
+elseif _KXMatn==391724 then
+if _NsqznS then
+_NsqznS:Destroy()
+end
+_KXMatn=673126
+elseif _KXMatn==354033 then
+if false then local _XZSdSl = (6355 + 8437); local _nBDSPp = _XZSdSl * 2 end
+_KXMatn=526653
+elseif _KXMatn==330729 then
+local _TGZMoc = (6773 + 9393) * 2
+_KXMatn=102306
+elseif _KXMatn==650377 then
+local _DHMIir = true
+_KXMatn=911252
+elseif _KXMatn==76185 then
+local _QOKhkS = (5771 * 5552) * 3
+_KXMatn=330729
+elseif _KXMatn==673126 then
+local _VrOrnG = (3527 - 6016)
+_KXMatn=79633
+elseif _KXMatn==747473 then
+if false then local _hBQwlk = false; if _hBQwlk then local _RhnSdY = 9797 end end
+_KXMatn=456878
+elseif _KXMatn==529783 then
+local _ofPpxW = (3907 * 6111)
+_KXMatn=303675
+elseif _KXMatn==215339 then
+local _ElhsCT = (38 * 8089)
+_KXMatn=807856
+elseif _KXMatn==502777 then
+_aQlGkb[909518]()
+_KXMatn=76185
+elseif _KXMatn==430902 then
+local _WxFyWe = (6942 + 3920) * 5
+_KXMatn=547070
+elseif _KXMatn==102306 then
+_aQlGkb[195369]()
+_KXMatn=719832
+elseif _KXMatn==923278 then
+local _QzuOka = (3919 - 8023) * 6
+_KXMatn=672996
+elseif _KXMatn==672996 then
+if (10 % 3) == 0 then local _TOcHjS = true; if _TOcHjS then local _stCLsG = 5946 end end
+_KXMatn=296543
+end
+end
+end
+_ZUdogS["\080\114\111\106\101\099\116\052\050\095\067\108\101\097\110\117\112"]=_aQlGkb[570569]
+if typeof(script)=="\073\110\115\116\097\110\099\101"then
+_aQlGkb[861682](script["\068\101\115\116\114\111\121\105\110\103"]:Connect(_aQlGkb[570569]))
+end
+print("\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061")
+print("\080\082\079\074\069\067\084\032\052\050\032\124\032\067\072\082\073\083\084\077\065\083\032\069\068\073\084\073\079\078")
+print("\070\097\114\109\032\070\114\117\105\116\058\032".._WUochF)
+print("\080\108\097\110\116\032\067\111\111\108\100\111\119\110\058\032".._xGUJmj.."\115")
+print("\069\097\116\032\070\114\117\105\116\058\032".._enSeiS.."\032\040\060\032".._AGIaWP.."\032\104\117\110\103\101\114\041")
+print("\065\110\116\105\045\065\070\075\058\032"..(_CaGsHO["\095\107\108\113\065\116\118"]and"\069\110\097\098\108\101\100"or"\068\105\115\097\098\108\101\100"))
+print("\066\117\105\108\100\058\032\079\080\084\073\077\073\090\069\068\032\043\032\070\065\083\084\032\080\076\065\078\084\032\085\073")
+print("\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061\061")
